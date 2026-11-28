@@ -79,14 +79,14 @@ Where that logic goes instead: **`core/presentation/format`** for the shared for
 The client lives under `app/`, in the same layout as `family-planner`. Two Gradle modules hold the app code:
 
 **`app/shared/domain`**: Domain + Data layers. Pure Kotlin, no UI framework.
-- `domain/` — entities, filters, the errors callers branch on, and the interfaces the domain depends on (repositories, file formats)
-- `data/` — implementations of those interfaces (JSON, RAM, SQLDelight)
+- `domain/`: entities, filters, and the contracts its callers use (repositories, file formats) with the errors they return. The split follows [`kotlin-conventions.md`](docs/conventions/kotlin-conventions.md), §Architecture > Layers
+- `data/`: their implementations (JSON, RAM, SQLDelight)
 - Platform-specific: `DatabaseDriverFactory` (Android/iOS/JVM SQLite drivers)
 
 **`app/shared/ui`**: Presentation layer only. Ships to iOS as the `Shared` framework.
-- `core/presentation/` — shared components, theme, navigation utilities
-- `core/presentation/format/` — pure formatters, no Compose (see the coverage policy above)
-- `{feature}/presentation/` — ViewModels, screens, routers per feature
+- `core/presentation/`: shared components, theme, navigation utilities
+- `core/presentation/format/`: pure formatters, no Compose (see the coverage policy above)
+- `{feature}/presentation/`: ViewModels, screens, routers per feature
 
 `app/androidApp` and `app/desktopApp` are the application wrappers: entry point and platform wiring only, skipped by Sonar. `app/iosApp` is the Xcode project.
 
@@ -96,8 +96,8 @@ The client lives under `app/`, in the same layout as `family-planner`. Two Gradl
 
 ```
 com.cyrillrx.rpg.core.presentation.format           # pure formatters, no Compose
-com.cyrillrx.rpg.{feature}.domain     # entities, errors, the interfaces it depends on
-com.cyrillrx.rpg.{feature}.data       # implementations of those interfaces
+com.cyrillrx.rpg.{feature}.domain     # entities, the contracts its callers use, their errors
+com.cyrillrx.rpg.{feature}.data       # their implementations
 com.cyrillrx.rpg.{feature}.presentation.viewmodel
 com.cyrillrx.rpg.{feature}.presentation.component
 com.cyrillrx.rpg.{feature}.presentation.navigation  # {Feature}Route, {Feature}Router
