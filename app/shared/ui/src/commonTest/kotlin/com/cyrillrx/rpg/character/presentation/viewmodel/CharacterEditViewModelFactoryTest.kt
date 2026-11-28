@@ -37,7 +37,7 @@ class CharacterEditViewModelFactoryTest {
             characterId = "any-id",
             characterRepository = RamCharacterRepository(),
             historyRepository = RamRollHistoryRepository(),
-            fileFormat = JsonCharacterFileFormat,
+            fileFormat = JsonCharacterFileFormat(appVersion = "1.0.0"),
             adjustmentCount = 3,
         )
 

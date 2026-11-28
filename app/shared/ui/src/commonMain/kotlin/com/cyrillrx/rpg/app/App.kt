@@ -104,6 +104,7 @@ fun App(dbDriverFactory: SharedDatabaseDriverFactory) {
             val spellRepository = remember(fileReader) { JsonSpellRepository(fileReader) }
             val magicalItemRepository = remember(fileReader) { JsonMagicalItemRepository(fileReader) }
             val monsterRepository = remember(fileReader) { JsonMonsterRepository(fileReader) }
+            val characterFileFormat = remember { JsonCharacterFileFormat(APP_VERSION) }
 
             NavDisplay(
                 backStack = backStack,
@@ -135,7 +136,7 @@ fun App(dbDriverFactory: SharedDatabaseDriverFactory) {
                     handleCharacterRoutes(
                         backStack = backStack,
                         characterRepository = characterRepository,
-                        characterFileFormat = JsonCharacterFileFormat,
+                        characterFileFormat = characterFileFormat,
                         rollHistoryRepository = rollHistoryRepository,
                         pcPresetRepository = pcPresetRepository,
                         npcPresetRepository = npcPresetRepository,

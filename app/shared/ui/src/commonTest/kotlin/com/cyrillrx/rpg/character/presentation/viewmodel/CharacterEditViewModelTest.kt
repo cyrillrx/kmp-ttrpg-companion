@@ -94,10 +94,7 @@ class CharacterEditViewModelTest {
         characterId = characterId,
         characterRepository = repo,
         historyRepository = history,
-        fileFormat = JsonCharacterFileFormat,
-        appVersion = APP_VERSION,
-        clock = fixedClock,
-        timeZone = TimeZone.UTC,
+        fileFormat = JsonCharacterFileFormat(APP_VERSION, fixedClock, TimeZone.UTC),
         random = random,
         adjustmentCount = adjustmentCount,
     )
