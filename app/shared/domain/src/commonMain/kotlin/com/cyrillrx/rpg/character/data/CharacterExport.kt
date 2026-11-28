@@ -30,7 +30,11 @@ private const val MAX_NAME_LENGTH = (MAX_FILE_NAME_BYTES - MAX_SUFFIX_BYTES) / M
 // keeping the first dot for the suffix leaves no Windows device name (CON, NUL…) in front of it.
 private val wordBreak = Regex("""[\s/\\:*?"<>|._\-\u0000-\u001F\u007F]+""")
 
-fun Character.toExportFile(appVersion: String, exportedAt: Instant, timeZone: TimeZone): ExportFile = ExportFile(
+internal fun Character.toExportFile(
+    appVersion: String,
+    exportedAt: Instant,
+    timeZone: TimeZone,
+): ExportFile = ExportFile(
     name = characterExportFileName(name.value, totalLevel, exportedAt.toLocalDateTime(timeZone).date),
     mimeType = JSON_MIME_TYPE,
     content = exportSerializer.encodeToString(

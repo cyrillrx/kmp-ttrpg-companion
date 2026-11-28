@@ -18,7 +18,7 @@ import kotlinx.serialization.json.intOrNull
 
 private const val UTF8_BYTE_ORDER_MARK = "\uFEFF"
 
-fun readCharacterExport(
+internal fun readCharacterExport(
     content: String,
 ): Result<Imported<Character, CharacterImportWarning>, CharacterFileImportError> {
     val json = content.removePrefix(UTF8_BYTE_ORDER_MARK).parseJsonOrNull()
