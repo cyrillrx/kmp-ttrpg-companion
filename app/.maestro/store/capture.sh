@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Captures the Play Store screenshots in English and French on the connected phone.
+# Captures the Play Store screenshots in English and French on the connected device.
 # Usage: capture.sh [output dir] (default: build/store-screenshots)
 # The app is reset first: its local data is lost. Maestro's output, with the uncropped
 # screenshots, stays in <output dir>/raw.
@@ -8,7 +8,11 @@ set -euo pipefail
 readonly APP_ID="${APP_ID:-com.cyrillrx.rpg}"
 readonly FLOW="$(dirname "$0")/store-screenshots.yaml"
 readonly OUTPUT_DIR="${1:-build/store-screenshots}"
-readonly STATUS_BAR_HEIGHT=160
+readonly STATUS_BAR_HEIGHT="${STATUS_BAR_HEIGHT:-160}"
+# Height:width of the cropped screenshots: 2:1 for a portrait phone, 9:16 for a landscape tablet.
+readonly CROP_RATIO="${CROP_RATIO:-2:1}"
+readonly CROP_HEIGHT_PART="${CROP_RATIO%:*}"
+readonly CROP_WIDTH_PART="${CROP_RATIO#*:}"
 
 device="$(adb get-serialno)"
 readonly device
@@ -36,17 +40,18 @@ capture_locale() {
     ls "$OUTPUT_DIR/$prefix-"*.png >/dev/null
 }
 
-# Play caps the aspect ratio at 2:1: keep the top of the app, below the status bar.
+# Keep the top of the app, below the status bar.
 crop_for_play() {
-    local width height
+    local width height crop_height
     width="$(sips -g pixelWidth "$1" | awk '/pixelWidth/ { print $2 }')"
     height="$(sips -g pixelHeight "$1" | awk '/pixelHeight/ { print $2 }')"
-    if ((height < width * 2 + STATUS_BAR_HEIGHT)); then
-        echo "$1 is ${width}x${height}: too short to crop to 2:1 below the status bar" >&2
+    crop_height=$((width * CROP_HEIGHT_PART / CROP_WIDTH_PART))
+    if ((height < crop_height + STATUS_BAR_HEIGHT)); then
+        echo "$1 is ${width}x${height}: too short to crop to $CROP_RATIO below the status bar" >&2
         exit 1
     fi
 
-    sips -c $((width * 2)) "$width" --cropOffset "$STATUS_BAR_HEIGHT" 0 "$1" --out "$2" >/dev/null
+    sips -c "$crop_height" "$width" --cropOffset "$STATUS_BAR_HEIGHT" 0 "$1" --out "$2" >/dev/null
 }
 
 mkdir -p "$OUTPUT_DIR"
