@@ -74,7 +74,7 @@ fun SearchBar(
                 }
             }
         },
-        modifier = modifier,
+        modifier = modifier.accessibilityId("input_search"),
     )
 }
 
