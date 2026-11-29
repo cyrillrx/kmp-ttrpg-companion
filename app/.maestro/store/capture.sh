@@ -13,6 +13,10 @@ readonly STATUS_BAR_HEIGHT="${STATUS_BAR_HEIGHT:-160}"
 readonly CROP_RATIO="${CROP_RATIO:-2:1}"
 readonly CROP_HEIGHT_PART="${CROP_RATIO%:*}"
 readonly CROP_WIDTH_PART="${CROP_RATIO#*:}"
+if [[ ! $CROP_RATIO =~ ^[1-9][0-9]*:[1-9][0-9]*$ || ! $STATUS_BAR_HEIGHT =~ ^[0-9]+$ ]]; then
+    echo "CROP_RATIO must be height:width (e.g. 9:16) and STATUS_BAR_HEIGHT a pixel count" >&2
+    exit 1
+fi
 
 device="$(adb get-serialno)"
 readonly device
