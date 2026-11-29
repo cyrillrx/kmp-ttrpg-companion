@@ -9,7 +9,7 @@ readonly APP_ID="${APP_ID:-com.cyrillrx.rpg}"
 readonly FLOW="$(dirname "$0")/store-screenshots.yaml"
 readonly OUTPUT_DIR="${1:-build/store-screenshots}"
 readonly STATUS_BAR_HEIGHT="${STATUS_BAR_HEIGHT:-160}"
-# Height:width of the cropped screenshots: 2:1 for a portrait phone, 9:16 for a landscape tablet.
+# Height:width.
 readonly CROP_RATIO="${CROP_RATIO:-2:1}"
 readonly CROP_HEIGHT_PART="${CROP_RATIO%:*}"
 readonly CROP_WIDTH_PART="${CROP_RATIO#*:}"
@@ -44,7 +44,6 @@ capture_locale() {
     ls "$OUTPUT_DIR/$prefix-"*.png >/dev/null
 }
 
-# Keep the top of the app, below the status bar.
 crop_for_play() {
     local width height crop_height
     width="$(sips -g pixelWidth "$1" | awk '/pixelWidth/ { print $2 }')"
