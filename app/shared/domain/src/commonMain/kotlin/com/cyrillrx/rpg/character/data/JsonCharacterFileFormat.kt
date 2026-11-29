@@ -13,10 +13,10 @@ import kotlin.time.Clock
 class JsonCharacterFileFormat(
     private val appVersion: String,
     private val clock: Clock = Clock.System,
-    private val timeZone: TimeZone = TimeZone.currentSystemDefault(),
+    private val timeZone: () -> TimeZone = TimeZone::currentSystemDefault,
 ) : CharacterFileFormat {
     override fun read(content: String): Result<Imported<Character, CharacterImportWarning>, CharacterFileImportError> =
         readCharacterExport(content)
 
-    override fun write(character: Character): ExportFile = character.toExportFile(appVersion, clock.now(), timeZone)
+    override fun write(character: Character): ExportFile = character.toExportFile(appVersion, clock.now(), timeZone())
 }
