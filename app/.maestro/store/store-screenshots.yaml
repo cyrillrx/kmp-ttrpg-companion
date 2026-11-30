@@ -1,7 +1,5 @@
 appId: ${APP_ID}
 ---
-# The search fields expose no text, hence the tap at a point.
-
 - launchApp:
     stopApp: true
 - extendedWaitUntil:
@@ -22,7 +20,7 @@ appId: ${APP_ID}
 - tapOn: "Reset All|Tout effacer"
 - back
 - tapOn:
-    point: "50%,11%"
+    id: "input_search"
 - inputText: ${SPELL_QUERY}
 - hideKeyboard
 # Index 0 is the search field, which holds the same text.
@@ -36,7 +34,7 @@ appId: ${APP_ID}
     stopApp: true
 - tapOn: "Bestiary|Bestiaire"
 - tapOn:
-    point: "50%,11%"
+    id: "input_search"
 - inputText: ${MONSTER_QUERY}
 - hideKeyboard
 - waitForAnimationToEnd
