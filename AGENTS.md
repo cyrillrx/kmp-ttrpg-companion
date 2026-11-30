@@ -79,7 +79,7 @@ Where that logic goes instead: **`core/presentation/format`** for the shared for
 The client lives under `app/`, in the same layout as `family-planner`. Two Gradle modules hold the app code:
 
 **`app/shared/domain`**: Domain + Data layers. Pure Kotlin, no UI framework.
-- `domain/`: entities, filters, and the contracts its callers use (repositories, file formats) with the errors they return
+- `domain/`: entities, filters, and the contracts its callers use (repositories, file formats) with the errors and warnings they return
 - `data/`: their implementations (JSON, RAM, SQLDelight)
 - Platform-specific: `DatabaseDriverFactory` (Android/iOS/JVM SQLite drivers)
 
@@ -96,7 +96,7 @@ The client lives under `app/`, in the same layout as `family-planner`. Two Gradl
 
 ```
 com.cyrillrx.rpg.core.presentation.format           # pure formatters, no Compose
-com.cyrillrx.rpg.{feature}.domain     # entities, the contracts its callers use, their errors
+com.cyrillrx.rpg.{feature}.domain     # entities, the contracts its callers use, their errors and warnings
 com.cyrillrx.rpg.{feature}.data       # their implementations
 com.cyrillrx.rpg.{feature}.presentation.viewmodel
 com.cyrillrx.rpg.{feature}.presentation.component
