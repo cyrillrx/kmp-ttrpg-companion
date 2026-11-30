@@ -9,7 +9,6 @@ readonly APP_ID="${APP_ID:-com.cyrillrx.rpg}"
 readonly FLOW="$(dirname "$0")/store-screenshots.yaml"
 readonly OUTPUT_DIR="${1:-build/store-screenshots}"
 readonly STATUS_BAR_HEIGHT="${STATUS_BAR_HEIGHT:-160}"
-# Height:width.
 readonly CROP_RATIO="${CROP_RATIO:-2:1}"
 readonly CROP_HEIGHT_PART="${CROP_RATIO%:*}"
 readonly CROP_WIDTH_PART="${CROP_RATIO#*:}"
