@@ -25,5 +25,5 @@ Compare `frameDurationCpuMs` (P50/P90/P99) between `scrollNoCompilation` (interp
 
 ## Notes
 
-- Scroll targeting relies on the `compendium_list` testTag exposed as a UiAutomator resource id (see `testTagsAsResourceId` in the Android entry point).
+- Scroll targeting relies on the `compendium_list` testTag exposed as a UiAutomator resource id (see `exposeTestTags()` in the Android entry point).
 - Home entries are matched by their testTag resource ids too, so neither task depends on the device locale.
