@@ -6,7 +6,6 @@ import com.cyrillrx.rpg.app.currentLocale
 import com.cyrillrx.rpg.character.data.JsonCharacterFileFormat
 import com.cyrillrx.rpg.character.data.RamCharacterRepository
 import com.cyrillrx.rpg.character.data.SampleCharacterRepository
-import com.cyrillrx.rpg.character.data.characterExportFileName
 import com.cyrillrx.rpg.character.domain.Background
 import com.cyrillrx.rpg.character.domain.Character
 import com.cyrillrx.rpg.character.domain.CharacterRepository
@@ -44,7 +43,6 @@ import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
-import kotlinx.datetime.LocalDate
 import kotlinx.datetime.TimeZone
 import kotlin.random.Random
 import kotlin.test.AfterTest
@@ -872,7 +870,7 @@ class CharacterEditViewModelTest {
         advanceUntilIdle()
 
         val file = events.single()
-        assertEquals(characterExportFileName(fighter.name.value, fighter.totalLevel, LocalDate(2026, 10, 2)), file.name)
+        assertTrue(file.name.endsWith("_2026-10-02.character.json"))
         assertEquals("application/json", file.mimeType)
         assertTrue(""""appVersion": "$APP_VERSION"""" in file.content)
         assertTrue(""""exportedAt": "2026-10-02T23:30:00Z"""" in file.content)

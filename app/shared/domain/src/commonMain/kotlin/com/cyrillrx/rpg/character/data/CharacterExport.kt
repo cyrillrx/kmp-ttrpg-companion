@@ -50,7 +50,7 @@ internal fun Character.toExportFile(
 )
 
 // e.g. "aldwin-le-brave_lvl10_2026-10-02.character.json"
-fun characterExportFileName(characterName: String, totalLevel: Int, exportDate: LocalDate): String {
+internal fun characterExportFileName(characterName: String, totalLevel: Int, exportDate: LocalDate): String {
     val baseName = characterName
         .lowercase()
         .replace(wordBreak, WORD_SEPARATOR.toString())
