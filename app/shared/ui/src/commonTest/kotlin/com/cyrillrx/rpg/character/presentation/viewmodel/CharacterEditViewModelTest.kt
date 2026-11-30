@@ -870,7 +870,7 @@ class CharacterEditViewModelTest {
         advanceUntilIdle()
 
         val file = events.single()
-        assertTrue(file.name.endsWith("_2026-10-02.character.json"))
+        assertEquals("borin-pierrenoire_lvl1_2026-10-02.character.json", file.name)
         assertEquals("application/json", file.mimeType)
         assertTrue(""""appVersion": "$APP_VERSION"""" in file.content)
         assertTrue(""""exportedAt": "2026-10-02T23:30:00Z"""" in file.content)
