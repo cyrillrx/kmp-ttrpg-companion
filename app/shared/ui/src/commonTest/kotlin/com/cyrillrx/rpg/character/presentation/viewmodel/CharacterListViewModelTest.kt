@@ -1,11 +1,11 @@
 package com.cyrillrx.rpg.character.presentation.viewmodel
 
 import androidx.lifecycle.ViewModelStore
-import com.cyrillrx.rpg.character.data.CharacterFileImportError
+import com.cyrillrx.rpg.character.data.JsonCharacterFileFormat
 import com.cyrillrx.rpg.character.data.RamCharacterRepository
 import com.cyrillrx.rpg.character.data.SampleCharacterRepository
-import com.cyrillrx.rpg.character.data.toExportFile
 import com.cyrillrx.rpg.character.domain.Character
+import com.cyrillrx.rpg.character.domain.CharacterFileImportError
 import com.cyrillrx.rpg.character.domain.CharacterFilter
 import com.cyrillrx.rpg.character.domain.CharacterName
 import com.cyrillrx.rpg.character.domain.CharacterRepository
@@ -30,7 +30,6 @@ import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runCurrent
 import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
-import kotlinx.datetime.TimeZone
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
@@ -44,6 +43,7 @@ class CharacterListViewModelTest {
 
     private val testDispatcher = StandardTestDispatcher()
     private val repository = RamCharacterRepository()
+    private val fileFormat = JsonCharacterFileFormat(appVersion = "1.0.0")
 
     @BeforeTest
     fun setUp() {
@@ -58,7 +58,7 @@ class CharacterListViewModelTest {
     private fun buildViewModel(
         repo: CharacterRepository = repository,
         prefsRepository: UserPreferencesRepository = FakeUserPreferencesRepository(),
-    ) = CharacterListViewModel(repo, prefsRepository, testDispatcher)
+    ) = CharacterListViewModel(repo, fileFormat, prefsRepository, testDispatcher)
 
     private fun CharacterListViewModel.firstStored(): Stored<Character> =
         (state.value.body as CharacterListState.Body.WithData).searchResults.first()
@@ -876,9 +876,7 @@ class CharacterListViewModelTest {
         return receivedEvents
     }
 
-    private fun exportedFighter(): String = SampleCharacterRepository.humanFighter()
-        .toExportFile("1.0.0", Instant.parse("2026-10-04T10:00:00Z"), TimeZone.UTC)
-        .content
+    private fun exportedFighter(): String = fileFormat.write(SampleCharacterRepository.humanFighter()).content
 }
 
 /** Returns characters whose timestamps deliberately disagree with their position, so only the caller's ordering shows. */

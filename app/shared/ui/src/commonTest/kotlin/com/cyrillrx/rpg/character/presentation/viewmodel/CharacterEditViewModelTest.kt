@@ -1,11 +1,11 @@
 package com.cyrillrx.rpg.character.presentation.viewmodel
 
 import androidx.lifecycle.ViewModelStore
-import com.cyrillrx.core.data.ExportFile
+import com.cyrillrx.core.domain.ExportFile
 import com.cyrillrx.rpg.app.currentLocale
+import com.cyrillrx.rpg.character.data.JsonCharacterFileFormat
 import com.cyrillrx.rpg.character.data.RamCharacterRepository
 import com.cyrillrx.rpg.character.data.SampleCharacterRepository
-import com.cyrillrx.rpg.character.data.characterExportFileName
 import com.cyrillrx.rpg.character.domain.Background
 import com.cyrillrx.rpg.character.domain.Character
 import com.cyrillrx.rpg.character.domain.CharacterRepository
@@ -43,7 +43,6 @@ import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
-import kotlinx.datetime.LocalDate
 import kotlinx.datetime.TimeZone
 import kotlin.random.Random
 import kotlin.test.AfterTest
@@ -93,9 +92,7 @@ class CharacterEditViewModelTest {
         characterId = characterId,
         characterRepository = repo,
         historyRepository = history,
-        appVersion = APP_VERSION,
-        clock = fixedClock,
-        timeZone = TimeZone.UTC,
+        fileFormat = JsonCharacterFileFormat(APP_VERSION, fixedClock) { TimeZone.UTC },
         random = random,
         adjustmentCount = adjustmentCount,
     )
@@ -873,7 +870,7 @@ class CharacterEditViewModelTest {
         advanceUntilIdle()
 
         val file = events.single()
-        assertEquals(characterExportFileName(fighter.name.value, fighter.totalLevel, LocalDate(2026, 10, 2)), file.name)
+        assertEquals("borin-pierrenoire_lvl1_2026-10-02.character.json", file.name)
         assertEquals("application/json", file.mimeType)
         assertTrue(""""appVersion": "$APP_VERSION"""" in file.content)
         assertTrue(""""exportedAt": "2026-10-02T23:30:00Z"""" in file.content)

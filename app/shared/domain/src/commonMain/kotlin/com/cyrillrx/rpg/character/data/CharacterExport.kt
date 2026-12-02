@@ -1,7 +1,7 @@
 package com.cyrillrx.rpg.character.data
 
-import com.cyrillrx.core.data.ExportFile
 import com.cyrillrx.core.data.exportSerializer
+import com.cyrillrx.core.domain.ExportFile
 import com.cyrillrx.core.domain.truncate
 import com.cyrillrx.rpg.character.data.api.ApiCharacterExport
 import com.cyrillrx.rpg.character.data.api.CHARACTER_EXPORT_FORMAT_VERSION
@@ -30,7 +30,11 @@ private const val MAX_NAME_LENGTH = (MAX_FILE_NAME_BYTES - MAX_SUFFIX_BYTES) / M
 // keeping the first dot for the suffix leaves no Windows device name (CON, NUL…) in front of it.
 private val wordBreak = Regex("""[\s/\\:*?"<>|._\-\u0000-\u001F\u007F]+""")
 
-fun Character.toExportFile(appVersion: String, exportedAt: Instant, timeZone: TimeZone): ExportFile = ExportFile(
+internal fun Character.toExportFile(
+    appVersion: String,
+    exportedAt: Instant,
+    timeZone: TimeZone,
+): ExportFile = ExportFile(
     name = characterExportFileName(name.value, totalLevel, exportedAt.toLocalDateTime(timeZone).date),
     mimeType = JSON_MIME_TYPE,
     content = exportSerializer.encodeToString(
@@ -46,7 +50,7 @@ fun Character.toExportFile(appVersion: String, exportedAt: Instant, timeZone: Ti
 )
 
 // e.g. "aldwin-le-brave_lvl10_2026-10-02.character.json"
-fun characterExportFileName(characterName: String, totalLevel: Int, exportDate: LocalDate): String {
+internal fun characterExportFileName(characterName: String, totalLevel: Int, exportDate: LocalDate): String {
     val baseName = characterName
         .lowercase()
         .replace(wordBreak, WORD_SEPARATOR.toString())

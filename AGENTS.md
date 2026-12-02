@@ -79,14 +79,14 @@ Where that logic goes instead: **`core/presentation/format`** for the shared for
 The client lives under `app/`, in the same layout as `family-planner`. Two Gradle modules hold the app code:
 
 **`app/shared/domain`**: Domain + Data layers. Pure Kotlin, no UI framework.
-- `domain/` — entities, repository interfaces, filters
-- `data/` — repository implementations (JSON, RAM, SQLDelight)
+- `domain/`: entities, filters, and the contracts its callers use (repositories, file formats) with the errors and warnings they return
+- `data/`: their implementations (JSON, RAM, SQLDelight)
 - Platform-specific: `DatabaseDriverFactory` (Android/iOS/JVM SQLite drivers)
 
 **`app/shared/ui`**: Presentation layer only. Ships to iOS as the `Shared` framework.
-- `core/presentation/` — shared components, theme, navigation utilities
-- `core/presentation/format/` — pure formatters, no Compose (see the coverage policy above)
-- `{feature}/presentation/` — ViewModels, screens, routers per feature
+- `core/presentation/`: shared components, theme, navigation utilities
+- `core/presentation/format/`: pure formatters, no Compose (see the coverage policy above)
+- `{feature}/presentation/`: ViewModels, screens, routers per feature
 
 `app/androidApp` and `app/desktopApp` are the application wrappers: entry point and platform wiring only, skipped by Sonar. `app/iosApp` is the Xcode project.
 
@@ -96,8 +96,8 @@ The client lives under `app/`, in the same layout as `family-planner`. Two Gradl
 
 ```
 com.cyrillrx.rpg.core.presentation.format           # pure formatters, no Compose
-com.cyrillrx.rpg.{feature}.domain     # entities, repository interfaces
-com.cyrillrx.rpg.{feature}.data       # repository implementations
+com.cyrillrx.rpg.{feature}.domain     # entities, the contracts its callers use, their errors and warnings
+com.cyrillrx.rpg.{feature}.data       # their implementations
 com.cyrillrx.rpg.{feature}.presentation.viewmodel
 com.cyrillrx.rpg.{feature}.presentation.component
 com.cyrillrx.rpg.{feature}.presentation.navigation  # {Feature}Route, {Feature}Router
