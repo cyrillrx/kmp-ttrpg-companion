@@ -7,7 +7,7 @@ import androidx.compose.ui.Modifier
  * UiAutomator). On Android, it sets `testTagsAsResourceId`; elsewhere, a `testTag` is already
  * exposed, so it does nothing.
  *
- * A dialog renders in its own Android window, out of reach of the flag set on the screen root:
- * apply it again inside the dialog.
+ * A dialog or a bottom sheet renders in its own Android window, out of reach of the flag set on
+ * the screen root: apply it again inside it.
  */
 expect fun Modifier.exposeTestTags(): Modifier
