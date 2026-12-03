@@ -5,6 +5,7 @@ import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
 import com.cyrillrx.rpg.character.domain.CharacterFileFormat
+import com.cyrillrx.rpg.character.domain.CharacterImporter
 import com.cyrillrx.rpg.character.domain.CharacterRepository
 import com.cyrillrx.rpg.character.presentation.component.CharacterDetailScreen
 import com.cyrillrx.rpg.character.presentation.component.CharacterListScreen
@@ -55,7 +56,11 @@ fun EntryProviderScope<NavKey>.handleCharacterRoutes(
 ) {
     entry<CharacterRoute.List> {
         val router = CharacterRouterImpl(backStack)
-        val viewModelFactory = CharacterListViewModelFactory(characterRepository, characterFileFormat, prefsRepository)
+        val viewModelFactory = CharacterListViewModelFactory(
+            repository = characterRepository,
+            importer = CharacterImporter(characterFileFormat, characterRepository),
+            prefsRepository = prefsRepository,
+        )
         val viewModel = viewModel<CharacterListViewModel>(factory = viewModelFactory)
         CharacterListScreen(viewModel, router)
     }

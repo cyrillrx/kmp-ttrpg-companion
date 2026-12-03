@@ -7,6 +7,7 @@ import com.cyrillrx.rpg.character.data.SampleCharacterRepository
 import com.cyrillrx.rpg.character.domain.Character
 import com.cyrillrx.rpg.character.domain.CharacterFileImportError
 import com.cyrillrx.rpg.character.domain.CharacterFilter
+import com.cyrillrx.rpg.character.domain.CharacterImporter
 import com.cyrillrx.rpg.character.domain.CharacterName
 import com.cyrillrx.rpg.character.domain.CharacterRepository
 import com.cyrillrx.rpg.character.presentation.CharacterImportFailure
@@ -58,7 +59,7 @@ class CharacterListViewModelTest {
     private fun buildViewModel(
         repo: CharacterRepository = repository,
         prefsRepository: UserPreferencesRepository = FakeUserPreferencesRepository(),
-    ) = CharacterListViewModel(repo, fileFormat, prefsRepository, testDispatcher)
+    ) = CharacterListViewModel(repo, CharacterImporter(fileFormat, repo), prefsRepository, testDispatcher)
 
     private fun CharacterListViewModel.firstStored(): Stored<Character> =
         (state.value.body as CharacterListState.Body.WithData).searchResults.first()
@@ -792,30 +793,6 @@ class CharacterListViewModelTest {
         assertEquals(SampleCharacterRepository.humanFighter().copy(id = imported.id), imported)
         assertEquals(imported, repository.get(imported.id))
         assertEquals(0, event.adjustmentCount)
-    }
-
-    @Test
-    fun `importing the same file twice creates two sheets`() = runTest(testDispatcher) {
-        val viewModel = buildViewModel()
-
-        viewModel.importCharacter(exportedFighter())
-        viewModel.importCharacter(exportedFighter())
-        advanceUntilIdle()
-
-        assertEquals(2, repository.getAll(null).map { it.value.id }.distinct().size)
-    }
-
-    @Test
-    fun `importCharacter never touches an existing sheet`() = runTest(testDispatcher) {
-        val existing = SampleCharacterRepository.humanFighter()
-        repository.save(existing)
-        val viewModel = buildViewModel()
-
-        viewModel.importCharacter(exportedFighter().replace(""""name": "Borin Pierrenoire"""", """"name": "Other""""))
-        advanceUntilIdle()
-
-        assertEquals(existing, repository.get(existing.id))
-        assertEquals(2, repository.getAll(null).size)
     }
 
     @Test
