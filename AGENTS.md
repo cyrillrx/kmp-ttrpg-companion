@@ -107,7 +107,7 @@ Active features: `home`, `campaign`, `spell`, `creature`, `magicalitem`, `charac
 
 ### Manual DI
 
-No Hilt/Koin. `App()` is the composition root: it builds each repository once, with `remember`, so every entry shares the same instance, and passes it to the feature's `handle*Routes` extension. Each `entry<Route>` there builds its ViewModel through a `ViewModelFactory`. Routers are built from the back stack, in `App()` or inside the route function:
+No Hilt/Koin. `App()` is the composition root: it builds each repository with `remember`, so every entry shares the same instance, and passes it to the feature's `handle*Routes` extension. There, an entry that needs a ViewModel builds it through a `ViewModelFactory`. Routers are built from the back stack, in `App()` or inside the route function:
 
 ```kotlin
 // In App():
@@ -118,7 +118,7 @@ handleSpellRoutes(router = SpellRouterImpl(backStack), spellRepository = spellRe
 entry<SpellRoute.Compendium> {
     val viewModelFactory = SpellListViewModelFactory(spellRepository)
     val viewModel = viewModel<SpellListViewModel>(factory = viewModelFactory)
-    SpellListScreen(viewModel, router, bottomSheetProvider)
+    SpellListScreen(viewModel, router, ...)
 }
 ```
 
