@@ -4,8 +4,8 @@ import androidx.lifecycle.viewModelScope
 import com.cyrillrx.core.domain.Result
 import com.cyrillrx.rpg.app.currentLocale
 import com.cyrillrx.rpg.character.domain.Character
-import com.cyrillrx.rpg.character.domain.CharacterFileFormat
 import com.cyrillrx.rpg.character.domain.CharacterFilter
+import com.cyrillrx.rpg.character.domain.CharacterImporter
 import com.cyrillrx.rpg.character.domain.CharacterRepository
 import com.cyrillrx.rpg.character.presentation.CharacterImportFailure
 import com.cyrillrx.rpg.character.presentation.CharacterListState
@@ -28,12 +28,10 @@ import kotlinx.coroutines.withContext
 import rpg_companion.app.shared.ui.generated.resources.Res
 import rpg_companion.app.shared.ui.generated.resources.error_while_loading_characters
 import kotlin.coroutines.cancellation.CancellationException
-import kotlin.uuid.ExperimentalUuidApi
-import kotlin.uuid.Uuid
 
 class CharacterListViewModel(
     private val repository: CharacterRepository,
-    private val fileFormat: CharacterFileFormat,
+    private val importer: CharacterImporter,
     private val prefsRepository: UserPreferencesRepository,
     private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO,
     private val locale: String = currentLocale(),
@@ -95,17 +93,15 @@ class CharacterListViewModel(
         }
     }
 
-    @OptIn(ExperimentalUuidApi::class)
     fun importCharacter(content: String) {
         viewModelScope.launch {
             val event = try {
-                when (val result = withContext(ioDispatcher) { fileFormat.read(content) }) {
+                when (val result = withContext(ioDispatcher) { importer.import(content) }) {
                     is Result.Failure -> Event.ImportFailed(result.error.toImportFailure())
-                    is Result.Success -> {
-                        val character = result.value.value.copy(id = Uuid.random().toString())
-                        withContext(ioDispatcher) { repository.save(character) }
-                        Event.ImportSucceeded(character, adjustmentCount = result.value.warnings.size)
-                    }
+                    is Result.Success -> Event.ImportSucceeded(
+                        character = result.value.value,
+                        adjustmentCount = result.value.warnings.size,
+                    )
                 }
             } catch (e: CancellationException) {
                 throw e
