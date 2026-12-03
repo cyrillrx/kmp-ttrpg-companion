@@ -107,15 +107,18 @@ Active features: `home`, `campaign`, `spell`, `creature`, `magicalitem`, `charac
 
 ### Manual DI
 
-No Hilt/Koin. Repositories and routers are instantiated inside `NavGraphBuilder` extension functions and injected via `ViewModelFactory`:
+No Hilt/Koin. `App()` is the composition root: it builds each repository once, with `remember`, so every entry shares the same instance, and passes it to the feature's `handle*Routes` extension. Each `entry<Route>` there builds its ViewModel through a `ViewModelFactory`. Routers are built from the back stack, in `App()` or inside the route function:
 
 ```kotlin
-// In handleSpellRoutes(navController, fileReader):
-composable<SpellRoute.List> {
-    val router = SpellRouterImpl(navController)
-    val factory = SpellListViewModelFactory(router, JsonSpellRepository(fileReader))
-    val viewModel = viewModel<SpellListViewModel>(factory = factory)
-    SpellListScreen(viewModel, router)
+// In App():
+val spellRepository = remember(fileReader) { JsonSpellRepository(fileReader) }
+handleSpellRoutes(router = SpellRouterImpl(backStack), spellRepository = spellRepository, ...)
+
+// In handleSpellRoutes(router, spellRepository, ...):
+entry<SpellRoute.Compendium> {
+    val viewModelFactory = SpellListViewModelFactory(spellRepository)
+    val viewModel = viewModel<SpellListViewModel>(factory = viewModelFactory)
+    SpellListScreen(viewModel, router, bottomSheetProvider)
 }
 ```
 
