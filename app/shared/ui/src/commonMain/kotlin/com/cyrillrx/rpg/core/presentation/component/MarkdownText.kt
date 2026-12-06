@@ -36,11 +36,11 @@ fun MarkdownText(
 private fun sectionHeadingTypography(): MarkdownTypography {
     val typography = MaterialTheme.typography
     return markdownTypography(
-        h1 = typography.titleLarge,
-        h2 = typography.titleMedium,
-        h3 = typography.titleSmall,
-        h4 = typography.titleSmall,
-        h5 = typography.titleSmall,
-        h6 = typography.titleSmall,
+        h1 = typography.headlineSmall,
+        h2 = typography.titleLarge,
+        h3 = typography.titleMedium,
+        h4 = typography.titleMedium,
+        h5 = typography.titleMedium,
+        h6 = typography.titleMedium,
     )
 }
