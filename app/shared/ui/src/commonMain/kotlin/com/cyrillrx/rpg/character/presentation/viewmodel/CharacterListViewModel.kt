@@ -96,7 +96,7 @@ class CharacterListViewModel(
     fun importCharacter(content: String) {
         viewModelScope.launch {
             val event = try {
-                when (val result = withContext(ioDispatcher) { importer.import(content) }) {
+                when (val result = withContext(ioDispatcher) { importer.importAsNew(content) }) {
                     is Result.Failure -> Event.ImportFailed(result.error.toImportFailure())
                     is Result.Success -> Event.ImportSucceeded(
                         character = result.value.value,

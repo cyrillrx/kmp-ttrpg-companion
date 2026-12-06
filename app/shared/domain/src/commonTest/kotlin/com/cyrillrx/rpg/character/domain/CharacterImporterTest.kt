@@ -18,8 +18,8 @@ class CharacterImporterTest {
     private val importer = CharacterImporter(fileFormat, repository)
 
     @Test
-    fun `import saves the sheet under a new id`() = runTest {
-        val imported = importer.import(exportedFighter()).success().value
+    fun `importAsNew saves the sheet under a new id`() = runTest {
+        val imported = importer.importAsNew(exportedFighter()).success().value
 
         assertTrue(imported.id != SampleCharacterRepository.humanFighter().id)
         assertEquals(SampleCharacterRepository.humanFighter().copy(id = imported.id), imported)
@@ -28,33 +28,33 @@ class CharacterImporterTest {
 
     @Test
     fun `importing the same file twice creates two sheets`() = runTest {
-        importer.import(exportedFighter())
-        importer.import(exportedFighter())
+        importer.importAsNew(exportedFighter())
+        importer.importAsNew(exportedFighter())
 
         assertEquals(2, repository.getAll(null).map { it.value.id }.distinct().size)
     }
 
     @Test
-    fun `import never touches an existing sheet`() = runTest {
+    fun `importAsNew never touches an existing sheet`() = runTest {
         val existing = SampleCharacterRepository.humanFighter()
         repository.save(existing)
 
-        importer.import(exportedFighter().replace(""""name": "Borin Pierrenoire"""", """"name": "Other""""))
+        importer.importAsNew(exportedFighter().replace(""""name": "Borin Pierrenoire"""", """"name": "Other""""))
 
         assertEquals(existing, repository.get(existing.id))
         assertEquals(2, repository.getAll(null).size)
     }
 
     @Test
-    fun `import returns the values it had to adjust`() = runTest {
-        val imported = importer.import(exportedFighter().replace(""""armorClass": 16""", """"armorClass": 5000"""))
+    fun `importAsNew returns the values it had to adjust`() = runTest {
+        val imported = importer.importAsNew(exportedFighter().replace(""""armorClass": 16""", """"armorClass": 5000"""))
 
         assertEquals(1, imported.success().warnings.size)
     }
 
     @Test
     fun `an invalid file is returned as an error and nothing is saved`() = runTest {
-        val result = importer.import("not a character")
+        val result = importer.importAsNew("not a character")
 
         assertEquals(Result.Failure(CharacterFileImportError.InvalidJson), result)
         assertTrue(repository.getAll(null).isEmpty())

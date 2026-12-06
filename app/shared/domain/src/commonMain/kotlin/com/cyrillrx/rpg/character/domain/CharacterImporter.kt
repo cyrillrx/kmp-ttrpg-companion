@@ -11,7 +11,9 @@ class CharacterImporter(
 ) {
 
     @OptIn(ExperimentalUuidApi::class)
-    suspend fun import(content: String): Result<Imported<Character, CharacterImportWarning>, CharacterFileImportError> =
+    suspend fun importAsNew(
+        content: String,
+    ): Result<Imported<Character, CharacterImportWarning>, CharacterFileImportError> =
         when (val result = fileFormat.read(content)) {
             is Result.Failure -> result
             is Result.Success -> {
