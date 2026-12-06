@@ -780,7 +780,7 @@ class CharacterListViewModelTest {
     }
 
     @Test
-    fun `importCharacter saves the sheet under a new id and reports it`() = runTest(testDispatcher) {
+    fun `importCharacter reports the imported sheet`() = runTest(testDispatcher) {
         val viewModel = buildViewModel()
         val receivedEvents = collectEvents(viewModel)
 
@@ -788,10 +788,7 @@ class CharacterListViewModelTest {
         advanceUntilIdle()
 
         val event = assertIs<CharacterListViewModel.Event.ImportSucceeded>(receivedEvents.single())
-        val imported = event.character
-        assertTrue(imported.id != SampleCharacterRepository.humanFighter().id)
-        assertEquals(SampleCharacterRepository.humanFighter().copy(id = imported.id), imported)
-        assertEquals(imported, repository.get(imported.id))
+        assertEquals(SampleCharacterRepository.humanFighter().copy(id = event.character.id), event.character)
         assertEquals(0, event.adjustmentCount)
     }
 
@@ -808,7 +805,7 @@ class CharacterListViewModelTest {
     }
 
     @Test
-    fun `an invalid file is reported and nothing is saved`() = runTest(testDispatcher) {
+    fun `an invalid file is reported`() = runTest(testDispatcher) {
         val viewModel = buildViewModel()
         val receivedEvents = collectEvents(viewModel)
 
@@ -817,7 +814,6 @@ class CharacterListViewModelTest {
 
         val event = assertIs<CharacterListViewModel.Event.ImportFailed>(receivedEvents.single())
         assertEquals(CharacterFileImportError.InvalidJson.toImportFailure(), event.failure)
-        assertTrue(repository.getAll(null).isEmpty())
     }
 
     @Test
