@@ -93,8 +93,8 @@ For detailed feature specifications, see the [PRDs](prd/).
 - [x] Sort the filter values alphabetically (#248)
 - [ ] Sort localized labels with a real locale collator (#210)
 - [ ] Let the user order a collection by name or by when its entries were added
-- [ ] Harmonize the detail pages and their Markdown rendering (oversized titles)
-- [ ] Compendium detail: revisit how the type and sub-type are presented (#198, #200)
+- [x] Harmonize the detail pages and their Markdown rendering (oversized titles) (#461)
+- [x] Compendium detail: revisit how the type and sub-type are presented
 - [ ] Browse from one item to the next by swiping through a list
 - [ ] Compendium detail: switch the entity's language on the fly (e.g. Fireball ↔ Boule de feu), app locale unchanged - [ADR-001](adr/adr-001-data-model.md)
 
