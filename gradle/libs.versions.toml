@@ -98,5 +98,5 @@ compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "
 ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlint" }
 
 sqldelight = { id = "app.cash.sqldelight", version.ref = "sqlDelight" }
-sonarqube = { id = "org.sonarqube", version = "7.3.1.8318" }
+sonarqube = { id = "org.sonarqube", version = "7.6.0.18749" }
 kover = { id = "org.jetbrains.kotlinx.kover", version = "0.9.8" }
