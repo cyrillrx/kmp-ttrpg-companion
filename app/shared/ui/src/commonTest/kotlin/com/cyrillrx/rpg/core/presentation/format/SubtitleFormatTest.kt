@@ -11,6 +11,31 @@ private val SUBTITLE_COLOR = Color(0xFF445566)
 class SubtitleFormatTest {
 
     @Test
+    fun `subtypeSuffix wraps the subtype in parentheses after a space`() {
+        assertEquals(expected = " (chromatic)", actual = subtypeSuffix("chromatic"))
+    }
+
+    @Test
+    fun `subtypeSuffix returns null for a missing subtype`() {
+        assertNull(subtypeSuffix(null))
+    }
+
+    @Test
+    fun `subtypeSuffix returns null for a blank subtype`() {
+        assertNull(subtypeSuffix("  "))
+    }
+
+    @Test
+    fun `withSubtype appends the subtype to the type`() {
+        assertEquals(expected = "Dragon (chromatic)", actual = withSubtype("Dragon", "chromatic"))
+    }
+
+    @Test
+    fun `withSubtype leaves the type alone without a subtype`() {
+        assertEquals(expected = "Dragon", actual = withSubtype("Dragon", null))
+    }
+
+    @Test
     fun `joinNonNull returns null when no segments`() {
         assertNull(joinNonNull())
     }

@@ -4,18 +4,10 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.text.capitalize
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.intl.Locale
-import androidx.compose.ui.text.style.TextAlign
 import com.cyrillrx.rpg.app.currentLocale
+import com.cyrillrx.rpg.core.presentation.component.CompendiumDetailHeader
 import com.cyrillrx.rpg.core.presentation.component.LabeledParagraph
 import com.cyrillrx.rpg.core.presentation.component.MarkdownText
 import com.cyrillrx.rpg.core.presentation.component.dnd.getFormattedConditionImmunities
@@ -57,7 +49,12 @@ fun MonsterDetail(
         modifier = modifier.padding(spacingCommon),
         verticalArrangement = Arrangement.spacedBy(spacingCommon),
     ) {
-        MonsterHeader(monster, translation, accent, titleModifier)
+        CompendiumDetailHeader(
+            title = translation.name,
+            subtitle = monster.getSubtitle(translation.subtype),
+            accent = accent,
+            titleModifier = titleModifier,
+        )
 
         MainStatLayout(monster, modifier = Modifier.fillMaxWidth())
 
@@ -74,47 +71,6 @@ fun MonsterDetail(
         MonsterStatBlock(monster, translation)
 
         MarkdownText(text = translation.description, modifier = Modifier.fillMaxWidth())
-    }
-}
-
-@Composable
-private fun MonsterHeader(
-    monster: Monster,
-    translation: Monster.Translation,
-    accent: Color,
-    titleModifier: Modifier,
-) {
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(spacingSmall),
-        modifier = Modifier.fillMaxWidth(),
-    ) {
-        Text(
-            text = translation.name,
-            style = MaterialTheme.typography.headlineMedium,
-            fontWeight = FontWeight.Bold,
-            textAlign = TextAlign.Center,
-            color = MaterialTheme.colorScheme.onSurface,
-            modifier = titleModifier,
-        )
-        translation.subtype?.takeIf { it.isNotBlank() }?.let { subtype ->
-            Text(
-                text = subtype.capitalize(Locale.current),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
-
-        Text(
-            text = monster.getSubtitle().uppercase(),
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.Bold,
-            color = accent,
-        )
-        HorizontalDivider(
-            color = accent,
-            modifier = Modifier.padding(horizontal = spacingCommon, vertical = spacingSmall),
-        )
     }
 }
 
