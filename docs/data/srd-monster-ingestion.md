@@ -111,7 +111,7 @@ translations:
       - Goblin
   fr:
     name: Gobelin
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Actions
 
@@ -134,7 +134,7 @@ translations:
 - `hitDice` — format `NdX` or `NdX+Y` (e.g., `2d6`, `23d8+92`) (ADR-001 §9)
 - `speeds` — all values in **feet** (integers); `null` when the movement type does not apply; always present, never omitted
 - `translations.{locale}.name` — when multiple official names exist, separate with ` / `. Never use `|` as a separator.
-- `translations.{locale}.subtype` — locale-specific string or `null`; always present, never omitted
+- `translations.{locale}.subtype` — locale-specific string or `null`; always present, never omitted. Written in the case it takes mid-sentence in that locale, since the client prints it in parentheses after the type: title case in English (`Goblinoid`), lowercase in French (`gobelinoïde`)
 - `translations.{locale}.senses` — raw locale text; EN uses feet, FR uses rounded metres
 - `translations.{locale}.languages` — array of strings (locale-specific names)
 - `translations.{locale}.description` — GFM Markdown containing traits, actions, reactions, and legendary actions; use `|-` block scalar (strip chomping, no trailing newline)
