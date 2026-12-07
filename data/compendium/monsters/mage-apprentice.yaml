@@ -94,7 +94,7 @@ translations:
     - Common plus one other language
   fr:
     name: Mage, apprenti
-    subtype: Magicien
+    subtype: magicien
     description: |-
       ## Actions
 

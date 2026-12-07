@@ -97,7 +97,7 @@ translations:
     - Draconic
   fr:
     name: Dragon noir, jeune
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

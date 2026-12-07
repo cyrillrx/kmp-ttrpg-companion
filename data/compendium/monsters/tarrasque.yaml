@@ -120,7 +120,7 @@ translations:
     - None
   fr:
     name: Tarasque
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

@@ -102,7 +102,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Diable gelé
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

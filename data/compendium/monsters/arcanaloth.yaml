@@ -116,7 +116,7 @@ translations:
     - All; telepathy 120 ft.
   fr:
     name: Arcanaloth
-    subtype: Yugoloth
+    subtype: yugoloth
     description: |-
       ## Traits
 

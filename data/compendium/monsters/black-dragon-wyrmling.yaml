@@ -96,7 +96,7 @@ translations:
     - Draconic
   fr:
     name: Dragon noir, dragonnet
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

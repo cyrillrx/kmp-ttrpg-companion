@@ -95,7 +95,7 @@ translations:
     - Common (can't speak in boar form)
   fr:
     name: Sanglier-garou
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Actions
 

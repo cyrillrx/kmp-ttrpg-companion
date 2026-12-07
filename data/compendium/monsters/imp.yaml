@@ -95,7 +95,7 @@ translations:
     - Infernal
   fr:
     name: Diablotin
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

@@ -98,7 +98,7 @@ translations:
     - Goblin
   fr:
     name: Gobelin, chef
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Actions
 

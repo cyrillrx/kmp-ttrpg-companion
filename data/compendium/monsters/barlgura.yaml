@@ -106,7 +106,7 @@ translations:
     - Abyssal; telepathy 120 ft.
   fr:
     name: Barlgura
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

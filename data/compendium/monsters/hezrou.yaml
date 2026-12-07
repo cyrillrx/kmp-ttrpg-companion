@@ -103,7 +103,7 @@ translations:
     - Abyssal; telepathy 120 ft.
   fr:
     name: Hezrou
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

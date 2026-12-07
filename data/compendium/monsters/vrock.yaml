@@ -101,7 +101,7 @@ translations:
     - Abyssal; telepathy 120 ft.
   fr:
     name: Vrock
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

@@ -106,7 +106,7 @@ translations:
     - Common plus three other languages
   fr:
     name: Mage
-    subtype: Magicien
+    subtype: magicien
     description: |-
       ## Actions
 

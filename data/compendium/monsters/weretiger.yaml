@@ -97,7 +97,7 @@ translations:
     - Common (can't speak in tiger form)
   fr:
     name: Tigre-garou
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Actions
 

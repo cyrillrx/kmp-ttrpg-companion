@@ -94,7 +94,7 @@ translations:
     - Goblin
   fr:
     name: Hobgobelin, capitaine
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Traits
 

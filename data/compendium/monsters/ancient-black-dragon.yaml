@@ -115,7 +115,7 @@ translations:
     - Draconic
   fr:
     name: Dragon noir, ancien
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

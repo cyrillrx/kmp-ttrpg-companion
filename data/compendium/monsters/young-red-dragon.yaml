@@ -93,7 +93,7 @@ translations:
     - Draconic
   fr:
     name: Dragon rouge, jeune
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Actions
 

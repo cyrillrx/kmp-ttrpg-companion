@@ -94,7 +94,7 @@ translations:
     - Understands Infernal but can't speak
   fr:
     name: Nuée de lémures
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

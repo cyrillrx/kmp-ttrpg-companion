@@ -95,7 +95,7 @@ translations:
     - Common
   fr:
     name: Prêtre, acolyte
-    subtype: Clerc
+    subtype: clerc
     description: |-
       ## Actions
 

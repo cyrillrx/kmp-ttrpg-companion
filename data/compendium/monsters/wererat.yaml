@@ -95,7 +95,7 @@ translations:
     - Common (can't speak in rat form)
   fr:
     name: Rat-garou
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Actions
 

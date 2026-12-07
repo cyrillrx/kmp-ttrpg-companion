@@ -89,7 +89,7 @@ translations:
     - None
   fr:
     name: Ankylosaure
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Actions
 

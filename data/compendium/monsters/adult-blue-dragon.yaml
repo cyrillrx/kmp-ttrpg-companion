@@ -113,7 +113,7 @@ translations:
     - Draconic
   fr:
     name: Dragon bleu, adulte
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

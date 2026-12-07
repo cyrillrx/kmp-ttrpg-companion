@@ -89,7 +89,7 @@ translations:
     - None
   fr:
     name: Ptéranodon
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Traits
 

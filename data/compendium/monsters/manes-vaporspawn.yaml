@@ -95,7 +95,7 @@ translations:
     - Understands Abyssal but can't speak
   fr:
     name: Mâne vaporeux
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

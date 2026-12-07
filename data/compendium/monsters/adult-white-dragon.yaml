@@ -109,7 +109,7 @@ translations:
     - Draconic
   fr:
     name: Dragon blanc, adulte
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

@@ -87,7 +87,7 @@ translations:
     - None
   fr:
     name: Tricératops
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Actions
 

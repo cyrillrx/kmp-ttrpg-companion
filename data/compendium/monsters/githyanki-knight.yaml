@@ -104,7 +104,7 @@ translations:
     - Gith
   fr:
     name: Githyanki, chevalier
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 
