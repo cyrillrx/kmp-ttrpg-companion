@@ -8,12 +8,14 @@ plugins {
 
 android {
     namespace = "com.cyrillrx.rpg.baselineprofile"
-    compileSdk = Version.COMPILE_SDK
+    compileSdk {
+        version = release(Version.COMPILE_SDK) { minorApiLevel = Version.COMPILE_SDK_MINOR }
+    }
 
     defaultConfig {
         // Baseline-profile generation and macrobenchmark require API 28+.
         minSdk = 28
-        targetSdk = Version.COMPILE_SDK
+        targetSdk = Version.TARGET_SDK
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // The managed device is an emulator, where absolute frame timings are unreliable. Suppress

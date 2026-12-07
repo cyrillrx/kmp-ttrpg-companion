@@ -33,7 +33,9 @@ composeCompiler {
 kotlin {
     android {
         namespace = "com.cyrillrx.rpg"
-        compileSdk = Version.COMPILE_SDK
+        compileSdk {
+            version = release(Version.COMPILE_SDK) { minorApiLevel = Version.COMPILE_SDK_MINOR }
+        }
         minSdk = Version.MIN_SDK
         compilerOptions {
             jvmTarget.set(JvmTarget.fromTarget(Version.java.majorVersion))
