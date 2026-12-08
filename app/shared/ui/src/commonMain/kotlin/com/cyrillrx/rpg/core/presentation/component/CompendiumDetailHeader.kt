@@ -2,7 +2,7 @@ package com.cyrillrx.rpg.core.presentation.component
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.HorizontalDivider
@@ -52,7 +52,10 @@ fun CompendiumDetailHeader(
             modifier = Modifier.padding(horizontal = spacingCommon, vertical = spacingSmall),
         )
         if (tags.isNotEmpty()) {
-            Row(horizontalArrangement = Arrangement.spacedBy(spacingSmall)) {
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(spacingSmall, Alignment.CenterHorizontally),
+                verticalArrangement = Arrangement.spacedBy(spacingSmall),
+            ) {
                 tags.forEach { TintedTag(it, accent) }
             }
         }
