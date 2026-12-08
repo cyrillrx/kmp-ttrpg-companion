@@ -43,7 +43,7 @@ translations:
 ### Notes
 
 - `attunement` — boolean; any non-null French source string (e.g., `"harmonisation requise"`) maps to `true`
-- `translations.{locale}.subtype` — optional locale-specific weapon/armor sub-category; always present, set to `null` if absent. Same casing rule as the monster subtype: title case in English, lowercase in French
+- `translations.{locale}.subtype`: optional locale-specific weapon/armor sub-category; always present, set to `null` if absent. Same casing rule as the monster subtype: title case in English, lowercase in French
 - `translations.{locale}.name` — when multiple official names exist, separate with ` / ` (e.g. `"Selle du cavalier / du hussard"`). Never use `|` as a separator.
 - `translations.{locale}.description` — GFM Markdown
 - The display subtitle (`"Objet merveilleux · Peu courant · Harmonisation"`) is computed by the client from typed fields — not stored
