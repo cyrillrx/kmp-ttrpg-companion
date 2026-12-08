@@ -7,7 +7,7 @@ For the data model decisions behind these formats, see [`docs/adr/adr-001-data-m
 For the source format decision, see [`docs/adr/adr-002-compendium-source-format.md`](../adr/adr-002-compendium-source-format.md).
 
 > **Source files are in `data/compendium/monsters/*.yaml`.**  
-> The JSON files (`data/compendium/monsters.json`, `composeResources/files/monsters.json`) are **generated** — run `scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
+> The JSON files (`data/compendium/monsters.json`, `composeResources/files/monsters.json`) are **generated**: run `data/scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
 
 ## General Rules
 
@@ -191,4 +191,4 @@ The 16 damage type keys: `acid`, `bludgeoning`, `cold`, `fire`, `force`, `lightn
 - **Languages belong in `translations`**: never store language names as locale-independent data.
 - **No pre-computed modifiers**: store scores and proficiency levels; let the app compute bonuses.
 - **All bounded objects must be exhaustive**: `skills` (18 keys), `damageAffinities` (16 keys), `conditionImmunities` (14 keys) — all keys always present.
-- **Run the build script** after any change: `python scripts/build_compendium.py`
+- **Run the build script** after any change: `python data/scripts/build_compendium.py`

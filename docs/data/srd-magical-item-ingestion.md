@@ -7,7 +7,7 @@ For the data model decisions behind these formats, see [`docs/adr/adr-001-data-m
 For the source format decision, see [`docs/adr/adr-002-compendium-source-format.md`](../adr/adr-002-compendium-source-format.md).
 
 > **Source files are in `data/compendium/magical-items/*.yaml`.**  
-> The JSON files (`data/compendium/magical-items.json`, `composeResources/files/magical-items.json`) are **generated** — run `scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
+> The JSON files (`data/compendium/magical-items.json`, `composeResources/files/magical-items.json`) are **generated**: run `data/scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
 
 ## General Rules
 
@@ -69,4 +69,4 @@ When a description field is empty after parsing the source:
 ## Validation Rules
 
 - **No unknown fallback without documentation**: if a source value has no matching entry in the translation map, document it in [`srd-fr-en.md`](srd-fr-en.md) before adding it to the data file.
-- **Run the build script** after any change: `python scripts/build_compendium.py`
+- **Run the build script** after any change: `python data/scripts/build_compendium.py`
