@@ -19,7 +19,9 @@ val missingSigningProperties = if (releaseStoreFile == null) {
 
 android {
     namespace = "com.cyrillrx.rpg.android"
-    compileSdk = Version.COMPILE_SDK
+    compileSdk {
+        version = release(Version.COMPILE_SDK) { minorApiLevel = Version.COMPILE_SDK_MINOR }
+    }
 
     defaultConfig {
         applicationId = "com.cyrillrx.rpg"

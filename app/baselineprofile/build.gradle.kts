@@ -8,7 +8,9 @@ plugins {
 
 android {
     namespace = "com.cyrillrx.rpg.baselineprofile"
-    compileSdk = Version.COMPILE_SDK
+    compileSdk {
+        version = release(Version.COMPILE_SDK) { minorApiLevel = Version.COMPILE_SDK_MINOR }
+    }
 
     defaultConfig {
         // Baseline-profile generation and macrobenchmark require API 28+.
