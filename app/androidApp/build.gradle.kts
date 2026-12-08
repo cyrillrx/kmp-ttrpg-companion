@@ -26,7 +26,7 @@ android {
     defaultConfig {
         applicationId = "com.cyrillrx.rpg"
         minSdk = Version.MIN_SDK
-        targetSdk = Version.TARGET_SDK
+        targetSdk = Version.COMPILE_SDK
         versionCode = Version.VERSION_CODE
         versionName = Version.APP_VERSION
     }
