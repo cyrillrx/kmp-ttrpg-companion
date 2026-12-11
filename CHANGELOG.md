@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/cyrillrx/kmp-ttrpg-companion/compare/v1.1.0...v1.2.0) (2026-12-08)
+
+
+### Added
+
+* **ui:** scale the description headings below the detail title ([#461](https://github.com/cyrillrx/kmp-ttrpg-companion/issues/461)) ([dfc0304](https://github.com/cyrillrx/kmp-ttrpg-companion/commit/dfc0304a422268ae9710d1ce04f280172568ff5e))
+
 ## [1.1.0](https://github.com/cyrillrx/kmp-ttrpg-companion/compare/v1.0.0...v1.1.0) (2026-12-03)
 
 
