@@ -96,7 +96,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Diable épineux
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

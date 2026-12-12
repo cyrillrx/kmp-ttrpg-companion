@@ -112,7 +112,7 @@ translations:
     - Primordial
   fr:
     name: Cataclysme élémentaire
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

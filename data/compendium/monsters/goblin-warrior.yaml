@@ -92,7 +92,7 @@ translations:
     - Goblin
   fr:
     name: Gobelin, combattant
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Actions
 

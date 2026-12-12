@@ -103,7 +103,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Diable des chaînes
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

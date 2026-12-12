@@ -102,7 +102,7 @@ translations:
     - Gith
   fr:
     name: Githyanki, combattant
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

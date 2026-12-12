@@ -99,7 +99,7 @@ translations:
     - Common plus one other language
   fr:
     name: Prêtre
-    subtype: Clerc
+    subtype: clerc
     description: |-
       ## Actions
 

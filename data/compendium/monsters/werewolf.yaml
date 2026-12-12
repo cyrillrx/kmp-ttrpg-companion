@@ -99,7 +99,7 @@ translations:
     - Common (can't speak in wolf form)
   fr:
     name: Loup-garou
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Traits
 

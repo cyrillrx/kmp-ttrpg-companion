@@ -92,7 +92,7 @@ translations:
     - Draconic
   fr:
     name: Dragon de cuivre, dragonnet
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Actions
 

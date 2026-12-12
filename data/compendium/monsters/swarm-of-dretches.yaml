@@ -93,7 +93,7 @@ translations:
     - Abyssal; telepathy 60 ft. (works only with creatures that understand abyssal)
   fr:
     name: Nuée de dretches
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

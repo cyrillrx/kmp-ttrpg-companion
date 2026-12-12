@@ -95,7 +95,7 @@ translations:
     - Draconic
   fr:
     name: Dragon d'argent, jeune
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Actions
 

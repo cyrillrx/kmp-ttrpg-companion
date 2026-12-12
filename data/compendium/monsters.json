@@ -724,7 +724,7 @@
       },
       "fr": {
         "name": "Dragon noir, adulte",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *flèche acide* (au niveau 3).\n\n***Saignée***. *Corps à corps* : +11, allonge 3 m. *Touché* : 13 (2d6 + 6) dégâts tranchants plus 4 (1d8) dégâts d'acide.\n\n***Incantation***. Le dragon lance l'un des sorts suivants, sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 17, +9 pour toucher) :\n\nÀ volonté : *[[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie)](https://www.aidedd.org/spell/fr/detection-de-la-magie), flèche acide* (au niveau 3), *peur*\n\n1/jour chacun : *communication avec les morts, sphère de vitriol*\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 18, chaque créature dans une Ligne de 18 m de long sur 1,50 m de large. *Échec* : 54 (12d8) dégâts d'acide. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Nuage d'insectes***. *JdS Dextérité* : DD 17, une créature que le dragon voit dans un rayon de 36 m. *Échec* : 22 (4d10) dégâts de poison, et la cible subit un Désavantage aux jets de sauvegarde visant à maintenir sa Concentration, jusqu'à la fin de son tour suivant. *Échec ou réussite* : le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Présence terrifiante***. Le dragon recourt à Incantation pour lancer *peur*. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 21",
         "languages": [
@@ -831,7 +831,7 @@
       },
       "fr": {
         "name": "Dragon bleu, adulte",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *[fracassement](https://www.aidedd.org/spell/fr/fracassement)*.\n\n***Saignée***. *Corps à corps* : +12, allonge 3 m. *Touché* : 16 (2d8 + 7) dégâts tranchants plus 5 (1d10) dégâts de foudre.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 18) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [fracassement](https://www.aidedd.org/spell/fr/fracassement), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite), [main de mage](https://www.aidedd.org/spell/fr/main-de-mage)*\n\n1/jour chacun : *[communication à distance](https://www.aidedd.org/spell/fr/communication-a-distance), [scrutation](https://www.aidedd.org/spell/fr/scrutation)*\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 19, chaque créature dans une Ligne de 27 m de long sur 1,50 m de large. *Échec* : 60 (11d10) dégâts de foudre. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Balayage caudal***. Le dragon effectue une attaque de Saignée.\n\n***Envol furtif***. Le dragon recourt à Incantation pour lancer *[invisibilité](https://www.aidedd.org/spell/fr/invisibilite)* sur lui-même, et il peut voler à concurrence de la moitié de sa Vitesse de vol. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Fracas tonitruant***. Le dragon recourt à Incantation pour lancer *[fracassement](https://www.aidedd.org/spell/fr/fracassement)*. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 22",
         "languages": [
@@ -938,7 +938,7 @@
       },
       "fr": {
         "name": "Dragon d'airain, adulte",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)* ou (B) Souffle soporifique.\n\n***Saignée***. *Corps à corps* : +11, allonge 3 m. *Touché* : 17 (2d10 + 6) dégâts tranchants plus 4 (1d8) dégâts de feu.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 16) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[communication avec les animaux](https://www.aidedd.org/spell/fr/communication-avec-les-animaux), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [illusion mineure](https://www.aidedd.org/spell/fr/illusion-mineure), [rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)*\n\n1/jour chacun : *contrôle du climat,[détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees)*\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 18, chaque créature dans une Ligne de 18 m de long sur 1,50 m de large. *Échec* : 45 (10d8) dégâts de feu. *Réussite* : demi-dégâts.\n\n***Souffle soporifique***. *JdS Constitution* : DD 18, chaque créature dans un Cône de 18 m. *Échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Inconscient pendant 10 minutes. Cet effet prend fin pour la cible si celle-ci subit des dégâts ou si une créature dans un rayon de 1,50 m consacre une action à la réveiller.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Lumière aveuglante***. Le dragon recourt à Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)*.\n\n***Sables brûlants***. *JdS Dextérité* : DD 16, une créature que le dragon voit dans un rayon de 36 m. *Échec* : 27 (6d8) dégâts de feu, et la Vitesse de la cible est réduite de moitié jusqu'à la fin de son tour suivant. *Échec ou réussite* : le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 21",
         "languages": [
@@ -1045,7 +1045,7 @@
       },
       "fr": {
         "name": "Dragon de bronze, adulte",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2) ou (B) Souffle répulsif.\n\n***Saignée***. *Corps à corps* : +12, allonge 3 m. *Touché* : 16 (2d8 + 7) dégâts tranchants plus 5 (1d10) dégâts de foudre.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 17, +10 pour toucher) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[communication avec les animaux](https://www.aidedd.org/spell/fr/communication-avec-les-animaux), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), ~~illusion mineure~~ , [rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2), *[thaumaturgie](https://www.aidedd.org/spell/fr/thaumaturgie)*\n\n1/jour chacun : *[détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees), [respiration aquatique](https://www.aidedd.org/spell/fr/respiration-aquatique)*\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 19, chaque créature dans une Ligne de 27 m de long sur 1,50 m de large. *Échec* : 55 (10d10) dégâts de foudre. *Réussite* : demi-dégâts.\n\n***Souffle répulsif***. *JdS Force* : DD 19, chaque créature dans un Cône de 9 m. *Échec* : la cible est repoussée du dragon sur 18 m en ligne droite et subit l'état À terre.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Coup de tonnerre***. *JdS Constitution* : DD 17, chaque créature dans une Sphère de 6 m de rayon centrée sur un point que le dragon voit dans un rayon de 27 m. *Échec* : 10 (3d6) dégâts de tonnerre, et la cible subit l'état Assourdi jusqu'à la fin de son tour suivant.\n\n***Lumière traçante***. Le dragon recourt à Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2).",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 22",
         "languages": [
@@ -1152,7 +1152,7 @@
       },
       "fr": {
         "name": "Dragon de cuivre, adulte",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *épine mentale* (au niveau 4) ou (B) Souffle ralentissant.\n\n***Saignée***. *Corps à corps* : +11, allonge 3 m. *Touché* : 17 (2d10 + 6) dégâts tranchants plus 4 (1d8) dégâts d'acide.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), épine mentale* (au niveau 4), *[illusion mineure](https://www.aidedd.org/spell/fr/illusion-mineure)*\n\n1/jour chacun : *[image majeure](https://www.aidedd.org/spell/fr/image-majeure), [restauration suprême](https://www.aidedd.org/spell/fr/restauration-supreme)*\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 18, chaque créature dans une Ligne de 18 m de long sur 1,50 m de large. *Échec* : 54 (12d8) dégâts d'acide. *Réussite* : demi-dégâts.\n\n***Souffle ralentissant***. *JdS Constitution* : DD 18, chaque créature dans un Cône de 18 m. *Échec* : la cible voit sa Vitesse réduite de moitié, ne peut pas jouer de Réaction et peut entreprendre une action ou une action Bonus à son tour, mais pas les deux. L'effet persiste jusqu'à la fin de son tour suivant.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Décharge mentale***. Le dragon recourt à Incantation pour lancer *épine mentale* (au niveau 4). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Gloussement magique***. *JdS Charisme* : DD 17, une créature que le dragon voit dans un rayon de 27 m. *Échec* : 24 (7d6) dégâts psychiques. Jusqu'à la fin de son tour suivant, la cible lance 1d6 chaque fois qu'elle effectue un jet de caractéristique ou un jet d'attaque et soustrait le résultat obtenu au jet de d20. *Échec ou réussite* : Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 22",
         "languages": [
@@ -1259,7 +1259,7 @@
       },
       "fr": {
         "name": "Dragon d'or, adulte",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2) ou (B) Souffle affaiblissant.\n\n***Saignée***. *Corps à corps* : +14, allonge 3 m. *Touché* : 17 (2d8 + 8) dégâts tranchants plus 4 (1d8) dégâts de feu.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 21, +13 pour toucher) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2)\n\n1/jour chacun : *[colonne de flamme](https://www.aidedd.org/spell/fr/colonne-de-flamme), zone de vérité*\n\n***Souffle affaiblissant***. *JdS Force* : DD 21, chaque créature non encore affectée par ce souffle dans un Cône de 18 m. *Échec* : la cible subit un Désavantage aux jets de d20 basés sur la Force et soustrait 3 (1d6) à ses jets de dégâts. Elle réitère le JdS à la fin de chacun de ses tours, et met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 21, chaque créature dans un Cône de 18 m. *Échec* : 66 (12d10) dégâts de feu. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Bannissement***. *JdS Charisme* : DD 21, une créature que le dragon voit dans un rayon de 36 m. *Échec* : 10 (3d6) dégâts de force ; la cible subit l'état Incapable d'agir et elle est transportée sur un demi-plan qui ne présente pas de danger jusqu'au début du tour suivant du dragon, puis elle réapparaît en un espace inoccupé au choix du dragon dans un rayon de 36 m de celui-ci. *Échec ou réussite* : Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Lumière traçante***. Le dragon recourt à Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2).",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 24",
         "languages": [
@@ -1366,7 +1366,7 @@
       },
       "fr": {
         "name": "Dragon vert, adulte",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *épine mentale* (au niveau 3).\n\n***Saignée***. *Corps à corps* : +11, allonge 3 m. *Touché* : 15 (2d8 + 6) dégâts tranchants plus 7 (2d6) dégâts de poison.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), épine mentale* (au niveau 3)\n\n1/jour : *quête*\n\n***Souffle empoisonné (recharge 5–6)***. *JdS Constitution* : DD 18, chaque créature dans un Cône de 18 m. *Échec* : 56 (16d6) dégâts de poison. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Invasion mentale***. Le dragon recourt à Incantation pour lancer *épine mentale* (au niveau 3).\n\n***Miasmes nocifs***. *JdS Constitution* : DD 17, chaque créature dans une Sphère de 6 m de rayon centrée sur un point que le dragon voit dans un rayon de 27 m. *Échec* : 7 (2d6) dégâts de poison, et la cible subit un malus de −2 à la CA jusqu'à la fin de son tour suivant. *Échec ou réussite* : le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 22",
         "languages": [
@@ -1473,7 +1473,7 @@
       },
       "fr": {
         "name": "Dragon rouge, adulte",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)*.\n\n***Saignée***. *Corps à corps* : +14, allonge 3 m. *Touché* : 13 (1d10 + 8) dégâts tranchants plus 5 (2d4) dégâts de feu.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 20, +12 pour toucher) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [injonction](https://www.aidedd.org/spell/fr/injonction)* (au niveau 2), *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)*\n\n1/jour : *[boule de feu](https://www.aidedd.org/spell/fr/boule-de-feu)*\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 21, chaque créature dans un Cône de 18 m. *Échec* : 59 (17d6) dégâts de feu. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Autorité naturelle***. Le dragon recourt à Incantation pour lancer *[injonction](https://www.aidedd.org/spell/fr/injonction)* (au niveau 2). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Rayons ignés***. Le dragon recourt à Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)*. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 23",
         "languages": [
@@ -1580,7 +1580,7 @@
       },
       "fr": {
         "name": "Dragon d'argent, adulte",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *couteau de glace* ou (B) Souffle paralysant.\n\n***Saignée***. *Corps à corps* : +13, allonge 3 m. *Touché* : 17 (2d8 + 8) dégâts tranchants plus 4 (1d8) dégâts de froid.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 19, +11 pour toucher) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *couteau de glace,[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), immobilisation de monstre*\n\n1/jour chacun : *tempête de grêle* (au niveau 5), *zone de vérité*\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 20, chaque créature dans un Cône de 18 m. *Échec* : 54 (12d8) dégâts de froid. *Réussite* : demi-dégâts.\n\n***Souffle paralysant***. *JdS Constitution* : DD 20, chaque créature dans un Cône de 18 m. *Premier échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Paralysé et réitère le JdS à la fin de chacun de ses tours ; elle met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée. On ne bouge plus. Le dragon recourt à Incantation pour lancer *immobilisation de monstre*. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Rafale gelée***. *JdS Dextérité* : DD 19, chaque créature dans une Ligne de 18 m de long sur 3 m de large. *Échec* : 14 (4d6) dégâts de froid, et la cible est repoussée du dragon en ligne droite d'un maximum de 9 m. *Réussite* : demi-dégâts uniquement. *Échec ou réussite* : le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 21",
         "languages": [
@@ -1687,7 +1687,7 @@
       },
       "fr": {
         "name": "Dragon blanc, adulte",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Marche sur la glace***. Le dragon peut parcourir et gravir toute surface gelée sans passer par le moindre jet de caractéristique. En outre, tout Terrain difficile composé de glace ou de neige ne lui demande aucune dépense de déplacement supplémentaire.\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +11, allonge 3 m. *Touché* : 13 (2d6 + 6) dégâts tranchants plus 4 (1d8) dégâts de froid.\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 19, chaque créature dans un Cône de 18 m. *Échec* : 54 (12d8) dégâts de froid. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Décharge de gel***. *JdS Constitution* : DD 14, chaque créature dans une Sphère de 9 m de rayon centrée sur un point que le dragon voit dans un rayon de 36 m. *Échec* : 7 (2d6) dégâts de froid, et la Vitesse de la cible est de 0 jusqu'à la fin de son tour suivant. *Échec ou réussite* : Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Présence terrifiante***. Le dragon lance *peur* sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 14). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 21",
         "languages": [
@@ -1890,7 +1890,7 @@
       },
       "fr": {
         "name": "Allosaure",
-        "subtype": "Dinosaure",
+        "subtype": "dinosaure",
         "description": "## Actions\n\n***Griffes***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 8 (1d8 + 4) dégâts tranchants. Si la cible est une créature de taille G ou inférieure et si l'allosaure s'est déplacé en ligne droite d'un minimum de 9 m juste avant de la toucher, la cible subit l'état À terre et l'allosaure peut effectuer contre elle une attaque de Morsure.\n\n***Morsure***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 15 (2d10 + 4) dégâts perforants.",
         "senses": "Perception passive 15",
         "languages": [
@@ -1996,7 +1996,7 @@
       },
       "fr": {
         "name": "Dragon noir, ancien",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *flèche acide* (au niveau 4).\n\n***Saignée***. *Corps à corps* : +15, allonge 4,50 m. *Touché* : 17 (2d8 + 8) dégâts tranchants plus 9 (2d8) dégâts d'acide.\n\n***Incantation***. Le dragon lance l'un des sorts suivants, sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 21, +13 pour toucher) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), flèche acide* (au niveau 4), *peur*\n\n1/jour chacun : *communication avec les morts, création de mort-vivant, sphère de vitriol* (au niveau 4)\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 22, chaque créature dans une Ligne de 27 m de long sur 3 m de large. *Échec* : 67 (15d8) dégâts d'acide. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Nuage d'insectes***. *JdS Dextérité* : DD 21, une créature que le dragon voit dans un rayon de 36 m. *Échec* : 33 (6d10) dégâts de poison, et la cible subit un Désavantage aux jets de sauvegarde visant à maintenir sa Concentration, jusqu'à la fin de son tour suivant. *Échec ou réussite* : Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Présence terrifiante***. Le dragon recourt à Incantation pour lancer *peur*. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 26",
         "languages": [
@@ -2103,7 +2103,7 @@
       },
       "fr": {
         "name": "Dragon bleu, ancien",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *[fracassement](https://www.aidedd.org/spell/fr/fracassement)* (au niveau 3).\n\n***Saignée***. *Corps à corps* : +16, allonge 4,50 m. *Touché* : 18 (2d8 + 9) dégâts tranchants plus 11 (2d10) dégâts de foudre.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 22) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [fracassement](https://www.aidedd.org/spell/fr/fracassement)* (au niveau 3), *[invisibilité](https://www.aidedd.org/spell/fr/invisibilite), [main de mage](https://www.aidedd.org/spell/fr/main-de-mage)*\n\n1/jour chacun : *[communication à distance](https://www.aidedd.org/spell/fr/communication-a-distance), [scrutation](https://www.aidedd.org/spell/fr/scrutation)*\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 23, chaque créature dans une Ligne de 36 m de long sur 3 m de large. *Échec* : 88 (16d10) dégâts de foudre. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Balayage caudal***. Le dragon effectue une attaque de Saignée.\n\n***Envol furtif***. Le dragon recourt à Incantation pour lancer *[invisibilité](https://www.aidedd.org/spell/fr/invisibilite)* sur lui-même, et il peut voler à concurrence de la moitié de sa Vitesse de vol. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Fracas tonitruant***. Le dragon recourt à Incantation pour lancer *[fracassement](https://www.aidedd.org/spell/fr/fracassement)* (au niveau 3). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 27",
         "languages": [
@@ -2210,7 +2210,7 @@
       },
       "fr": {
         "name": "Dragon d'airain, ancien",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Actions attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)* (au niveau 3) ou (B) Souffle soporifique.\n\n***Saignée***. *Corps à corps* : +14, allonge 4,50 m. *Touché* : 19 (2d10 + 8) dégâts tranchants plus 7 (2d6) dégâts de feu.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 20) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[communication avec les animaux](https://www.aidedd.org/spell/fr/communication-avec-les-animaux), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [illusion mineure](https://www.aidedd.org/spell/fr/illusion-mineure), [rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)* (au niveau 3)\n\n1/jour chacun : *contrôle du climat,[détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees)*\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 21, chaque créature dans une Ligne de 27 m de long sur 1,50 m de large. *Échec* : 58 (13d8) dégâts de feu. *Réussite* : demi-dégâts.\n\n***Souffle soporifique***. *JdS Constitution* : DD 21, chaque créature dans un Cône de 27 m. *Échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Inconscient pendant 10 minutes. Cet effet prend fin pour la cible si celle-ci subit des dégâts ou si une créature dans un rayon de 1,50 m consacre une action à la réveiller.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Lumière aveuglante***. Le dragon recourt à Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)* (au niveau 3).\n\n***Sables brûlants***. *JdS Dextérité* : DD 20, une créature que le dragon voit dans un rayon de 36 m. *Échec* : 36 (8d8) dégâts de feu, et la Vitesse de la cible est réduite de moitié jusqu'à la fin de son tour suivant. *Échec ou réussite* : le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 24",
         "languages": [
@@ -2317,7 +2317,7 @@
       },
       "fr": {
         "name": "Dragon de bronze, ancien",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2) ou (B) Souffle répulsif.\n\n***Saignée***. *Corps à corps* : +16, allonge 4,50 m. *Touché* : 18 (2d8 + 9) dégâts tranchants plus 9 (2d8) dégâts de foudre.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 22, +14 pour toucher) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[communication avec les animaux](https://www.aidedd.org/spell/fr/communication-avec-les-animaux), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), ~~illusion mineure~~ , [rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2), *[thaumaturgie](https://www.aidedd.org/spell/fr/thaumaturgie)*\n\n1/jour chacun : *contrôle de l'eau,[détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees), [respiration aquatique](https://www.aidedd.org/spell/fr/respiration-aquatique), [scrutation](https://www.aidedd.org/spell/fr/scrutation)*\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 23, chaque créature dans une Ligne de 36 m de long sur 3 m de large. *Échec* : 82 (15d10) dégâts de foudre. *Réussite* : demi-dégâts.\n\n***Souffle répulsif***. *JdS Force* : DD 23, chaque créature dans un Cône de 9 m. *Échec* : la cible est repoussée du dragon sur 18 m en ligne droite et subit l'état À terre.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Coup de tonnerre***. *JdS Constitution* : DD 22, chaque créature dans une Sphère de 6 m de rayon centrée sur un point que le dragon voit dans un rayon de 36 m. *Échec* : 13 (3d8) dégâts de tonnerre, et la cible subit l'état Assourdi jusqu'à la fin de son tour suivant.\n\n***Lumière traçante***. Le dragon recourt à Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 2).",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 27",
         "languages": [
@@ -2424,7 +2424,7 @@
       },
       "fr": {
         "name": "Dragon de cuivre, ancien",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *épine mentale* (au niveau 5) ou (B) Souffle ralentissant.\n\n***Saignée***. *Corps à corps* : +15, allonge 4,50 m. *Touché* : 19 (2d10 + 8) dégâts tranchants plus 9 (2d8) dégâts d'acide.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 21) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), épine mentale* (au niveau 5), *[illusion mineure](https://www.aidedd.org/spell/fr/illusion-mineure)*\n\n1/jour chacun : *[image majeure](https://www.aidedd.org/spell/fr/image-majeure), image projetée, [restauration suprême](https://www.aidedd.org/spell/fr/restauration-supreme)*\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 22, chaque créature dans une Ligne de 27 m de long sur 3 m de large. *Échec* : 63 (14d8) dégâts d'acide. *Réussite* : demi-dégâts.\n\n***Souffle ralentissant***. *JdS Constitution* : DD 22, chaque créature dans un Cône de 27 m. *Échec* : la cible voit sa Vitesse réduite de moitié, ne peut pas jouer de Réaction et peut entreprendre une action ou une action Bonus à son tour, mais pas les deux. L'effet persiste jusqu'à la fin de son tour suivant.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Décharge mentale***. Le dragon recourt à Incantation pour lancer *épine mentale* (au niveau 5). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Gloussement magique***. *JdS Charisme* : DD 21, une créature que le dragon voit dans un rayon de 36 m. *Échec* : 31 (9d6) dégâts psychiques. Jusqu'à la fin de son tour suivant, la cible lance 1d8 chaque fois qu'elle effectue un jet de caractéristique ou un jet d'attaque et soustrait le résultat obtenu au jet de d20. *Échec ou réussite* : Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 27",
         "languages": [
@@ -2531,7 +2531,7 @@
       },
       "fr": {
         "name": "Dragon d'or, ancien",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 4) ou (B) Souffle affaiblissant.\n\n***Saignée***. *Corps à corps* : +17, allonge 4,50 m. *Touché* : 19 (2d8 + 10) dégâts tranchants plus 9 (2d8) dégâts de feu.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 24, +16 pour toucher) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 4)\n\n1/jour chacun : *[colonne de flamme](https://www.aidedd.org/spell/fr/colonne-de-flamme)* (au niveau 6), *mot de retour, zone de vérité*\n\n***Souffle affaiblissant***. *JdS Force* : DD 24, chaque créature non encore affectée par ce souffle dans un Cône de 27 m. *Échec* : la cible subit un Désavantage aux jets de d20 basés sur la Force et soustrait 5 (1d10) à ses jets de dégâts. Elle réitère le JdS à la fin de chacun de ses tours, et met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 24, chaque créature dans un Cône de 27 m. *Échec* : 71 (13d10) dégâts de feu. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Bannissement***. *JdS Charisme* : DD 24, une créature que le dragon voit dans un rayon de 36 m. *Échec* : 24 (7d6) dégâts de force ; la cible subit l'état Incapable d'agir et elle est transportée sur un demi-plan qui ne présente pas de danger jusqu'au début du tour suivant du dragon, puis elle réapparaît en un espace inoccupé au choix du dragon dans un rayon de 36 m. *Échec ou réussite* : le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Lumière traçante***. Le dragon recourt à Incantation pour lancer *[rayon traçant](https://www.aidedd.org/spell/fr/rayon-tracant)* (au niveau 4).",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 27",
         "languages": [
@@ -2638,7 +2638,7 @@
       },
       "fr": {
         "name": "Dragon vert, ancien",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *épine mentale* (au niveau 5).\n\n***Saignée***. *Corps à corps* : +15, allonge 4,50 m. *Touché* : 17 (2d8 + 8) dégâts tranchants plus 10 (3d6) dégâts de poison.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 21) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), épine mentale* (au niveau 5)\n\n1/jour chacun : *modification de mémoire, quête*\n\n***Souffle empoisonné (recharge 5–6)***. *JdS Constitution* : DD 22, chaque créature dans un Cône de 27 m. *Échec* : 77 (22d6) dégâts de poison. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Invasion mentale***. Le dragon recourt à Incantation pour lancer *épine mentale* (au niveau 5).\n\n***Miasmes nocifs***. *JdS Constitution* : DD 21, chaque créature dans une Sphère de 9 m de rayon centrée sur un point que le dragon voit dans un rayon de 27 m. *Échec* : 17 (5d6) dégâts de poison, et la cible subit un malus de −2 à la CA jusqu'à la fin de son tour suivant. *Échec ou réussite* : le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 27",
         "languages": [
@@ -2745,7 +2745,7 @@
       },
       "fr": {
         "name": "Dragon rouge, ancien",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation d'Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)* (au niveau 3).\n\n***Saignée***. *Corps à corps* : +17, allonge 4,50 m. *Touché* : 19 (2d8 + 10) dégâts tranchants plus 10 (3d6) dégâts de feu.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 23, +15 pour toucher) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [injonction](https://www.aidedd.org/spell/fr/injonction)* (au niveau 2), *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)* (au niveau 3)\n\n1/jour chacun : *[boule de feu](https://www.aidedd.org/spell/fr/boule-de-feu)* (au niveau 6), *[scrutation](https://www.aidedd.org/spell/fr/scrutation)*\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 24, chaque créature dans un Cône de 27 m. *Échec* : 91 (26d6) dégâts de feu. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Autorité naturelle***. Le dragon recourt à Incantation pour lancer *[injonction](https://www.aidedd.org/spell/fr/injonction)* (au niveau 2). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Rayons ignés***. Le dragon recourt à Incantation pour lancer *[rayon ardent](https://www.aidedd.org/spell/fr/rayon-ardent)* (au niveau 3). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 26",
         "languages": [
@@ -2852,7 +2852,7 @@
       },
       "fr": {
         "name": "Dragon d'argent, ancien",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de (A) Incantation pour lancer *couteau de glace* (au niveau 2) ou (B) Souffle paralysant.\n\n***Saignée***. *Corps à corps* : +17, allonge 4,50 m. *Touché* : 19 (2d8 + 10) dégâts tranchants plus 9 (2d8) dégâts de froid.\n\n***Incantation***. Le dragon lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 23, +15 pour toucher) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *couteau de glace* (au niveau 2), *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), immobilisation de monstre*\n\n1/jour chacun : *contrôle du climat, téléportation, tempête de grêle* (au niveau 7), *zone de vérité*\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 24, chaque créature dans un Cône de 27 m. *Échec* : 67 (15d8) dégâts de froid. *Réussite* : demi-dégâts.\n\n***Souffle paralysant***. *JdS Constitution* : DD 24, chaque créature dans un Cône de 27 m. *Premier échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Paralysé et réitère le JdS à la fin de chacun de ses tours ; elle met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée. On ne bouge plus. Le dragon recourt à Incantation pour lancer *immobilisation de monstre*. Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Rafale gelée***. *JdS Dextérité* : DD 23, chaque créature dans une Ligne de 18 m de long sur 3 m de large. *Échec* : 14 (4d6) dégâts de froid, et la cible est repoussée du dragon en ligne droite d'un maximum de 9 m. *Réussite* : demi-dégâts uniquement. *Échec ou réussite* : Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 26",
         "languages": [
@@ -2959,7 +2959,7 @@
       },
       "fr": {
         "name": "Dragon blanc, ancien",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Marche sur la glace***. Le dragon peut parcourir et gravir toute surface gelée sans passer par le moindre jet de caractéristique. En outre, tout Terrain difficile composé de glace ou de neige ne lui demande aucune dépense de déplacement supplémentaire.\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +14, allonge 4,50 m. *Touché* : 17 (2d8 + 8) dégâts tranchants plus 7 (2d6) dégâts de froid.\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 22, chaque créature dans un Cône de 27 m. *Échec* : 63 (14d8) dégâts de froid. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le dragon peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le dragon récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Assaut incisif***. Le dragon se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Saignée.\n\n***Décharge de gel***. *JdS Constitution* : DD 20, chaque créature dans une Sphère de 9 m de rayon centrée sur un point que le dragon voit dans un rayon de 36 m. *Échec* : 14 (4d6) dégâts de froid, et la Vitesse de la cible est de 0 jusqu'à la fin de son tour suivant. *Échec ou réussite* : Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Présence terrifiante***. Le dragon lance *peur* sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 18). Le dragon ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 36 m, Perception passive 23",
         "languages": [
@@ -3758,7 +3758,7 @@
       },
       "fr": {
         "name": "Ankylosaure",
-        "subtype": "Dinosaure",
+        "subtype": "dinosaure",
         "description": "## Actions\n\n***Attaques multiples***. L'ankylosaure effectue deux attaques de Queue.\n\n***Queue***. *Corps à corps* : +6, allonge 3 m. *Touché* : 9 (1d10 + 4) dégâts contondants. Si la cible est une créature de taille TG ou inférieure, elle subit l'état À terre.",
         "senses": "Perception passive 11",
         "languages": [
@@ -3969,7 +3969,7 @@
       },
       "fr": {
         "name": "Arcanaloth",
-        "subtype": "Yugoloth",
+        "subtype": "yugoloth",
         "description": "## Traits\n\n***Restauration fiélonne***. Si l'arcanaloth meurt hors de Géhenne, son corps se dissout en ichor et il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv, quelque part dans Géhenne.\n\n***Résistance à la magie***. L'arcanaloth a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Tome spirituel***. L'arcanaloth possède un grimoire magique. Lorsqu'il le tient ou le transporte, il peut utiliser son action Griffe du ban. Le grimoire a une CA de 17, 35 pv et est immunisé contre les dégâts nécrotiques, de poison et psychiques. Il récupère tous ses points de vie à la fin de chaque tour, mais se désintègre s'il tombe à 0 pv ou si l'arcanaloth meurt. Si le grimoire est détruit, l'arcanaloth peut en créer un nouveau lorsqu'il termine un Repos court ou long.\n\n## Actions\n\n***Attaques multiples***. L'arcanaloth effectue trois attaques de Décharge fiélonne. Il peut remplacer une attaque par une attaque de Griffe du ban.\n\n***Décharge fiélonne***. *Corps à corps ou à distance* : +9, allonge 1,50 m ou portée 36 m. *Touché* : 31 (4d12 + 5) dégâts nécrotiques.\n\n***Griffe du ban (nécessite le tome spirituel)***. *Corps à corps* : +9, allonge 1,50 m. *Touché* : 10 (2d4 + 5) dégâts tranchants plus 19 (3d12) dégâts psychiques. Si la cible est une créature, elle est sujette à l'effet suivant. *JdS Charisme* : DD 17. *Échec* : la cible est piégée dans un demi-plan à l'intérieur du tome spirituel. Tant qu'elle y est prisonnière, elle subit l'état Incapable d'agir. À la fin de chacun de ses tours, la cible renouvelle son jet de sauvegarde et s'échappe du grimoire en cas de réussite. Lorsqu'elle s'échappe, elle réapparaît à l'endroit qu'elle a quitté ou, si cet endroit est occupé, à l'endroit libre le plus proche. Si la cible rate trois de ces jets de sauvegarde dans le demi-plan, elle devient liée au grimoire et ne peut s'en échapper que si le grimoire atteint 0 point de vie.\n\n***Incantation***. L'arcanaloth lance l'un des sorts suivants sans composantes matérielles, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *[modification d'apparence](https://www.aidedd.org/spell/fr/modification-d-apparence), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [identification](https://www.aidedd.org/spell/fr/identification), [main de mage](https://www.aidedd.org/spell/fr/main-de-mage), [prestidigitation](https://www.aidedd.org/spell/fr/prestidigitation)*\n\n1/jour chacun : *[contact avec les plans](https://www.aidedd.org/spell/fr/contact-avec-les-plans), [détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees), [porte dimensionnelle](https://www.aidedd.org/spell/fr/porte-dimensionnelle), [esprit impénétrable](https://www.aidedd.org/spell/mind-blank)*\n\n## Actions Bonus\n\n***Téléportation***. L'arcanaloth se téléporte d'un maximum de 9 m en un espace inoccupé qu'il voit.\n\n## Réactions\n\n***Contresort***. L'arcanaloth lance *[contresort](https://www.aidedd.org/spell/fr/contresort)* en réponse au déclencheur de ce sort, en utilisant la même capacité d'incantation que pour Incantation.",
         "senses": "vision véritable 36 m, Perception passive 17",
         "languages": [
@@ -4175,7 +4175,7 @@
       },
       "fr": {
         "name": "Archélon",
-        "subtype": "Dinosaure",
+        "subtype": "dinosaure",
         "description": "## Traits\n\n***Amphibie***. L'archélon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. L'archélon effectue deux attaques de Morsure.\n\n***Morsure***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 14 (3d6 + 4) dégâts perforants.",
         "senses": "Perception passive 12",
         "languages": [
@@ -4280,7 +4280,7 @@
       },
       "fr": {
         "name": "Archimage",
-        "subtype": "Magicien",
+        "subtype": "magicien",
         "description": "## Traits\n\n***Résistance à la magie***. L'archimage a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Attaques multiples***. L'archimage effectue quatre attaques de Jaillissement arcanique.\n\n***Jaillissement arcanique***. *Corps à corps ou à distance* : +9, allonge 1,50 m ou portée 45 m. *Touché* : 27 (4d10 + 5) dégâts de force.\n\n***Incantation***. L'archimage lance l'un des sorts suivants, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *[armure de mage](https://www.aidedd.org/spell/fr/armure-de-mage)* (compris dans la CA), *[déguisement](https://www.aidedd.org/spell/fr/deguisement), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite), [lumière](https://www.aidedd.org/spell/fr/lumiere), [main de mage](https://www.aidedd.org/spell/fr/main-de-mage), [prestidigitation](https://www.aidedd.org/spell/fr/prestidigitation)*\n\n2/jour chacun : *[éclair](https://www.aidedd.org/spell/fr/eclair)* (au niveau 7), *[vol](https://www.aidedd.org/spell/fr/vol)*\n\n1/jour chacun : *[cône de froid](https://www.aidedd.org/spell/fr/cone-de-froid)* (au niveau 9), *[esprit impénétrable](https://www.aidedd.org/spell/fr/esprit-impenetrable)* (lancé avant un combat), *[scrutation](https://www.aidedd.org/spell/fr/scrutation), [téléportation](https://www.aidedd.org/spell/fr/teleportation)*\n\n## Actions Bonus\n\n***Foulée brumeuse (3/jour)***. Le mage lance *[foulée brumeuse](https://www.aidedd.org/spell/fr/foulee-brumeuse)* , avec la même caractéristique d'incantation que pour Incantation.\n\n## Réactions\n\n***Magie protectrice (3/jour)***. L'archimage lance *[bouclier](https://www.aidedd.org/spell/fr/bouclier)* ou *[contresort](https://www.aidedd.org/spell/fr/contresort)* en réponse au déclencheur du sort correspondant, avec la même caractéristique d'incantation que pour Incantation.",
         "senses": "Perception passive 16",
         "languages": [
@@ -4387,7 +4387,7 @@
       },
       "fr": {
         "name": "Archiprêtre",
-        "subtype": "Clerc",
+        "subtype": "clerc",
         "description": "## Actions\n\n***Attaques multiples***. L'archiprêtre effectue trois attaques d'Éruption radiante.\n\n***Éruption radiante***. *Corps à corps ou à distance* : +9, allonge 1,50 m ou portée 18 m. *Touché* : 27 (4d10 + 5) dégâts radiants.\n\n***Parole divine (recharge 4–6)***. *JdS Sagesse* : DD 17, chaque ennemi dans une Émanation de 6 m centrée sur l'archiprêtre. *Échec* : 21 (6d6) dégâts radiants, et la cible subit l'état Étourdi jusqu'à la fin du prochain tour de l'archiprêtre. *Réussite* : demi-dégâts uniquement.\n\n***Incantation***. L'archiprêtre lance l'un des sorts suivants sans composantes matérielles, la Sagesse étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *lumière,[thaumaturgie](https://www.aidedd.org/spell/fr/thaumaturgie)*\n\n1 fois par jour : *[colonne de flamme](https://www.aidedd.org/spell/fr/colonne-de-flamme)s* (au niveau 6), *[restauration suprême](https://www.aidedd.org/spell/fr/restauration-supreme), rappel à la vie, zone de vérité*\n\n## Actions Bonus\n\n***Soutien divin (3/jour)***. Le prêtre lance *bénédiction,[dissipation de la magie](https://www.aidedd.org/spell/fr/dissipation-de-la-magie), mot de guérison* ou *restauration mineure* , en utilisant la même caractéristique d'incantation que pour Incantation.",
         "senses": "Perception passive 19",
         "languages": [
@@ -5312,7 +5312,7 @@
       },
       "fr": {
         "name": "Balor",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Aura de feu***. À la fin de chacun des tours du balor, chaque créature dans une Émanation de 1,50 m centrée sur le balor subit 13 (3d8) dégâts de feu.\n\n***Résistance à la magie***. Le balor a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Résistance légendaire (3/jour)***. Si le Balor rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n***Spasmes d'agonie***. Le balor explose quand il meurt. *JdS Dextérité* : DD 20, chaque créature dans une Émanation de 9 m centrée sur le balor. *Échec* : 31 (9d6) dégâts de feu plus 31 (9d6) dégâts de force. *Réussite* : demi-dégâts. *Échec ou réussite* : si le balor meurt hors des Abysses, il acquiert aussitôt un nouveau corps et revient à la vie avec tous ses pv quelque part dans les Abysses.\n\n## Actions\n\n***Attaques multiples***. Le balor effectue une attaque de Fouet embrasé et une de Lame de foudre.\n\n***Fouet embrasé***. *Corps à corps* : +14, allonge 9 m. *Touché* : 18 (3d6 + 8) dégâts de force plus 17 (5d6) dégâts de feu. Si la cible est une créature de taille TG ou inférieure, le balor la tire directement vers lui d'un maximum de 7,50 m, et la cible subit l'état À terre.\n\n***Lame de foudre***. *Corps à corps* : +14, allonge 3 m. *Touché* : 21 (3d8 + 8) dégâts de force plus 22 (4d10) dégâts de foudre, et la cible ne peut pas jouer de Réaction jusqu'au début du tour suivant du balor.\n\n## Actions Bonus\n\n***Téléportation***. Le balor téléporte un démon consentant situé dans un rayon de 3 m (ou lui-même) d'un maximum de 18 m vers un espace inoccupé qu'il voit.",
         "senses": "vision véritable 36 m, Perception passive 19",
         "languages": [
@@ -5950,7 +5950,7 @@
       },
       "fr": {
         "name": "Diable barbelé",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Peau barbelée***. Au début de chacun de ses tours, le diable barbelé inflige 5 (1d10) dégâts perforants à toute créature qui l'agrippe ou que lui-même agrippe.\n\n***Résistance à la magie***. Le diable a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration diabolique***. Si le diable meurt hors des Neuf Enfers, son corps disparaît dans un nuage de fumée sulfureuse, tandis qu'il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv quelque part dans les Neuf Enfers.\n\n## Actions\n\n***Attaques multiples***. Le diable effectue une attaque de Griffes et une de Queue, ou bien il effectue deux attaques de Jet de flammes.\n\n***Griffes***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 10 (2d6 + 3) dégâts perforants. Si la cible est une créature de taille G ou inférieure, elle subit l'état Agrippé (évasion DD 13) par les deux griffes.\n\n***Queue***. *Corps à corps* : +6, allonge 3 m. *Touché* : 14 (2d10 + 3) dégâts tranchants.\n\n***Jet de flammes***. *À distance* : +5, portée 45 m. *Touché* : 17 (5d6) dégâts de feu. Si la cible est un objet inflammable qui n'est porté par personne, elle s'embrase.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 18",
         "languages": [
@@ -6055,7 +6055,7 @@
       },
       "fr": {
         "name": "Barlgura",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Restauration démoniaque***. Si le barlgura meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n## Actions\n\n***Attaques multiples***. Le barlgura effectue une attaque de Morsure accablante et deux attaques de Rossée.\n\n***Morsure accablante***. *Corps à corps* : +7, allonge 1,50 m. *Touché* : 11 (2d6 + 4) dégâts perforants plus 13 (2d12) dégâts psychiques.\n\n***Rossée***. *Corps à corps* : +7, allonge 1,50 m. *Touché* : 9 (1d10 + 4) dégâts contondants. Si la cible est une créature G ou inférieure, elle subit l'état À terre.\n\n***Incantation***. Le barlgura lance l'un des sorts suivants sans composantes matérielles, la Sagesse étant sa caractéristique d'incantation (DD de sauvegarde 13) :\n\n2/jour chacun : *[déguisement](https://www.aidedd.org/spell/fr/deguisement), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite)* (soi-même uniquement)\n\n1/jour chacun : *[enchevêtrement](https://www.aidedd.org/spell/fr/enchevetrement), [assassin fantasmal](https://www.aidedd.org/spell/fr/assassin-imaginaire)* (au niveau 6)\n\n## Actions Bonus\n\n***Bond***. Le barlgura effectue un saut d'un maximum de 12 m en dépensant 3 m de déplacement.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 15",
         "languages": [
@@ -6366,7 +6366,7 @@
       },
       "fr": {
         "name": "Diable barbu",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Résistance à la magie***. Le diable a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Attaques multiples***. Le diable effectue une attaque de Barbe et une de Coutille infernale.\n\n***Barbe***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 7 (1d8 + 3) dégâts perforants, et la cible subit l'état Empoisonné jusqu'au début du tour suivant du diable. Tant que persiste l'empoisonnement, la cible ne peut pas récupérer de points de vie.\n\n***Coutille infernale***. *Corps à corps* : +5, allonge 3 m. *Touché* : 8 (1d10 + 3) dégâts tranchants. Si la cible est une créature et ne souffre pas déjà d'une plaie infernale, elle est soumise à l'effet suivant. *JdS Constitution* : DD 12. *Échec* : la cible subit une plaie infernale. Ainsi blessée, la cible perd 5 (1d10) points de vie au début de chacun de ses tours. La plaie se referme au bout de 1 minute, si un sort lui restitue des points de vie ou si elle-même ou une créature dans un rayon de 1,50 m d'elle consacre une action à panser la plaie et réussit un jet de Sagesse (Médecine) DD 12.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 10",
         "languages": [
@@ -7497,7 +7497,7 @@
       },
       "fr": {
         "name": "Dragon noir, dragonnet",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 5 (1d6 + 2) dégâts tranchants plus 2 (1d4) dégâts d'acide.\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 11, chaque créature dans une Ligne de 4,50 m de long sur 1,50 m de large. *Échec* : 22 (5d8) dégâts d'acide. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -7802,7 +7802,7 @@
       },
       "fr": {
         "name": "Blob d'annihilation",
-        "subtype": "Titan",
+        "subtype": "titan",
         "description": "## Traits\n\nImplosion astrale.\n\nRésistance légendaire (4/jour).\n\nRésistance à la magie.\n\n## Actions\n\nAttaques multiples.\n\nPseudopode.\n\nEnveloppement.\n\nAmas entraveur.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3.\n\nDécomposition.\n\nChiquenaude visqueuse.\n\nHappement.",
         "senses": "Vision aveugle 36 m, Perception passive 13",
         "languages": []
@@ -8006,7 +8006,7 @@
       },
       "fr": {
         "name": "Dragon bleu, dragonnet",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 8 (1d10 + 3) dégâts tranchants plus 3 (1d6) dégâts de foudre.\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 12, chaque créature dans une Ligne de 9 m de long sur 1,50 m de large. *Échec* : 21 (6d6) dégâts de foudre. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -8318,7 +8318,7 @@
       },
       "fr": {
         "name": "Diable osseux",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Résistance à la magie***. Le diable a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration diabolique***. Si le diable meurt hors des Neuf Enfers, son corps disparaît dans un nuage de fumée sulfureuse, tandis qu'il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv quelque part dans les Neuf Enfers.\n\n## Actions\n\n***Attaques multiples***. Le diable effectue deux attaques de Griffe et une de Dard infernal.\n\n***Dard infernal***. *Corps à corps* : +8, allonge 3 m. *Touché* : 15 (2d10 + 4) dégâts perforants plus 18 (4d8) dégâts de poison, et la cible subit l'état Empoisonné jusqu'au début du tour suivant du diable. Ainsi Empoisonnée, la cible ne peut pas récupérer de points de vie.\n\n***Griffe***. *Corps à corps* : +8, allonge 3 m. *Touché* : 13 (2d8 + 4) dégâts tranchants.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 12",
         "languages": [
@@ -8524,7 +8524,7 @@
       },
       "fr": {
         "name": "Dragon d'airain, dragonnet",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Actions\n\n***Saignée***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 7 (1d10 + 2) dégâts tranchants.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 11, chaque créature dans une Ligne de 6 m de long sur 1,50 m de large. *Échec* : 14 (4d6) dégâts de feu. *Réussite* : demi-dégâts.\n\n***Souffle soporifique***. *JdS Constitution* : DD 11, chaque créature dans un Cône de 4,50 m. *Échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Inconscient pendant 1 minute. Cet effet prend fin pour la cible si celle-ci subit des dégâts ou si une créature dans un rayon de 1,50 m consacre une action à la réveiller.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -8726,7 +8726,7 @@
       },
       "fr": {
         "name": "Dragon de bronze, dragonnet",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 8 (1d10 + 3) dégâts tranchants.\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 12, chaque créature dans une Ligne de 12 m de long sur 1,50 m de large. *Échec* : 16 (3d10) dégâts de foudre. *Réussite* : demi-dégâts.\n\n***Souffle répulsif***. *JdS Force* : DD 12, chaque créature dans un Cône de 9 m. *Échec* : la cible est repoussée du dragon sur 9 m en ligne droite et subit l'état À terre.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -8936,7 +8936,7 @@
       },
       "fr": {
         "name": "Gobelours, traqueur",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Traits\n\n***Rapt***. Le gobelours n'a pas besoin de dépenser de déplacement supplémentaire pour déplacer une créature qu'il agrippe.\n\n## Actions\n\n***Attaques multiples***. Le gobelours effectue deux attaques de Javeline ou de Morgenstern.\n\n***Javeline***. *Corps à corps ou à distance* : +5, allonge 3 m ou portée 9/36 m. *Touché* : 13 (3d6 + 3) dégâts perforants.\n\n***Morgenstern***. *Corps à corps* : +5 (avec Avantage si la cible est agrippée par le gobelours), allonge 3 m. *Touché* : 12 (2d8 + 3) dégâts perforants.\n\n## Actions Bonus\n\n***Lutte rapide***. *JdS Dextérité* : DD 13, une créature de taille M ou inférieure que le gobelours voit dans un rayon de 3 m. *Échec* : la cible subit l'état Agrippé (évasion DD 13).",
         "senses": "Vision dans le noir 18 m, Perception passive 11",
         "languages": [
@@ -9039,7 +9039,7 @@
       },
       "fr": {
         "name": "Gobelours, combattant",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Traits\n\n***Rapt***. Le gobelours n'a pas besoin de dépenser de déplacement supplémentaire pour déplacer une créature qu'il agrippe.\n\n## Actions\n\n***Empoignade***. *Corps à corps* : +4, allonge 3 m. *Touché* : 9 (2d6 + 2) dégâts contondants. Si la cible est une créature de taille M ou inférieure, elle subit l'état Agrippé (évasion DD 12).\n\n***Marteau léger***. *Corps à corps ou à distance* : +4 (avec Avantage si la cible est agrippée par le gobelours), allonge 3 m ou portée 6/18 m. *Touché* : 9 (3d4 + 2) dégâts contondants.",
         "senses": "Vision dans le noir 18 m, Perception passive 10",
         "languages": [
@@ -10286,7 +10286,7 @@
       },
       "fr": {
         "name": "Diable des chaînes",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Résistance à la magie***. Le diable a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration diabolique***. Si le diable meurt hors des Neuf Enfers, son corps disparaît dans un nuage de fumée sulfureuse, tandis qu'il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv quelque part dans les Neuf Enfers.\n\n## Actions\n\n***Attaques multiples***. Le diable effectue deux attaques de Chaîne et recourt à Invocation de chaîne infernale.\n\n***Chaîne***. *Corps à corps* : +7, allonge 3 m. *Touché* : 11 (2d6 + 4) dégâts tranchants. Si la cible est une créature de taille G ou inférieure, elle subit l'état Agrippé (évasion DD 14) par l'une des deux chaînes, ainsi que l'état Entravé tant qu'elle est agrippée.\n\n***Invocation de chaîne infernale***. Le diable invoque une chaîne de feu afin d'entraver une créature. *JdS Dextérité* : DD 15, une créature que le diable voit dans un rayon de 18 m. *Échec* : 9 (2d4 + 4) dégâts de feu et la cible subit l'état Entravé jusqu'à la fin du tour suivant du diable, stade auquel la chaîne disparaît. Si la cible est de taille G ou inférieure, le diable la déplace vers lui d'un maximum de 9 m en ligne droite. *Réussite* : la chaîne disparaît.\n\n## Réactions\n\n***Regard dérangeant***. *Déclencheur* : une créature que le diable voit commence son tour dans un rayon de 9 m du diable et peut le voir. *Conséquences—JdS Sagesse* : DD 15, la créature ayant déclenché la Réaction. *Échec* : la cible subit l'état Effrayé jusqu'à la fin de son tour suivant. *Réussite* : la cible est immunisée contre le Regard dérangeant de ce diable pendant 24 heures.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 11",
         "languages": [
@@ -10391,7 +10391,7 @@
       },
       "fr": {
         "name": "Chasme",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Restauration démoniaque***. Si le chasme meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n***Résistance à la magie***. Le chasme a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Pattes d'araignée***. Le chasme peut parcourir les parois les plus difficiles à escalader, y compris les plafonds, sans passer par un jet de caractéristique.\n\n## Actions\n\n***Trompe***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 16 (4d6 + 2) dégâts perforants plus 21 (6d6) dégâts nécrotiques. Si la cible est une créature, son maximum de points de vie diminue d'un montant égal aux dégâts nécrotiques subis.\n\n## Actions Bonus\n\n***Bourdonnement***. *JdS Constitution* : DD 12, chaque créature dans une Émanation de 9 m centrée sur le chasme (les démons réussissent automatiquement ce jet). *Échec* : la cible subit l'état Inconscient et doit refaire le jet à la fin de chacun de ses tours. Elle réussit automatiquement après 10 minutes, ou si elle subit des dégâts, ou encore si une créature dans un rayon de 1,50 m autour d'elle prend une action pour vider une fiole d'eau bénite sur elle. *Réussite* : la cible est immunisée contre le Bourdonnement de ce chasme pendant 24 heures.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 36 m, Perception passive 15",
         "languages": [
@@ -11210,7 +11210,7 @@
       },
       "fr": {
         "name": "Colosse",
-        "subtype": "Titan",
+        "subtype": "titan",
         "description": "## Traits\n\nForme immuable.\n\nRésistance légendaire (4/jour).\n\nRésistance à la magie.\n\nMonstre de siège.\n\n## Actions\n\nAttaques multiples.\n\nCoup.\n\nRayon radiant.\n\nFaisceau divin (recharge 5–6).\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3.\n\nChâtiment.\n\nFoulée écrasante.",
         "senses": "vision véritable 90 m, Perception passive 10",
         "languages": [
@@ -11618,7 +11618,7 @@
       },
       "fr": {
         "name": "Dragon de cuivre, dragonnet",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Actions\n\n***Saignée***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 7 (1d10 + 2) dégâts tranchants.\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 11, chaque créature dans une Ligne de 6 m de long sur 1,50 m de large. *Échec* : 18 (4d8) dégâts d'acide. *Réussite* : demi-dégâts.\n\n***Souffle ralentissant***. *JdS Constitution* : DD 11, chaque créature dans un Cône de 4,50 m. *Échec* : la cible voit sa Vitesse réduite de moitié, ne peut pas jouer de Réaction et peut entreprendre une action ou une action Bonus à son tour, mais pas les deux. L'effet persiste jusqu'à la fin de son tour suivant.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -12655,7 +12655,7 @@
       },
       "fr": {
         "name": "Dao",
-        "subtype": "Génie",
+        "subtype": "génie",
         "description": "## Traits\n\nDéplacement tellurique.\n\nRestauration élémentaire.\n\nRésistance à la magie.\n\nSouhaits.\n\n## Actions\n\nAttaques multiples.\n\nMaillet terrien.\n\nExplosion terreuse.\n\nIncantation.",
         "senses": "Vision dans le noir 36 m, Perception passive 11",
         "languages": [
@@ -13381,7 +13381,7 @@
       },
       "fr": {
         "name": "Tyramort",
-        "subtype": "Tyrannoeil",
+        "subtype": "tyrannoeil",
         "description": "## Traits\n\nRésistance légendaire (3/jour, ou 4/jour dans son antre).\n\n## Actions\n\nAttaques multiples.\n\nMorsure.\n\nRayons oculaires.\n\n## Actions Bonus\n\nCône d'énergie négative.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre).\n\nMastication.\n\nRegard de biais.",
         "senses": "Vision dans le noir 36 m, Perception passive 22",
         "languages": [
@@ -13694,7 +13694,7 @@
       },
       "fr": {
         "name": "Déva",
-        "subtype": "Ange",
+        "subtype": "ange",
         "description": "## Traits\n\n***Résistance à la magie***. Le déva a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration exaltée***. Si le déva meurt hors du Mont Céleste, son corps disparaît et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part sur le Mont Céleste.\n\n## Actions\n\n***Attaques multiples***. Le déva effectue deux attaques de Masse sainte.\n\n***Masse sainte***. *Corps à corps* : +8, allonge 1,50 m. *Touché* : 7 (1d6 + 4) dégâts contondants plus 18 (4d8) dégâts radiants.\n\n***Incantation***. Le déva lance l'un des sorts suivants, sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *[changement de forme](https://www.aidedd.org/spell/fr/changement-de-forme)* (Bête ou Humanoïde uniquement, le sort ne fait pas gagner de points de vie temporaires, ni Concentration ni points de vie temporaires nécessaires pour maintenir le sort), *[détection du mal et du bien](https://www.aidedd.org/spell/fr/detection-du-mal-et-du-bien)*\n\n1/jour chacun : *communion, rappel à la vie*\n\n## Actions Bonus\n\n***Soutien divin (2/jour)***. Le déva lance *[délivrance des malédictions](https://www.aidedd.org/spell/fr/delivrance-des-maledictions), restauration partielle* ou *soins* , avec la même caractéristique d'incantation que pour Incantation.",
         "senses": "Vision dans le noir 36 m, Perception passive 19",
         "languages": [
@@ -14110,7 +14110,7 @@
       },
       "fr": {
         "name": "Djinn",
-        "subtype": "Génie",
+        "subtype": "génie",
         "description": "## Traits\n\n***Résistance à la magie***. Le djinn a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration élémentaire***. Si le djinn meurt hors du Plan Élémentaire de l'Air, son corps se dissipe en brume et il en acquiert un nouveau en 1d4 jours, pour revenir à la vie avec tous ses pv quelque part dans le Plan de l'Air.\n\n***Souhaits***. Le djinn a 30 % de chances de connaître le sort *souhait*. Si tel est le cas, il ne peut le lancer que pour une créature autre qu'un génie, qui doit communiquer son souhait d'une manière intelligible pour le djinn. Si le djinn lance le sort pour la créature, il ne subit pas les effets délétères normalement liés à cette épreuve. Après que le djinn a lancé trois fois ce sort, il doit attendre 365 jours pour pouvoir le relancer.\n\n## Actions\n\n***Attaques multiples***. Le djinn effectue trois attaques, réparties à sa guise entre Lame d'orage et Trait d'orage.\n\n***Lame d'orage***. *Corps à corps* : +9, allonge 1,50 m. *Touché* : 12 (2d6 + 5) dégâts tranchants plus 7 (2d6) dégâts de foudre.\n\n***Trait d'orage***. *À distance* : +9, portée 36 m. *Touché* : 13 (3d8) dégâts de tonnerre. Si la cible est une créature de taille G ou inférieure, elle subit l'état À terre.\n\n***Création de tourbillon***. Le djinn invoque un tourbillon en un point qu'il voit dans un rayon de 36 m. Le tourbillon emplit un Cylindre de 6 m de rayon et 18 m de haut, centré sur ce point. Le tourbillon persiste jusqu'à ce que cesse la Concentration du djinn sur lui. Le djinn peut déplacer le tourbillon d'un maximum de 6 m au début de chacun de ses tours. Chaque fois que le tourbillon pénètre dans l'espace d'une créature ou qu'une créature entre dans le tourbillon, celle-ci est soumise à l'effet suivant. *JdS Force* : DD 17 (une même créature n'effectue en aucun cas ce JdS plus d'une fois par tour et le djinn n'est pas affecté). *Échec* : Tant qu'elle est dans le tourbillon, la cible subit l'état Entravé et se déplace avec le tourbillon. Au début de chacun de ses tours, la cible Entravée subit 21 (6d6) dégâts de tonnerre. La cible réitère le JdS à la fin de chacun de ses tours et met un terme à l'effet sur elle-même en cas de réussite.\n\n***Incantation***. Le djinn lance l'un des sorts suivants, sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [détection du mal et du bien](https://www.aidedd.org/spell/fr/detection-du-mal-et-du-bien)*\n\n2/jour chacun : *création de nourriture et d'eau* (peut produire du vin plutôt que de l'eau), *don des langues, vent divin*\n\n1/jour chacun : *création,[changement de plan](https://www.aidedd.org/spell/fr/changement-de-plan), forme gazeuse, [image majeure](https://www.aidedd.org/spell/fr/image-majeure), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite)*",
         "senses": "Vision dans le noir 36 m, Perception passive 13",
         "languages": [
@@ -14730,7 +14730,7 @@
       },
       "fr": {
         "name": "Dretch",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Actions\n\n***Saignée***. *Corps à corps* : +3, allonge 1,50 m. *Touché* : 4 (1d6 + 1) dégâts tranchants.\n\n***Nuage fétide (1/jour)***. *JdS Constitution* : DD 11, chaque créature dans une Émanation de 3 m centrée sur le dretch. *Échec* : la cible subit l'état Empoisonné jusqu'à la fin de son tour suivant. Tant qu'elle est ainsi Empoisonnée, la créature ne peut pas jouer de Réaction et n'a droit qu'à une action ou une action Bonus lors de son tour (pas les deux).",
         "senses": "Vision dans le noir 18 m, Perception passive 9",
         "languages": [
@@ -15451,7 +15451,7 @@
       },
       "fr": {
         "name": "Éfrit",
-        "subtype": "Génie",
+        "subtype": "génie",
         "description": "## Traits\n\n***Résistance à la magie***. L'éfrit a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration élémentaire***. Si l'éfrit meurt hors du Plan Élémentaire du Feu, son corps se réduit en cendres et il en acquiert un nouveau en 1d4 jours, pour revenir à la vie avec tous ses pv quelque part dans le Plan du Feu.\n\n***Souhaits***. L'éfrit a 30 % de chances de connaître le sort *souhait*. Si tel est le cas, il ne peut le lancer que pour une créature autre qu'un génie, qui doit communiquer son souhait d'une manière intelligible pour l'éfrit. Si l'éfrit lance le sort pour la créature, il ne subit pas les effets délétères normalement liés à cette épreuve. Après que l'éfrit a lancé trois fois ce sort, il doit attendre 365 jours pour pouvoir le relancer.\n\n## Actions\n\n***Attaques multiples***. L'éfrit effectue trois attaques, réparties à sa guise entre Lame incandescente et Jet de flammes.\n\n***Lame incandescente***. *Corps à corps* : +10, allonge 1,50 m. *Touché* : 13 (2d6 + 6) dégâts tranchants plus 13 (2d12) dégâts de feu.\n\n***Jet de flammes***. *À distance* : +8, portée 36 m. *Touché* : 24 (7d6) dégâts de feu.\n\n***Incantation***. L'éfrit lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 16) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), élémentalisme*\n\n1/jour chacun : *[changement de plan](https://www.aidedd.org/spell/fr/changement-de-plan), don des langues, forme gazeuse, [image majeure](https://www.aidedd.org/spell/fr/image-majeure), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite), mur de feu* (au niveau 7)",
         "senses": "Vision dans le noir 36 m, Perception passive 12",
         "languages": [
@@ -15558,7 +15558,7 @@
       },
       "fr": {
         "name": "Cataclysme élémentaire",
-        "subtype": "Titan",
+        "subtype": "titan",
         "description": "## Traits\n\nDéplacement tellurique.\n\nRésistance légendaire (4/jour).\n\nMonstre de siège.\n\n## Actions\n\nAttaques multiples.\n\nDécharge élémentaire.\n\nÉvénement cataclysmique (recharge 4–6).\n\nContrôle du climat.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3.\n\nÉruption.\n\nDéplacement cataclysmal.",
         "senses": "vision véritable 45 m, Perception passive 12",
         "languages": [
@@ -16071,7 +16071,7 @@
       },
       "fr": {
         "name": "Empyréen iota",
-        "subtype": "Titan",
+        "subtype": "titan",
         "description": "## Traits\n\nDéplacement intangible.\n\nRésistance à la magie.\n\n## Actions\n\nSanction d'Outre-monde.\n\nIncantation.\n\n## Actions Bonus\n\nMot de guérison (1/jour).",
         "senses": "vision véritable 9 m, Perception passive 15",
         "languages": [
@@ -16176,7 +16176,7 @@
       },
       "fr": {
         "name": "Empyréen",
-        "subtype": "Titan",
+        "subtype": "titan",
         "description": "## Traits\n\nRésistance légendaire (4/jour).\n\nRésistance à la magie.\n\n## Actions\n\nAttaques multiples.\n\nArme sacrée.\n\nRayon divin.\n\nIncantation.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3.\n\nGalvanisation.\n\nRaz-de-gloire.\n\nChâtiment.",
         "senses": "vision véritable 36 m, Perception passive 23",
         "languages": [
@@ -16282,7 +16282,7 @@
       },
       "fr": {
         "name": "Érinye",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Corde magique***. L'érinye possède une corde magique. Tant qu'elle la porte sur elle, elle peut recourir à l'action Rets implacables. La corde présente le profil suivant : CA 20, 90 pv, Immunité contre les dégâts psychiques et de poison. La corde est réduite en poussière si elle tombe à 0 point de vie, se trouve à 1,50 m ou plus de l'érinye pendant au moins 1 heure ou si l'érinye meurt. Si la corde subit des dégâts ou est détruite, l'érinye peut la restaurer entièrement en terminant un Repos court ou long.\n\n***Résistance à la magie***. L'érinye a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration diabolique***. Si l'érinye meurt hors des Neuf Enfers, son corps disparaît dans un nuage de fumée sulfureuse et elle en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Neuf Enfers.\n\n## Actions\n\n***Attaques multiples***. L'érinye effectue trois attaques d'Épée flétrissante et peut recourir à Rets implacables.\n\n***Épée flétrissante***. *Corps à corps* : +8, allonge 1,50 m. *Touché* : 13 (2d8 + 4) dégâts tranchants plus 11 (2d10) dégâts nécrotiques.\n\n***Rets implacables (corde magique requise)***. *JdS Force* : DD 16, une créature que l'érinye voit dans un rayon de 36 m. *Échec* : 14 (4d6) dégâts de force, et la cible subit l'état Entravé jusqu'à ce que la corde soit détruite, que l'érinye la libère par une action Bonus ou que l'érinye recoure de nouveau à Rets implacables.\n\n## Réactions\n\n***Parade***. *Déclencheur* : l'érinye est touchée par un jet d'attaque de corps à corps alors qu'elle tient une arme. *Conséquences* : l'érinye ajoute 4 à sa CA contre cette attaque, ce qui peut la faire rater.",
         "senses": "vision véritable 36 m, Perception passive 16",
         "languages": [
@@ -22198,7 +22198,7 @@
       },
       "fr": {
         "name": "Githyanki, dracomancien",
-        "subtype": "Gith",
+        "subtype": "gith",
         "description": "## Actions\n\nAttaques multiples.\n\nFrappe draconique.\n\nSouffle du dragon invoqué (recharge 5–6).\n\nIncantation.\n\n## Actions Bonus\n\nFoulée brumeuse (3/jour).",
         "senses": "Vision aveugle 9 m, Perception passive 18",
         "languages": [
@@ -22307,7 +22307,7 @@
       },
       "fr": {
         "name": "Githyanki, chevalier",
-        "subtype": "Gith",
+        "subtype": "gith",
         "description": "## Actions\n\nAttaques multiples.\n\nÉpée d'argent.\n\nIncantation.\n\n## Actions Bonus\n\nFoulée brumeuse (2/jour).",
         "senses": "Perception passive 12",
         "languages": [
@@ -22415,7 +22415,7 @@
       },
       "fr": {
         "name": "Githyanki, combattant",
-        "subtype": "Gith",
+        "subtype": "gith",
         "description": "## Actions\n\nAttaques multiples.\n\nLame psi.\n\nIncantation.\n\n## Actions Bonus\n\nFoulée brumeuse (2/jour).",
         "senses": "Perception passive 11",
         "languages": [
@@ -22524,7 +22524,7 @@
       },
       "fr": {
         "name": "Githzerai, moine",
-        "subtype": "Gith",
+        "subtype": "gith",
         "description": "## Actions\n\nAttaques multiples.\n\nFrappe psi.\n\nIncantation.\n\n## Actions Bonus\n\nBond psi (2/jour).\n\n## Réactions\n\nDéfense psionique (2/jour).",
         "senses": "Perception passive 14",
         "languages": [
@@ -22633,7 +22633,7 @@
       },
       "fr": {
         "name": "Githzerai, psion",
-        "subtype": "Gith",
+        "subtype": "gith",
         "description": "## Actions\n\nAttaques multiples.\n\nDistorsion psychique.\n\nIncantation.\n\n## Réactions\n\nDéfense psionique.",
         "senses": "Perception passive 18",
         "languages": [
@@ -22742,7 +22742,7 @@
       },
       "fr": {
         "name": "Githzerai, zerth",
-        "subtype": "Gith",
+        "subtype": "gith",
         "description": "## Actions\n\nAttaques multiples.\n\nFrappe psi.\n\nIncantation.\n\n## Actions Bonus\n\nBond psi (2/jour).\n\n## Réactions\n\nDéfense psionique (2/jour).",
         "senses": "Perception passive 16",
         "languages": [
@@ -22850,7 +22850,7 @@
       },
       "fr": {
         "name": "Glabrezu",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Résistance à la magie***. Le glabrezu a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration démoniaque***. Si le glabrezu meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n## Actions\n\n***Attaques multiples***. Le glabrezu effectue deux attaques de Pince et recourt à Incantation ou Rincée.\n\n***Pince***. *Corps à corps* : +9, allonge 3 m. *Touché* : 16 (2d10 + 5) dégâts tranchants. Si la cible est une créature de taille M ou inférieure, elle subit l'état Agrippé (évasion DD 15) par l'une des deux pinces.\n\n***Incantation***. Le glabrezu lance l'un des sorts suivants sans composantes matérielles, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 16) :\n\nÀ volonté : *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [dissipation de la magie](https://www.aidedd.org/spell/fr/dissipation-de-la-magie), ténèbres*\n\n1/jour chacun : *confusion, mot de pouvoir étourdissant, vol*\n\n***Rincée***. *JdS Dextérité* : DD 17, une créature Agrippée par le glabrezu. *Échec* : 15 (3d6 + 5) dégâts contondants. *Réussite* : demi-dégâts.",
         "senses": "vision véritable 36 m, Perception passive 17",
         "languages": [
@@ -23584,7 +23584,7 @@
       },
       "fr": {
         "name": "Gobelin, chef",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Actions\n\n***Attaques multiples***. Le gobelin effectue deux attaques, réparties à sa guise entre Cimeterre et Arc court.\n\n***Cimeterre***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 5 (1d6 + 2) dégâts tranchants, plus 2 (1d4) dégâts tranchants si le jet d'attaque avait un Avantage.\n\n***Arc court***. *À distance* : +4, portée 24/96 m. *Touché* : 5 (1d6 + 2) dégâts perforants, plus 2 (1d4) dégâts perforants si le jet d'attaque avait un Avantage.\n\n## Actions Bonus\n\n***Fuite agile***. Le gobelin entreprend l'action Désengagement ou Furtivité.\n\n## Réactions\n\n***Attaque redirigée***. *Déclencheur* : une créature que le gobelin voit effectue un jet d'attaque contre lui. *Conséquences* : le gobelin choisit un allié de taille P ou M dans un rayon de 1,50 m. Le gobelin et cet allié échangent leurs places ; l'allié devient la nouvelle cible de l'attaque.",
         "senses": "Vision dans le noir 18 m, Perception passive 9",
         "languages": [
@@ -23687,7 +23687,7 @@
       },
       "fr": {
         "name": "Gobelin, maléficeur",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Actions\n\n***Attaques multiples***. Le gobelin effectue deux attaques de Bâton à maléfice. Il peut remplacer une attaque par l'utilisation d'Incantation.\n\n***Bâton à maléfice***. *Corps à corps ou à distance* : +5, allonge 1,50 m ou portée 18 m. *Touché* : 12 (2d8 + 3) dégâts psychiques.\n\n***Incantation***. Le gobelin lance l'un des sorts suivants, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 13) :\n\nÀ volonté : *[illusion mineure](https://www.aidedd.org/spell/fr/illusion-mineure)*\n\n1 /jour chacun : *[cécité/surdité](https://www.aidedd.org/spell/fr/cecite-surdite), [lueurs féeriques](https://www.aidedd.org/spell/fr/lueurs-feeriques), [graisse](https://www.aidedd.org/spell/fr/graisse)*\n\n## Réactions\n\n***Mauvais sort***. *Déclencheur* : une créature que le gobelin peut voir effectue un jet d'attaque. *Conséquences—JdS Sagesse* : DD 13, la créature ayant déclenché la Réaction. *Échec* : l'attaque rate.",
         "senses": "Vision dans le noir 18 m, Perception passive 10",
         "languages": [
@@ -23790,7 +23790,7 @@
       },
       "fr": {
         "name": "Gobelin, sbire",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Actions\n\n***Dague***. *Corps à corps ou à distance* : +4, allonge 1,50 m ou portée 6/18 m. *Touché* : 4 (1d4 + 2) dégâts perforants.\n\n## Actions Bonus\n\n***Fuite agile***. Le gobelin entreprend l'action Désengagement ou Furtivité.",
         "senses": "Vision dans le noir 18 m, Perception passive 9",
         "languages": [
@@ -23893,7 +23893,7 @@
       },
       "fr": {
         "name": "Gobelin, combattant",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Actions\n\n***Cimeterre***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 5 (1d6 + 2) dégâts tranchants, plus 2 (1d4) dégâts tranchants si le jet d'attaque avait un Avantage.\n\n***Arc court***. *À distance* : +4, portée 24/96 m. *Touché* : 5 (1d6 + 2) dégâts perforants, plus 2 (1d4) dégâts perforants si le jet d'attaque avait un Avantage.\n\n## Actions Bonus\n\n***Fuite agile***. Le gobelin entreprend l'action Désengagement ou Furtivité.",
         "senses": "Vision dans le noir 18 m, Perception passive 9",
         "languages": [
@@ -23999,7 +23999,7 @@
       },
       "fr": {
         "name": "Dragon d'or, dragonnet",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 9 (1d10 + 4) dégâts tranchants.\n\n***Souffle affaiblissant***. *JdS Force* : DD 13, chaque créature non encore affectée par ce souffle dans un Cône de 4,50 m. *Échec* : la cible subit un Désavantage aux jets de d20 basés sur la Force et soustrait 2 (1d4) à ses jets de dégâts. Elle réitère le JdS à la fin de chacun de ses tours, et met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 13, chaque créature dans un Cône de 4,50 m. *Échec* : 22 (4d10) dégâts de feu. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -24203,7 +24203,7 @@
       },
       "fr": {
         "name": "Goristro",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Restauration démoniaque***. Si le goristro meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n***Résistance à la magie***. Le goristro a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Monstre de siège***. Le goristro inflige des dégâts doublés aux objets et aux structures.\n\n## Actions\n\n***Attaques multiples***. Le goristro effectue une attaque de Coup de boutoir et deux attaques de Coup.\n\n***Coup de boutoir***. *Corps à corps* : +13, allonge 3 m. *Touché* : 40 (6d10 + 7) dégâts perforants. Si la cible est une créature de taille Gig ou inférieure, elle est repoussée du goristro jusqu'à 6 m en ligne droite et subit l'état À terre.\n\n***Coup***. *Corps à corps* : +13, allonge 3 m. *Touché* : 29 (4d10 + 7) dégâts contondants.\n\n## Actions Bonus\n\n***Charge***. Le goristro se déplace en ligne droite à concurrence de la moitié de sa Vitesse vers un ennemi qu'il voit.",
         "senses": "Vision dans le noir 36 m, Perception passive 17",
         "languages": [
@@ -24619,7 +24619,7 @@
       },
       "fr": {
         "name": "Dragon vert, dragonnet",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 7 (1d10 + 2) dégâts tranchants plus 3 (1d6) dégâts de poison.\n\n***Souffle empoisonné (recharge 5–6)***. *JdS Constitution* : DD 11, chaque créature dans un Cône de 4,50 m. *Échec* : 21 (6d6) dégâts de poison. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -26453,7 +26453,7 @@
       },
       "fr": {
         "name": "Hezrou",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Puanteur***. *JdS Constitution* : DD 16, toute créature qui commence son tour dans une Émanation de 3 m centrée sur le hezrou. *Échec* : la cible subit l'état Empoisonné jusqu'au début de son tour suivant.\n\n***Résistance à la magie***. Le hezrou a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration démoniaque***. Si le hezrou meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n## Actions\n\n***Attaques multiples***. Le hezrou effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +7, allonge 1,50 m. *Touché* : 6 (1d4 +4) dégâts tranchants plus 9 (2d8) dégâts de poison.\n\n## Actions Bonus\n\n***Bond***. Le hezrou effectue un saut d'un maximum de 9 m en dépensant 3 m de déplacement.",
         "senses": "Vision dans le noir 36 m, Perception passive 11",
         "languages": [
@@ -26861,7 +26861,7 @@
       },
       "fr": {
         "name": "Hobgobelin, capitaine",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Traits\n\n***Aura d'autorité***. Tant qu'ils se trouvent dans une Émanation de 3 m centrée sur le hobgobelin et à condition que celui-ci ne subisse pas l'état Incapable d'agir, le hobgobelin et ses alliés ont un Avantage aux jets d'attaque et jets de sauvegarde.\n\n## Actions\n\n***Attaques multiples***. Le hobgobelin effectue deux attaques, réparties à sa guise entre Épée à deux mains et Arc long.\n\n***Épée à deux mains***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 9 (2d6 + 2) dégâts tranchants plus 3 (1d6) dégâts de poison.\n\n***Arc long***. *À distance* : +4, portée 45/180 m. *Touché* : 6 (1d8 + 2) dégâts perforants plus 5 (2d4) dégâts de poison.",
         "senses": "Vision dans le noir 18 m, Perception passive 10",
         "languages": [
@@ -26970,7 +26970,7 @@
       },
       "fr": {
         "name": "Hobgobelin, seigneur de guerre",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Traits\n\n***Aura d'autorité***. Tant qu'ils se trouvent dans une Émanation de 3 m centrée sur le hobgobelin et à condition que celui-ci ne subisse pas l'état Incapable d'agir, le hobgobelin et ses alliés ont un Avantage aux jets d'attaque et jets de sauvegarde.\n\n## Actions\n\n***Attaques multiples***. Le hobgobelin effectue trois attaques, réparties à sa guise entre Javeline et Épée longue.\n\n***Javeline***. *Corps à corps ou à distance* : +6, allonge 1,50 m ou portée 30/36 m. *Touché* : 11 (2d6 + 4) dégâts perforants, et la Vitesse de la cible est réduite de 3 m jusqu'au début du prochain tour du hobgobelin.\n\n***Épée longue***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 12 (2d8 + 3) dégâts tranchants.\n\n## Réactions\n\n***Parade***. *Déclencheur* : le hobgobelin est touché par un jet d'attaque de corps à corps alors qu'il tient une arme. *Conséquences* : le hobgobelin ajoute 3 à sa CA contre cette attaque, ce qui peut la faire rater.",
         "senses": "Vision dans le noir 18 m, Perception passive 10",
         "languages": [
@@ -27073,7 +27073,7 @@
       },
       "fr": {
         "name": "Hobgobelin, combattant",
-        "subtype": "Gobelinoïde",
+        "subtype": "gobelinoïde",
         "description": "## Traits\n\n***Tactique de meute***. Quand au moins un de ses alliés non Incapable d'agir se situe dans un rayon de 1,50 m de la créature qu'il cible, le hobgobelin a un Avantage au jet d'attaque correspondant contre cette créature.\n\n## Actions\n\n***Épée longue***. *Corps à corps* : +3, allonge 1,50 m. *Touché* : 12 (2d10 + 1) dégâts tranchants.\n\n***Arc long***. *À distance* : +3, portée 45/180 m. *Touché* : 5 (1d8 + 1) dégâts perforants plus 7 (3d4) dégâts de poison.",
         "senses": "Vision dans le noir 18 m, Perception passive 10",
         "languages": [
@@ -27390,7 +27390,7 @@
       },
       "fr": {
         "name": "Diable cornu",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Résistance à la magie***. Le diable a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration diabolique***. Si le diable meurt hors des Neuf Enfers, son corps disparaît dans un nuage de fumée sulfureuse, tandis qu'il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv quelque part dans les Neuf Enfers.\n\n## Actions\n\n***Attaques multiples***. Le diable effectue trois attaques, réparties à sa guise entre Fourche incendiaire et Jet de flammes. Il peut remplacer l'une de ces attaques par une utilisation de Queue infernale.\n\n***Fourche incendiaire***. *Corps à corps* : +10, allonge 3 m. *Touché* : 15 (2d8 + 6) dégâts perforants plus 9 (2d8) dégâts de feu.\n\n***Jet de flammes***. *À distance* : +8, portée 45 m. *Touché* : 26 (5d8 + 4) dégâts de feu. Si la cible est un objet inflammable qui n'est porté par personne, elle s'embrase.\n\n***Queue infernale***. *JdS Dextérité* : DD 17, une créature que le diable voit dans un rayon de 3 m. *Échec* : 10 (1d8 + 6) dégâts nécrotiques, et la cible subit une plaie infernale si elle n'en a pas déjà une. Ainsi blessée, la cible perd 10 (3d6) points de vie au début de chacun de ses tours. La plaie se referme au bout de 1 minute, si un sort restitue des points de vie à la cible ou si elle-même ou une créature dans un rayon de 1,50 m d'elle consacre une action à panser la plaie et réussit un jet de Sagesse (Médecine) DD 17.",
         "senses": "Vision dans le noir 45 m (perce les Ténèbres magiques), Perception passive 13",
         "languages": [
@@ -27796,7 +27796,7 @@
       },
       "fr": {
         "name": "Diable gelé",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Résistance à la magie***. Le diable a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration diabolique***. Si le diable meurt hors des Neuf Enfers, son corps disparaît dans un nuage de fumée sulfureuse, tandis qu'il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv quelque part dans les Neuf Enfers.\n\n## Actions\n\n***Attaques multiples***. Le diable effectue trois attaques de Lance de glace. Il peut en remplacer une par une attaque de Queue.\n\n***Lance de glace***. *Corps à corps ou à distance* : +10, allonge 1,50 m ou portée 9/36 m. *Touché* : 14 (2d8 + 5) dégâts perforants plus 10 (3d6) dégâts de froid. Jusqu'à la fin de son tour suivant, la cible ne peut entreprendre ni action Bonus ni Réaction, sa Vitesse est réduite de 3 m et elle peut se déplacer ou entreprendre son action à son tour, mais pas les deux. *Touché ou raté* : aussitôt après une attaque à distance, la lance retourne magiquement dans la main du diable.\n\n***Queue***. *Corps à corps* : +10, allonge 3 m. *Touché* : 15 (3d6 + 5) dégâts contondants plus 18 (4d8) dégâts de froid.\n\n***Mur de glace (recharge 6)***. Le diable lance *mur de glace* (au niveau 8), sans avoir besoin de composantes de sort et en utilisant l'Intelligence comme caractéristique d'incantation (DD de sauvegarde 17).",
         "senses": "Vision aveugle 36 m, Perception passive 17",
         "languages": [
@@ -28001,7 +28001,7 @@
       },
       "fr": {
         "name": "Diablotin",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Résistance à la magie***. Le diablotin a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Dard***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 6 (1d6 + 3) dégâts perforants plus 7 (2d6) dégâts de poison.\n\n***Invisibilité***. Le diablotin lance *[invisibilité](https://www.aidedd.org/spell/fr/invisibilite)* sur lui-même, sans avoir besoin de composantes de sort et en utilisant le Charisme comme caractéristique d'incantation.\n\n***Changement d'aspect***. Le diablotin se métamorphose en une bête qui ressemble à un rat (Vitesse 6 m), un corbeau (6 m, vol 18 m) ou une araignée (6 m, escalade 6 m), ou reprend sa forme véritable. Mise à part sa Vitesse, ses statistiques sont les mêmes quelle que soit la forme. Rien de ce qu'il porte n'est transformé.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 11",
         "languages": [
@@ -29243,7 +29243,7 @@
       },
       "fr": {
         "name": "Kraken",
-        "subtype": "Titan",
+        "subtype": "titan",
         "description": "## Traits\n\n***Amphibie***. Le kraken peut respirer sous l'eau comme à l'air libre.\n\n***Monstre de siège***. Le kraken inflige des dégâts doublés aux objets et aux structures.\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si le kraken rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. Le kraken effectue deux attaques de Tentacule et recourt à Engloutissement, Projection ou Trait de foudre.\n\n***Tentacule***. *Corps à corps* : +17, allonge 9 m. *Touché* : 24 (4d6 + 10) dégâts contondants. La cible subit l'état Agrippé (évasion DD 20) par l'un des dix tentacules, ainsi que l'état Entravé tant qu'elle est agrippée.\n\n***Engloutissement***. *JdS Dextérité* : DD 25, une créature Agrippée par le kraken (il peut avoir jusqu'à quatre créatures englouties à la fois). *Échec* : 23 (3d8 + 10) dégâts perforants. Si la cible est de taille G ou inférieure, elle est engloutie et n'est plus Agrippée. Une créature ainsi engloutie subit l'état Entravé, bénéficie d'un Abri total contre les attaques et autres effets émanant de l'extérieur du kraken et subit 24 (7d6) dégâts d'acide au début de chacun de ses propres tours. Si le kraken subit 50 dégâts ou plus lors d'un même tour de la part d'une créature engloutie, il doit réussir un jet de sauvegarde de Constitution DD 25 à la fin du tour concerné sous peine de régurgiter toutes les créatures englouties, chacune se retrouvant À terre dans un espace situé à 3 m ou moins de lui. Si le kraken meurt, les créatures englouties ne subissent plus l'état Entravé et peuvent s'extraire du cadavre en dépensant 4,50 m de déplacement, pour se retrouver avec l'état À terre.\n\n***Projection***. Le kraken projette une créature de taille G ou inférieure Agrippée par lui en un espace inoccupé qui n'est pas en l'air et qu'il voit dans un rayon de 18 m. *JdS Dextérité* : DD 25, la créature projetée et chaque créature dans l'espace de destination. *Échec* : 18 (4d8) dégâts contondants, et la cible subit l'état À terre. *Réussite* : demi-dégâts uniquement.\n\n***Trait de foudre***. *JdS Dextérité* : DD 23, une créature que le kraken voit dans un rayon de 36 m. *Échec* : 33 (6d10) dégâts de foudre. *Réussite* : demi-dégâts.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, le kraken peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le kraken récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Encre toxique***. *JdS Constitution* : DD 23, chaque créature dans une Émanation de 4,50 m centrée sur le kraken alors qu'il est sous l'eau. *Échec* : la cible subit les états Aveuglé et Empoisonné jusqu'à la fin du tour suivant du kraken. Le kraken se déplace ensuite dans les limites de sa Vitesse. *Échec ou réussite* : le kraken ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Trait d'orage***. Le kraken recourt à Trait de foudre.",
         "senses": "vision véritable 36 m, Perception passive 21",
         "languages": [
@@ -30055,7 +30055,7 @@
       },
       "fr": {
         "name": "Lémure",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Restauration infernale***. Si le lémure meurt dans les Neuf Enfers, il revient à la vie avec tous ses pv en 1d10 jours sauf s'il est tué par une créature sous les effets du sort *[bénédiction](https://www.aidedd.org/spell/fr/benediction)* ou si ce qu'il en reste est aspergé d'eau bénite.\n\n## Actions\n\n***Limon abject***. *Corps à corps* : +2, allonge 1,50 m. *Touché* : 2 (1d4) dégâts de poison.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 10",
         "languages": [
@@ -30162,7 +30162,7 @@
       },
       "fr": {
         "name": "Liche",
-        "subtype": "Magicien",
+        "subtype": "magicien",
         "description": "## Traits\n\n***Réceptacle spirituel***. Si elle est détruite, la liche se reconstitue en 1d10 jours si elle possède un réceptacle spirituel, en récupérant tous ses points de vie. Le nouveau corps apparaît en un espace inoccupé dans l'antre de la liche.\n\n***Résistance légendaire (4/jour, ou 5/jour dans son antre)***. Si la liche rate un jet de sauvegarde, elle peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. La liche effectue trois attaques, réparties à sa guise entre Contact paralysant et Explosion occulte.\n\n***Explosion occulte***. *Corps à corps ou à distance* : +12, allonge 1,50 m ou portée 36 m. *Touché* : 31 (4d12 + 5) dégâts de force.\n\n***Contact paralysant***. *Corps à corps* : +12, allonge 1,50 m. *Touché* : 15 (3d6 + 5) dégâts de froid, et la cible subit l'état Paralysé jusqu'au début du tour suivant de la liche.\n\n***Incantation***. La liche lance l'un des sorts suivants, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 20) :\n\nÀ volonté : *[boule de feu](https://www.aidedd.org/spell/fr/boule-de-feu)* (au niveau 5), *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees), [dissipation de la magie](https://www.aidedd.org/spell/fr/dissipation-de-la-magie), [éclair](https://www.aidedd.org/spell/fr/eclair)* (au niveau 5), *[invisibilité](https://www.aidedd.org/spell/fr/invisibilite), [main de mage](https://www.aidedd.org/spell/fr/main-de-mage), [prestidigitation](https://www.aidedd.org/spell/fr/prestidigitation)*\n\n2/jour chacun : *animation des morts,[changement de plan](https://www.aidedd.org/spell/fr/changement-de-plan), [porte dimensionnelle](https://www.aidedd.org/spell/fr/porte-dimensionnelle)*\n\n1/jour chacun : *chaîne d'éclairs, doigt de mort, mot de pouvoir mortel,[scrutation](https://www.aidedd.org/spell/fr/scrutation)*\n\n## Réactions\n\n***Magie protectrice***. La liche lance *[bouclier](https://www.aidedd.org/spell/fr/bouclier)* ou *[contresort](https://www.aidedd.org/spell/fr/contresort)* en réponse au déclencheur du sort correspondant, avec la même caractéristique d'incantation que pour Incantation.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, la liche peut dépenser une utilisation pour entreprendre l'une des actions ci-après. La liche récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Regard horrifique***. La liche lance *peur* , avec la même caractéristique d'incantation que pour Incantation. La liche ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Téléportation funeste***. La liche se téléporte en un espace inoccupé qu'elle voit dans un rayon de 18 m, et chaque créature dans un rayon de 3 m de l'espace qu'elle quitte subit 11 (2d10) dégâts nécrotiques.\n\n***Trouble vital***. *JdS Constitution* : DD 20, chaque créature autre qu'un Mort-vivant dans une Émanation de 6 m centrée sur la liche. *Échec* : 31 (9d6) dégâts nécrotiques. *Réussite* : demi-dégâts. *Échec ou réussite* : la liche ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "vision véritable 36 m, Perception passive 19",
         "languages": [
@@ -30679,7 +30679,7 @@
       },
       "fr": {
         "name": "Mage, apprenti",
-        "subtype": "Magicien",
+        "subtype": "magicien",
         "description": "## Actions\n\n***Jaillissement arcanique***. *Corps à corps ou à distance* : +5, allonge 1,50 m ou portée 36 m. *Touché* : 14 (2d10 + 3) dégâts de force.\n\n***Incantation***. Le mage lance l'un des sorts suivants, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 13, +5 pour toucher) :\n\nÀ volonté : *[main de mage](https://www.aidedd.org/spell/fr/main-de-mage), [prestidigitation](https://www.aidedd.org/spell/fr/prestidigitation)*\n\n1/jour chacun : *[armure de mage](https://www.aidedd.org/spell/fr/armure-de-mage)* (compris dans la CA), *couteau de glace, déguisement, vague tonnante*",
         "senses": "Perception passive 13",
         "languages": [
@@ -30784,7 +30784,7 @@
       },
       "fr": {
         "name": "Mage",
-        "subtype": "Magicien",
+        "subtype": "magicien",
         "description": "## Actions\n\n***Attaques multiples***. Le mage effectue trois attaques de Jaillissement arcanique.\n\n***Jaillissement arcanique***. *Corps à corps ou à distance* : +6, allonge 1,50 m ou portée 36 m. *Touché* : 16 (3d8 + 3) dégâts de force.\n\n***Incantation***. Le mage lance l'un des sorts suivants, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 14) :\n\nÀ volonté : *[armure de mage](https://www.aidedd.org/spell/fr/armure-de-mage)* (compris dans la CA), *[détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), lumière, [main de mage](https://www.aidedd.org/spell/fr/main-de-mage), [prestidigitation](https://www.aidedd.org/spell/fr/prestidigitation)*\n\n2/jour chacun : *[boule de feu](https://www.aidedd.org/spell/fr/boule-de-feu)* (au niveau 4), *[invisibilité](https://www.aidedd.org/spell/fr/invisibilite)*\n\n1/jour chacun : *cône de froid, vol*\n\n## Actions Bonus\n\n***Foulée brumeuse (3/jour)***. Le mage lance *[foulée brumeuse](https://www.aidedd.org/spell/fr/foulee-brumeuse)* , avec la même caractéristique d'incantation que pour Incantation.\n\n## Réactions\n\n***Magie protectrice (3/jour)***. Le mage lance *[bouclier](https://www.aidedd.org/spell/fr/bouclier)* ou *[contresort](https://www.aidedd.org/spell/fr/contresort)* en réponse au déclencheur du sort correspondant, avec la même caractéristique d'incantation que pour Incantation.",
         "senses": "Perception passive 14",
         "languages": [
@@ -31194,7 +31194,7 @@
       },
       "fr": {
         "name": "Mâne vaporeux",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\nContortionniste.\n\nVapeurs morbides.\n\n## Actions\n\nGriffes.\n\n## Actions Bonus\n\nDiscrétion dans les ombres.",
         "senses": "Vision dans le noir 18 m, Perception passive 9",
         "languages": [
@@ -31295,7 +31295,7 @@
       },
       "fr": {
         "name": "Mâne",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Actions\n\n***Griffes***. *Corps à corps* : +2, allonge 1,50 m. *Touché* : 5 (2d4) dégâts tranchants.",
         "senses": "Vision dans le noir 18 m, Perception passive 9",
         "languages": [
@@ -31501,7 +31501,7 @@
       },
       "fr": {
         "name": "Maride",
-        "subtype": "Génie",
+        "subtype": "génie",
         "description": "## Traits\n\n***Amphibie***. Le maride peut respirer sous l'eau comme à l'air libre.\n\n***Restauration élémentaire***. Si le maride meurt en dehors du plan Élémentaire de l'Eau, son corps se dissout en eau salée et il acquiert un nouveau corps en 1d4 jours, ressuscitant avec tous ses points de vie quelque part sur le plan de l'Eau.\n\n***Souhaits***. Le maride a 30 % de chances de connaître le sort *[souhait](https://www.aidedd.org/spell/fr/souhait)*. S'il le connaît, il ne peut le lancer que pour le compte d'une créature autre qu'un génie qui lui adresse un souhait de manière compréhensible. S'il lance le sort pour la créature, il n'en subit pas les effets néfastes. Après l'avoir lancé trois fois, la maride ne peut plus le faire pendant 365 jours.\n\n## Actions\n\n***Attaques multiples***. Le maride effectue trois attaques de Gifle des profondeurs.\n\n***Gifle des profondeurs***. *Corps à corps* : +10, allonge 4,50 m. *Touché* : 15 (2d8 + 6) dégâts tranchants plus 9 (2d8) dégâts de froid.\n\n***Incantation***. Le maride lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 16) :\n\nÀ volonté : *[création ou destruction d'eau](https://www.aidedd.org/spell/fr/creation-ou-destruction-d-eau), [détection du mal ou du bien](https://www.aidedd.org/spell/fr/detection-du-mal-et-du-bien), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie), [purification de la nourriture et de l'eau](https://www.aidedd.org/spell/fr/purification-de-la-nourriture-et-de-l-eau)*\n\n1/jour chacun : *[contrôle de l'eau](https://www.aidedd.org/spell/fr/controle-de-l-eau), [forme gazeuse](https://www.aidedd.org/spell/fr/forme-gazeuse), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite), [changement de plan](https://www.aidedd.org/spell/fr/changement-de-plan\"), [don des langues](https://www.aidedd.org/spell/fr/don-des-langues)*\n\n***Jet d'eau froide***. *JdS Dextérité* : DD 18, chaque créature sur une Ligne de 18 m de long et 3 m de large. *Échec* : 31 (9d6) dégâts de froid. Si la cible est une créature de taille Gig ou inférieure, elle est repoussée du maride jusqu'à 6 m en ligne droite et subit l'état À terre. *Réussite* : demi-dégâts uniquement.\n\n## Actions Bonus\n\n***Voile brumeux (recharge 5–6)***. Le maride lance *[nappe de brouillard](https://www.aidedd.org/spell/fr/nappe-de-brouillard)* , en utilisant la même capacité d'incantation que pour Incantation.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 13",
         "languages": [
@@ -31608,7 +31608,7 @@
       },
       "fr": {
         "name": "Marilith",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Réactivité***. La marilith peut jouer une Réaction à chaque tour d'un combat.\n\n***Résistance à la magie***. La marilith a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration démoniaque***. Si la marilith meurt hors des Abysses, son corps se dissout en ichor et elle en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n## Actions\n\n***Attaques multiples***. La marilith effectue six attaques de Lame de pacte et recourt à Constriction.\n\n***Lame de pacte***. *Corps à corps* : +10, allonge 1,50 m. *Touché* : 10 (1d10 + 5) dégâts tranchants plus 7 (2d6) dégâts nécrotiques.\n\n***Constriction***. *JdS Force* : DD 17, une créature de taille M ou inférieure que la marilith voit dans un rayon de 1,50 m. *Échec* : 15 (2d10 + 4) dégâts contondants. La cible subit l'état Agrippé (évasion DD 14), ainsi que l'état Entravé tant qu'elle est agrippée.\n\n## Actions Bonus\n\n***Téléportation (recharge 5–6)***. La marilith se téléporte d'un maximum de 36 m en un espace inoccupé qu'elle voit.\n\n## Réactions\n\n***Parade***. *Déclencheur* : la marilith est touchée par jet d'attaque de corps à corps alors qu'elle tient une arme. *Conséquences* : la marilith ajoute 5 à sa CA contre cette attaque, ce qui peut la faire rater.",
         "senses": "vision véritable 36 m, Perception passive 18",
         "languages": [
@@ -32233,7 +32233,7 @@
       },
       "fr": {
         "name": "Mezzoloth",
-        "subtype": "Yugoloth",
+        "subtype": "yugoloth",
         "description": "## Traits\n\n***Restauration fiélonne***. Si le mezzoloth meurt hors de Géhenne, son corps se dissout en ichor et il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv, quelque part dans Géhenne.\n\n***Résistance à la magie***. Le mezzoloth a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Attaques multiples***. Le mezzoloth effectue deux attaques, réparties à sa guise entre Griffes et Trident labile.\n\n***Pinces***. *Corps à corps* : +7, allonge 1,50 m. *Touché* : 9 (2d4 + 4) dégâts tranchants. Si la cible est une créature de taille G ou inférieure, elle subit l'état Agrippé (évasion DD 14) de deux des quatre pinces, et elle subit l'état Entravé tant qu'elle est agrippée.\n\n***Trident labile***. *Corps à corps ou à distance* : +7, allonge 1,50 m ou portée 6/18 m. *Touché* : 8 (1d8 + 4) dégâts perforants plus 10 (3d6) dégâts de force. *Échec ou réussite* : le trident retourne magiquement dans la pince du mezzoloth immédiatement après une attaque à distance.\n\n***Incantation***. Le mezzoloth lance l'un des sorts suivants sans composantes matérielles, la Sagesse étant sa caractéristique d'incantation (DD de sauvegarde 13) :\n\n1/jour chacun : *[brume mortelle](https://www.aidedd.org/spell/fr/brume-mortelle), [ténèbres](https://www.aidedd.org/spell/fr/tenebres), [dissipation de la magie](https://www.aidedd.org/spell/fr/dissipation-de-la-magie)*\n\n## Actions Bonus\n\n***Téléportation (recharge 5–6)***. Le mezzoloth se téléporte jusqu'à 18 m vers un espace libre qu'il peut voir. Il peut téléporter une créature qu'il agrippe vers un espace libre situé dans un rayon de 1,50 m autour de son espace de destination.",
         "senses": "Vision aveugle 18 m, Vision dans le noir 18 m, Perception passive 15",
         "languages": [
@@ -33067,7 +33067,7 @@
       },
       "fr": {
         "name": "Seigneur momie / Momie auguste",
-        "subtype": "Clerc",
+        "subtype": "clerc",
         "description": "## Traits\n\n***Résistance à la magie***. La momie a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Résistance légendaire (3/jour, ou 4/jour dans son antre)***. Si la momie rate un jet de sauvegarde, elle peut décider de le réussir tout de même.\n\n***Restauration funeste***. Si elle est détruite, la momie reçoit un nouveau corps en 24 heures si son coeur est intact, en récupérant tous ses points de vie. Le nouveau corps apparaît en un espace inoccupé dans l'antre de la momie. Le coeur est un objet de taille TP avec le profil suivant : CA 17, 10 pv, Immunité contre tous les dégâts sauf le feu.\n\n## Actions\n\n***Attaques multiples***. La momie effectue une attaque de Poing putréfié ou de Conduit d'énergie négative, et recourt à Regard effroyable.\n\n***Poing putréfié***. *Corps à corps* : +9, allonge 1,50 m. *Touché* : 15 (2d10 + 4) dégâts contondants plus 10 (3d6) dégâts nécrotiques. Si la cible est une créature, elle est maudite. Ainsi maudite, la cible ne peut pas récupérer de points de vie et ne reçoit aucun bénéfice en terminant un Repos long, tandis que son maximum de points de vie est réduit de 10 (3d6) toutes les 24 heures. Une créature que cette attaque fait tomber à 0 point de vie meurt, réduite en poussière.\n\n***Conduit d'énergie négative***. *À distance* : +9, portée 18 m. *Touché* : 25 (6d6 + 4) dégâts nécrotiques.\n\n***Incantation***. La momie lance l'un des sorts suivants sans composantes matérielles, le Sagesse étant sa caractéristique d'incantation (DD de sauvegarde 17, +9 pour toucher) :\n\nÀ volonté : *[dissipation de la magie](https://www.aidedd.org/spell/fr/dissipation-de-la-magie), [thaumaturgie](https://www.aidedd.org/spell/fr/thaumaturgie)*\n\n1/jour chacun : *animation des morts, contamination, fléau d'insectes* (au niveau 7)\n\n***Regard effroyable***. *JdS Sagesse* : DD 17, une créature que la momie voit dans un rayon de 18 m. *Échec* : 25 (6d6 + 4) dégâts psychiques, et la cible subit l'état Paralysé jusqu'à la fin du tour suivant de la momie.\n\n## Réactions\n\n***Tourbillon de sable***. *Déclencheur* : la momie est touchée par un jet d'attaque. *Conséquences* : la momie ajoute 2 à sa CA contre l'attaque, ce qui peut faire rater celle-ci, et se téléporte d'un maximum de 18 m dans un espace inoccupé qu'elle voit. Chaque créature de son choix parmi celles qu'elle voit dans un rayon de 1,50 m de son espace de destination subit l'état Aveuglé jusqu'à la fin du tour suivant de la momie.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3 (4 dans son antre). Aussitôt après le tour d'une autre créature, la momie peut dépenser une utilisation pour entreprendre l'une des actions ci-après. La momie récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Frappe nécrotique***. La momie effectue une attaque de Poing putréfié ou de Conduit d'énergie négative.\n\n***Injonction effroyable***. La momie lance *[injonction](https://www.aidedd.org/spell/fr/injonction)* (au niveau 2), avec la même caractéristique d'incantation que pour Incantation. La momie ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Regard de biais***. La momie recourt à Regard effroyable. La momie ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.",
         "senses": "vision véritable 18 m, Perception passive 19",
         "languages": [
@@ -33682,7 +33682,7 @@
       },
       "fr": {
         "name": "Nalfeshnie",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Résistance à la magie***. Le nalfeshnie a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration démoniaque***. Si le nalfeshnie meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n## Actions\n\n***Attaques multiples***. Le nalfeshnie effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +10, allonge 3 m. *Touché* : 16 (2d10 + 5) dégâts tranchants plus 11 (2d10) dégâts de force.\n\n***Téléportation***. Le nalfeshnie se téléporte d'un maximum de 36 m en un espace inoccupé qu'il voit.\n\n## Actions Bonus\n\n***Halo d'épouvante (recharge 5–6)***. *JdS Sagesse* : DD 15, chaque créature dans une Émanation de 4,50 m centrée sur le nalfeshnie. *Échec* : 28 (8d6) dégâts psychiques, et la cible subit l'état Effrayé pendant 1 minute, jusqu'à ce qu'elle subisse des dégâts ou termine son tour sans avoir le nalfeshnie dans son champ de vision. *Réussite* : la cible est immunisée contre le Halo d'épouvante de ce nalfeshnie pendant 24 heures.\n\n## Réactions\n\n***Poursuite***. *Déclencheur* : une autre créature que le nalfeshnie voit termine son déplacement dans un rayon de 36 m de lui. *Conséquences* : le nalfeshnie recourt à Téléportation, mais son espace de destination doit être dans un rayon de 3 m de la créature qui a déclenché la poursuite.",
         "senses": "vision véritable 36 m, Perception passive 11",
         "languages": [
@@ -34405,7 +34405,7 @@
       },
       "fr": {
         "name": "Nycaloth",
-        "subtype": "Yugoloth",
+        "subtype": "yugoloth",
         "description": "## Traits\n\n***Restauration fiélonne***. Si le nycaloth meurt hors de Géhenne, son corps se dissout en ichor et il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv, quelque part dans Géhenne.\n\n***Résistance à la magie***. Le nycaloth a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Attaques multiples***. Le nycaloth effectue deux attaques de Hache labile.\n\n***Hache labile***. *Corps à corps ou à distance* : +9, allonge 3 m ou portée 9/27 m. *Touché* : 18 (2d12 + 5) dégâts tranchants plus 10 (3d6) dégâts de force. *Échec ou réussite* : la hache retourne magiquement dans la main du nycaloth immédiatement après une attaque à distance.\n\n## Actions Bonus\n\n***Téléportation ombreuse***. Le nycaloth bénéficie de l'état Invisible pendant 1 minute et se téléporte jusqu'à 9 m dans un espace inoccupé qu'il peut voir. Cet état prend fin immédiatement après qu'il inflige des dégâts.",
         "senses": "Vision aveugle 18 m, Perception passive 14",
         "languages": [
@@ -36789,7 +36789,7 @@
       },
       "fr": {
         "name": "Diantrefosse",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Aura de terreur***. Le diantrefosse diffuse une aura dans une Émanation de 6 m tant qu'il ne subit pas l'état Incapable d'agir. *JdS Sagesse* : DD 21, tout ennemi qui commence son tour dans l'aura. *Échec* : la cible subit l'état Effrayé jusqu'au début de son tour suivant. *Réussite* : la cible est immunisée contre l'aura de ce diantrefosse pendant 24 heures.\n\n***Résistance à la magie***. Le diantrefosse a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Résistance légendaire (4/jour)***. Si le diantrefosse rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n***Restauration diabolique***. Si le diantrefosse meurt hors des Neuf Enfers, son corps disparaît dans un nuage de fumée sulfureuse, tandis qu'il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv quelque part dans les Neuf Enfers.\n\n## Actions\n\n***Attaques multiples***. Le diantrefosse effectue quatre attaques : deux de Griffe diabolique, une de Masse d'armes ardente et une de Morsure.\n\n***Griffe diabolique***. *Corps à corps* : +14, allonge 3 m. *Touché* : 26 (4d8 + 8) dégâts nécrotiques.\n\n***Masse d'armes ardente***. *Corps à corps* : +14, allonge 3 m. *Touché* : 22 (4d6 + 8) dégâts de force plus 21 (6d6) dégâts de feu.\n\n***Morsure***. *Corps à corps* : +14, allonge 3 m. *Touché* : 18 (3d6 + 8) dégâts perforants. Si la cible est une créature, elle effectue le jet de sauvegarde suivant. *JdS Constitution* : DD 21. *Échec* : la cible subit l'état Empoisonné. Ainsi Empoisonnée, la cible ne peut pas récupérer de points de vie, subit 21 (6d6) dégâts de poison au début de chacun de ses tours et réitère le JdS à la fin de chacun de ses tours, mettant un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.\n\n***Incantation du feu des enfers (recharge 4–6)***. Le diantrefosse lance *[boule de feu](https://www.aidedd.org/spell/fr/boule-de-feu)* (au niveau 5) deux fois sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 21). Il peut remplacer une *[boule de feu](https://www.aidedd.org/spell/fr/boule-de-feu)* par *immobilisation de monstre* (au niveau 7) ou *mur de feu*.",
         "senses": "vision véritable 36 m, Perception passive 20",
         "languages": [
@@ -37102,7 +37102,7 @@
       },
       "fr": {
         "name": "Planétar",
-        "subtype": "Ange",
+        "subtype": "ange",
         "description": "## Traits\n\n***Résistance à la magie***. Le planétar a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration exaltée***. Si le planétar meurt hors du Mont Céleste, son corps disparaît et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part sur le Mont Céleste.\n\n***Vigilance divine***. Le planétar reconnaît un mensonge quand il en entend un.\n\n## Actions\n\n***Attaques multiples***. Le planétar effectue trois attaques d'Épée radiante ou recourt deux fois à Éruption bénie.\n\n***Épée radiante***. *Corps à corps* : +12, allonge 3 m. *Touché* : 14 (2d6 + 7) dégâts tranchants plus 18 (4d8) dégâts radiants.\n\n***Éruption bénie***. *JdS Dextérité* : DD 20, chaque ennemi dans une Sphère de 6 m de rayon centrée sur un point que le planétar voit dans un rayon de 36 m. *Échec* : 24 (7d6) dégâts radiants. *Réussite* : demi-dégâts.\n\n***Incantation***. Le planétar lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 20) :\n\nÀ volonté : *[détection du mal et du bien](https://www.aidedd.org/spell/fr/detection-du-mal-et-du-bien)*\n\n1/jour chacun : *communion, contrôle du climat,[dissipation du mal et du bien](https://www.aidedd.org/spell/fr/dissipation-du-mal-et-du-bien), rappel à la vie*\n\n## Actions Bonus\n\n***Soutien divin (2/jour)***. Le planétar lance *[délivrance des malédictions](https://www.aidedd.org/spell/fr/delivrance-des-maledictions), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite), restauration partielle* ou *soins* , avec la même caractéristique d'incantation que pour Incantation.",
         "senses": "vision véritable 36 m, Perception passive 21",
         "languages": [
@@ -37203,7 +37203,7 @@
       },
       "fr": {
         "name": "Plésiosaure",
-        "subtype": "Dinosaure",
+        "subtype": "dinosaure",
         "description": "## Traits\n\n***Apnée***. Le plésiosaure peut retenir son souffle pendant 1 heure.\n\n## Actions\n\n***Morsure***. *Corps à corps* : +6, allonge 3 m. *Touché* : 11 (2d6 + 4) dégâts perforants.",
         "senses": "Perception passive 13",
         "languages": [
@@ -37610,7 +37610,7 @@
       },
       "fr": {
         "name": "Prêtre, acolyte",
-        "subtype": "Clerc",
+        "subtype": "clerc",
         "description": "## Actions\n\n***Masse d'armes***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 5 (1d6 + 2) dégâts contondants plus 2 (1d4) dégâts radiants.\n\n***Flamme radiante***. *À distance* : +4, portée 18 m. *Touché* : 7 (2d6) dégâts radiants.\n\n***Incantation***. Le prêtre lance l'un des sorts suivants, la Sagesse étant sa caractéristique d'incantation :\n\nÀ volonté : *lumière,[thaumaturgie](https://www.aidedd.org/spell/fr/thaumaturgie)*\n\n## Actions Bonus\n\n***Soutien divin (1/jour)***. L'acolyte lance *bénédiction, mot de guérison* ou *sanctuaire* , avec la même caractéristique d'incantation que pour Incantation.",
         "senses": "Perception passive 12",
         "languages": [
@@ -37711,7 +37711,7 @@
       },
       "fr": {
         "name": "Prêtre",
-        "subtype": "Clerc",
+        "subtype": "clerc",
         "description": "## Actions\n\n***Attaques multiples***. Le prêtre effectue deux attaques, réparties à sa guise entre Masse d'armes et Flamme radiante.\n\n***Masse d'armes***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 6 (1d6 + 3) dégâts contondants plus 5 (2d4) dégâts radiants.\n\n***Flamme radiante***. *À distance* : +5, portée 18 m. *Touché* : 11 (2d10) dégâts radiants.\n\n***Incantation***. Le prêtre lance l'un des sorts suivants, la Sagesse étant sa caractéristique d'incantation (DD de sauvegarde 13) :\n\nÀ volonté : *lumière,[thaumaturgie](https://www.aidedd.org/spell/fr/thaumaturgie)*\n\n1/jour : *esprits gardiens*\n\n## Actions Bonus\n\n***Soutien divin (3/jour)***. Le prêtre lance *bénédiction,[dissipation de la magie](https://www.aidedd.org/spell/fr/dissipation-de-la-magie), mot de guérison* ou *restauration partielle* , avec la même caractéristique d'incantation que pour Incantation.",
         "senses": "Perception passive 15",
         "languages": [
@@ -38112,7 +38112,7 @@
       },
       "fr": {
         "name": "Ptéranodon",
-        "subtype": "Dinosaure",
+        "subtype": "dinosaure",
         "description": "## Traits\n\n***Repli aérien***. Le ptéranodon ne provoque pas d'attaque d'Opportunité lorsqu'il quitte la zone d'allonge d'un ennemi en volant.\n\n## Actions\n\n***Morsure***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 6 (1d8 + 2) dégâts perforants.",
         "senses": "Perception passive 11",
         "languages": [
@@ -38517,7 +38517,7 @@
       },
       "fr": {
         "name": "Quasit",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Résistance à la magie***. Le quasit a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Saignée***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 5 (1d4 + 3) dégâts tranchants, et la cible subit l'état Empoisonné jusqu'au début du prochain tour du quasit.\n\n***Invisibilité***. Le quasit lance *[invisibilité](https://www.aidedd.org/spell/fr/invisibilite)* sur lui-même, sans avoir besoin de composantes de sort et en utilisant le Charisme comme caractéristique d'incantation.\n\n***Frayeur (1/jour)***. *JdS Sagesse* : DD 10, une créature dans un rayon de 6 m. *Échec* : la cible à l'état Effrayé. À la fin de chacun de ses tours, la cible retente son jet de sauvegarde, mettant fin à l'effet sur elle-même en cas de réussite. Au bout d'une minute, la réussite est automatique.\n\n***Changement d'aspect***. Le quasit se métamorphose en une bête qui ressemble à une chauve-souris (Vitesse 3 m, vol 12 m), un mille-pattes (12 m, escalade 12 m) ou un crapaud (12 m, nage 12 m), ou reprend sa forme véritable. Mise à part sa Vitesse, ses statistiques sont les mêmes quelle que soit la forme. Rien de ce qu'il porte n'est transformé.",
         "senses": "Vision dans le noir 36 m, Perception passive 10",
         "languages": [
@@ -39035,7 +39035,7 @@
       },
       "fr": {
         "name": "Dragon rouge, dragonnet",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 9 (1d10 + 4) dégâts tranchants plus 3 (1d6) dégâts de feu.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 13, chaque créature dans un Cône de 4,50 m. *Échec* : 24 (7d6) dégâts de feu. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -41591,7 +41591,7 @@
       },
       "fr": {
         "name": "Démon des ombres",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Restauration démoniaque***. Si le démon meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n***Déplacement intangible***. Le démon peut traverser d'autres créatures et objets comme s'il s'agissait d'un Terrain difficile. Il subit 5 (1d10) dégâts de force s'il termine son tour à l'intérieur d'un objet.\n\n***Sensibilité à la lumière***. Exposé à une Lumière vive, le démon subit un Désavantage aux jets de caractéristique et aux jets d'attaque.\n\n## Actions\n\n***Griffe ombreuse***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 16 (3d8 + 3) dégâts psychiques.\n\n## Actions Bonus\n\n***Discrétion dans les ombres***. Tant qu'il reste dans les Ténèbres ou sous une Lumière faible, le démon peut prendre l'action Furtivité.",
         "senses": "Vision dans le noir 36 m, Perception passive 11",
         "languages": [
@@ -42199,7 +42199,7 @@
       },
       "fr": {
         "name": "Dragon d'argent, dragonnet",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 9 (1d10 + 4) dégâts perforants.\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 13, chaque créature dans un Cône de 4,50 m. *Échec* : 18 (4d8) dégâts de froid. *Réussite* : 1/2 dégâts.\n\n***Souffle paralysant***. *JdS Constitution* : DD 13, chaque créature dans un Cône de 4,50 m. *Premier échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Paralysé et réitère le JdS à la fin de chacun de ses tours ; elle met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -42606,7 +42606,7 @@
       },
       "fr": {
         "name": "Solar",
-        "subtype": "Ange",
+        "subtype": "ange",
         "description": "## Traits\n\n***Résistance à la magie***. Le solar a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Résistance légendaire (4/jour)***. Si le solar rate un jet de sauvegarde, il peut décider de le réussir tout de même.\n\n***Restauration exaltée***. Si le solar meurt hors du Mont Céleste, son corps disparaît et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part sur le Mont Céleste.\n\n***Vigilance divine***. Le solar reconnaît un mensonge quand il en entend un.\n\n## Actions\n\n***Attaques multiples***. Le solar effectue deux attaques d'Épée volante. Il peut remplacer l'une de ces attaques par une utilisation d'Arc tueur.\n\n***Épée volante***. *Corps à corps ou à distance* : +15, allonge 3 m ou portée 36 m. *Touché* : 22 (4d6 + 8) dégâts tranchants plus 36 (8d8) dégâts radiants. *Touché ou raté* : aussitôt après une attaque à distance, l'épée retourne magiquement dans la main du solar ou flotte dans un rayon de 1,50 m de lui.\n\n***Arc tueur***. *JdS Dextérité* : DD 21, une créature que le solar voit dans un rayon de 180 m. *Échec* : si la créature est dotée de 100 points de vie ou moins, elle meurt. Sinon, elle subit 24 (4d8 + 6) dégâts perforants plus 36 (8d8) dégâts radiants.\n\n***Incantation***. Le solar lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 25) :\n\nÀ volonté : *[détection du mal et du bien](https://www.aidedd.org/spell/fr/detection-du-mal-et-du-bien)*\n\n1/jour chacun : *communion, contrôle du climat,[dissipation du mal et du bien](https://www.aidedd.org/spell/fr/dissipation-du-mal-et-du-bien), résurrection*\n\n## Actions Bonus\n\n***Soutien divin (3/jour)***. Le solar lance *[délivrance des malédictions](https://www.aidedd.org/spell/fr/delivrance-des-maledictions), restauration partielle* ou *soins* (au niveau 2), avec la même caractéristique d'incantation que pour Incantation.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3. Aussitôt après le tour d'une autre créature, le solar peut dépenser une utilisation pour entreprendre l'une des actions ci-après. Le solar récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Regard aveuglant***. *JdS Constitution* : DD 25, une créature que le solar voit dans un rayon de 36 m. *Échec* : la cible subit l'état Aveuglé pendant 1 minute. *Échec ou réussite* : le solar ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Téléportation radiante***. Le solar se téléporte d'un maximum de 18 m vers un espace inoccupé qu'il voit. *JdS Dextérité* : DD 25, chaque créature dans une Émanation de 3 m centrée sur le solar à son espace de destination. *Échec* : 11 (2d10) dégâts radiants. *Réussite* : 1/2 dégâts.",
         "senses": "vision véritable 36 m, Perception passive 24",
         "languages": [
@@ -42708,7 +42708,7 @@
       },
       "fr": {
         "name": "Spectateur",
-        "subtype": "Tyrannoeil",
+        "subtype": "tyrannoeil",
         "description": "## Actions\n\n***Attaques multiples***. Le spectateur utilise Rayons oculaires à deux reprises.\n\n***Morsure***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 5 (1d6 + 2) dégâts perforants.\n\n***Rayons oculaires***. Le spectateur tire aléatoirement l'un des rayons magiques suivants sur une cible qu'il peut voir dans un rayon de 27 m (lancez 1d4 ; relancez si le spectateur a déjà utilisé ce rayon durant ce tour) :\n\n***1 : Rayon de confusion***. *JdS Sagesse* : DD 12. *Échec* : 5 (2d4) dégâts psychiques, et la cible ne peut pas prendre de Réactions jusqu'à la fin de son prochain tour. À son prochain tour, la cible ne peut pas se déplacer et utilise son action pour effectuer une attaque au corps à corps ou à distance contre une créature aléatoire à portée. Si la cible ne peut pas attaquer, elle ne fait rien durant ce tour.\n\n***2 : Rayon paralysant***. *JdS Constitution* : DD 12. *Échec* : la cible subit l'état Paralysé et doit refaire le jet de sauvegarde à la fin de chacun de ses tours. En cas de réussite, l'effet prend fin. Après 1 minute, la cible réussit automatiquement.\n\n***3 : Rayon de terreur***. *JdS Sagesse* : DD 12. *Échec* : 5 (2d4) dégâts psychiques, et la cible subit l'état Effrayé jusqu'à la fin de son prochain tour.\n\n***4 : Rayon meurtrissant***. *JdS Constitution* : DD 12. *Échec* : 16 (3d10) dégâts nécrotiques. *Réussite* : demi-dégâts.\n\n## Réactions\n\n***Renvoi de sort***. *Déclencheur* : le spectateur réussit un jet de sauvegarde contre un sort, ou le jet d'attaque du sort échoue. *Conséquences—JdS Dextérité* : DD 12, une créature que le spectateur peut voir dans un rayon de 36 m. *Échec* : 10 (3d6) dégâts de force.",
         "senses": "Vision dans le noir 36 m, Perception passive 16",
         "languages": [
@@ -43431,7 +43431,7 @@
       },
       "fr": {
         "name": "Diable épineux",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Repli aérien***. Le diable ne provoque pas d'attaque d'Opportunité lorsqu'il quitte la zone d'allonge d'un ennemi en volant.\n\n***Résistance à la magie***. Le diable a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Attaques multiples***. Le diable effectue deux attaques, réparties à sa guise entre Fourche infernale et Épine caudale.\n\n***Fourche infernale***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 5 (1d6 + 2) dégâts perforants plus 3 (1d6) dégâts de feu.\n\n***Épine caudale***. *À distance* : +4, portée 6/24 m. *Touché* : 4 (1d4 + 2) dégâts perforants plus 3 (1d6) dégâts de feu.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 12",
         "languages": [
@@ -44782,7 +44782,7 @@
       },
       "fr": {
         "name": "Nuée de dretches",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Aura fétide***. *JdS Constitution* : DD 12, toute créature commençant son tour dans une Émanation de 3 m de rayon centrée sur la nuée. *Échec* : la cible subit l'état Empoisonné jusqu'au début de son prochain tour. Tant qu'elle est empoisonnée, la cible ne peut prendre qu'une action ou une action Bonus, pas les deux, et elle ne peut pas prendre de Réaction.\n\n***Nuée***. La nuée peut occuper l'espace d'une autre créature et réciproquement, et elle peut se déplacer par toute ouverture assez large pour une créature de taille P. La nuée ne peut ni récupérer de points de vie ni recevoir de points de vie temporaires.\n\n## Actions\n\n***Attaques multiples***. La nuée effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 12 (3d6 + 2) dégâts tranchants, ou 9 (3d4 + 2) dégâts tranchants si la nuée est En péril.",
         "senses": "Vision dans le noir 18 m, Perception passive 9",
         "languages": [
@@ -45085,7 +45085,7 @@
       },
       "fr": {
         "name": "Nuée de lémures",
-        "subtype": "Diable",
+        "subtype": "diable",
         "description": "## Traits\n\n***Restauration infernale***. Si la nuée meurt dans les Neuf Enfers, elle revient à la vie avec tous ses pv en 1d10 jours sauf si elle est tuée par une créature sous les effets du sort *[bénédiction](https://www.aidedd.org/spell/fr/benediction)* ou si ce qu'il en reste est aspergé d'eau bénite.\n\n***Nuée***. La nuée peut occuper l'espace d'une autre créature et réciproquement, et elle peut se déplacer par toute ouverture assez large pour une créature de taille M. La nuée ne peut ni récupérer de points de vie ni recevoir de points de vie temporaires.\n\n## Actions\n\n***Attaques multiples***. La nuée effectue deux attaques de Limon abject.\n\n***Limon abject***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 11 (2d8 + 2) dégâts de poison, ou 9 (2d6 + 2) dégâts de poison si la nuée est En péril.",
         "senses": "Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 11",
         "languages": [
@@ -45696,7 +45696,7 @@
       },
       "fr": {
         "name": "Tarasque",
-        "subtype": "Titan",
+        "subtype": "titan",
         "description": "## Traits\n\n***Carapace réfléchissante***. Si la tarasque est la cible du sort *projectile magique* ou de tout autre sort qui nécessite un jet d'attaque à distance, lancez 1d6. Sur un résultat de 1 à 5, la tarasque n'est pas affectée. Sur un 6, la tarasque n'est pas affectée et renvoie le sort, l'incantateur en devenant la cible.\n\n***Monstre de siège***. La tarasque inflige des dégâts doublés aux objets et aux structures.\n\n***Résistance à la magie***. La tarasque a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Résistance légendaire (6/jour)***. Si La tarasque rate un jet de sauvegarde, elle peut décider de le réussir tout de même.\n\n## Actions\n\n***Attaques multiples***. La tarasque effectue une attaque de Morsure et trois autres attaques, réparties à sa guise entre Griffe et Queue.\n\n***Griffe***. *Corps à corps* : +19, allonge 4,50 m. *Touché* : 28 (4d8 + 10) dégâts tranchants.\n\n***Morsure***. *Corps à corps* : +19, allonge 4,50 m. *Touché* : 36 (4d12 + 10) dégâts perforants, et la cible subit l'état Agrippé (évasion DD 20). Tant qu'elle est agrippée, la cible subit en outre l'état Entravé et la téléportation lui est impossible.\n\n***Queue***. *Corps à corps* : +19, allonge 9 m. *Touché* : 23 (3d8 + 10) dégâts contondants. Si la cible est une créature de taille TG ou inférieure, elle subit l'état À terre.\n\n***Mugissement tonitruant (recharge 5–6)***. *JdS Constitution* : DD 27, chaque créature et chaque objet qui n'est porté par personne dans un Cône de 45 m. *Échec* : 78 (12d12) dégâts de tonnerre, et la cible subit les états Assourdi et Effrayé jusqu'à la fin de son tour suivant. *Réussite* : demi-dégâts uniquement.\n\n## Actions Bonus\n\n***Engloutissement***. *JdS Force* : DD 27, une créature de taille G ou inférieure Agrippée par la tarasque (qui peut contenir simultanément un maximum de six créatures). *Échec* : la cible est engloutie, et l'état Agrippé prend fin. La créature engloutie subit les états Aveuglé et Entravé, la téléportation lui est impossible, elle bénéficie d'un Abri total contre les attaques et effets émanant de l'extérieur de la tarasque, et subit 56 (16d6) dégâts d'acide au début de chacun des tours du monstre. Si la tarasque subit 60 dégâts ou plus lors d'un même tour de la part d'une créature engloutie, elle doit réussir un jet de sauvegarde de Constitution DD 20 à la fin de ce tour sous peine de régurgiter toutes les créatures englouties, chacune tombant dans un espace situé dans un rayon de 3 m d'elle et subissant l'état À terre. Si la tarasque meurt, les créatures englouties ne subissent plus l'état Entravé et peuvent s'extraire du cadavre en dépensant 6 m de déplacement, pour se retrouver avec l'état À terre.\n\n## Actions Légendaires\n\nUtilisations d'action Légendaire : 3. Aussitôt après le tour d'une autre créature, la tarasque peut dépenser une utilisation pour entreprendre l'une des actions ci-après. La tarasque récupère toutes ses utilisations dépensées au début de chacun de ses tours.\n\n***Déplacement sismique***. La tarasque se déplace dans les limites de sa Vitesse. À l'issue de ce déplacement, elle produit une onde de choc instantanée sous forme d'une Émanation de 18 m centrée sur elle-même. Les créatures de la zone perdent leur Concentration, celles de taille M et inférieure subissant en outre l'état À terre. La tarasque ne peut alors plus entreprendre cette action jusqu'au début de son tour suivant.\n\n***Offensive***. La tarasque se déplace à concurrence de la moitié de sa Vitesse et effectue une attaque de Griffe ou de Queue.",
         "senses": "Vision aveugle 36 m, Perception passive 19",
         "languages": [
@@ -46521,7 +46521,7 @@
       },
       "fr": {
         "name": "Tricératops",
-        "subtype": "Dinosaure",
+        "subtype": "dinosaure",
         "description": "## Actions\n\n***Attaques multiples***. Le tricératops effectue deux attaques de Coup de corne.\n\n***Coup de corne***. *Corps à corps* : +9, allonge 1,50 m. *Touché* : 19 (2d12 + 6) dégâts perforants. Si la cible est une créature de taille TG ou inférieure et si le tricératops s'est déplacé en ligne droite d'un minimum de 6 m juste avant de la toucher, la cible subit 9 (2d8) dégâts perforants supplémentaires, ainsi que l'état À terre.",
         "senses": "Perception passive 10",
         "languages": [
@@ -47026,7 +47026,7 @@
       },
       "fr": {
         "name": "Tyrannosaure Rex",
-        "subtype": "Dinosaure",
+        "subtype": "dinosaure",
         "description": "## Actions\n\n***Attaques multiples***. Le tyrannosaure effectue une attaque de Morsure et une de Queue.\n\n***Morsure***. *Corps à corps* : +10, allonge 3 m. *Touché* : 33 (4d12 + 7) dégâts perforants. Si la cible est une créature de taille G ou inférieure, elle subit l'état Agrippé (évasion DD 17). Ainsi Agrippée, la cible subit aussi l'état Entravé et ne peut pas être ciblée par la Queue du tyrannosaure.\n\n***Queue***. *Corps à corps* : +10, allonge 4,50 m. *Touché* : 25 (4d8 + 7) dégâts contondants. Si la cible est une créature de taille TG ou inférieure, elle subit l'état À terre.",
         "senses": "Perception passive 14",
         "languages": [
@@ -47128,7 +47128,7 @@
       },
       "fr": {
         "name": "Ultroloth",
-        "subtype": "Yugoloth",
+        "subtype": "yugoloth",
         "description": "## Traits\n\n***Restauration fiélonne***. Si l'ultroloth meurt hors de Géhenne, son corps se dissout en ichor et il en acquiert aussitôt un nouveau et revient à la vie avec tous ses pv, quelque part dans Géhenne.\n\n***Résistance à la magie***. L'ultroloth a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n## Actions\n\n***Attaques multiples***. L'ultroloth utilise Regard hypnotisant et effectue deux attaques de Fouet labile.\n\n***Fouet labile***. *Corps à corps* : +9, allonge 4,50 m. *Touché* : 25 (6d6 + 4) dégâts de force, et l'ultroloth peut téléporter la cible jusqu'à 3 m dans un espace inoccupé qu'il peut voir et qui n'est pas dans les airs.\n\n***Regard hypnotisant***. *JdS Sagesse* : DD 17, chaque créature dans un Cône de 9 m. *Échec* : 10 (3d6) dégâts psychiques, et la cible subit l'état Étourdie jusqu'au début du prochain tour de l'ultroloth. *Réussite* : la cible est immunisée contre le Regard hypnotisant de cet ultroloth pendant 24 heures.\n\n***Incantation***. L'ultroloth lance l'un des sorts suivants sans composantes matérielles, l'Intelligence étant sa caractéristique d'incantation (DD de sauvegarde 17) :\n\nÀ volonté : *[modification d'apparence](https://www.aidedd.org/spell/fr/modification-d-apparence), [clairvoyance](https://www.aidedd.org/spell/fr/clairvoyance), [détection de la magie](https://www.aidedd.org/spell/fr/detection-de-la-magie\")*\n\n1/jour chacun : *[porte dimensionnelle](https://www.aidedd.org/spell/fr/porte-dimensionnelle), [boule de feu](https://www.aidedd.org/spell/fr/boule-de-feu)* (au niveau 5), *[mur de feu](https://www.aidedd.org/spell/fr/mur-de-feu)*\n\n## Actions Bonus\n\n***Ruse fiélonne (recharge 4–6)***. L'ultroloth lance *[dissipation de la magie](https://www.aidedd.org/spell/fr/dissipation-de-la-magie), [invisibilité](https://www.aidedd.org/spell/fr/invisibilite)* (soi-même uniquement), *[foulée brumeuse](https://www.aidedd.org/spell/fr/foulee-brumeuse\")* , ou *[suggestion](https://www.aidedd.org/spell/fr/suggestion)* , sans composantes matérielles et avec la même caractéristique d'incantation que pour Incantation.",
         "senses": "vision véritable 36 m, Perception passive 17",
         "languages": [
@@ -48475,7 +48475,7 @@
       },
       "fr": {
         "name": "Vrock",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Résistance à la magie***. Le vrock a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Restauration démoniaque***. Si le vrock meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n## Actions\n\n***Attaques multiples***. Le vrock effectue deux attaques de Déchiquetage.\n\n***Déchiquetage***. *Corps à corps* : +6, allonge 1,50 m. *Touché* : 10 (2d6 + 3) dégâts perforants plus 10 (3d6) dégâts de poison.\n\n***Piaillement étourdissant (1/jour)***. *JdS Constitution* : DD 15, chaque créature dans une Émanation de 6 m centrée sur le vrock (les démons réussissent automatiquement). *Échec* : 10 (3d6) dégâts de tonnerre, et la cible subit l'état Étourdi jusqu'à la fin du tour suivant du vrock.\n\n***Spores (recharge 6)***. *JdS Constitution* : DD 15, chaque créature dans une Émanation de 6 m centrée sur le vrock. *Échec* : la cible subit l'état Empoisonné et réitère le JdS à la fin de chacun de ses tours ; elle met un terme à l'effet sur elle-même en cas de réussite. Ainsi Empoisonnée, une cible subit 5 (1d10) dégâts de poison au début de chacun de ses tours. Vider une flasque d'eau bénite sur la cible met prématurément fin à l'effet.",
         "senses": "Vision dans le noir 36 m, Perception passive 11",
         "languages": [
@@ -49494,7 +49494,7 @@
       },
       "fr": {
         "name": "Ours-garou",
-        "subtype": "Lycanthrope",
+        "subtype": "lycanthrope",
         "description": "## Actions\n\n***Attaques multiples***. L'ours-garou effectue deux attaques, réparties à sa guise entre Hachette et Saignée. Il peut en remplacer une par une attaque de Morsure.\n\n***Hachette (forme humanoïde ou hybride uniquement)***. *Corps à corps ou à distance* : +7, allonge 1,50 m ou portée 6/18 m. *Touché* : 14 (3d6 + 4) dégâts tranchants.\n\n***Morsure (forme d'ours ou hybride uniquement)***. *Corps à corps* : +7, allonge 1,50 m. *Touché* : 17 (2d12 + 4) dégâts perforants. Si la cible est un Humanoïde, elle est soumise à l'effet suivant. *JdS Constitution* : DD 14. *Échec* : la cible est maudite. Si la cible maudite tombe à 0 point de vie, elle se retrouve en fait à 10 pv et devient un **ours-garou** sous le contrôle du MD. *Réussite* : la cible est immunisée contre la malédiction de cet ours-garou pendant 24 heures.\n\n***Saignée (forme d'ours ou hybride uniquement)***. *Corps à corps* : +7, allonge 1,50 m. *Touché* : 13 (2d8 + 4) dégâts tranchants.\n\n## Actions Bonus\n\n***Changement d'aspect***. L'ours-garou se transforme en hybride ours-humanoïde de taille G ou en ours de taille G, ou bien retrouve sa forme véritable d'humanoïde. En dehors de sa catégorie de taille, son profil reste le même, quelle que soit la forme. Rien de ce qu'il porte n'est transformé.",
         "senses": "Vision dans le noir 18 m, Perception passive 17",
         "languages": [
@@ -49595,7 +49595,7 @@
       },
       "fr": {
         "name": "Sanglier-garou",
-        "subtype": "Lycanthrope",
+        "subtype": "lycanthrope",
         "description": "## Actions\n\n***Attaques multiples***. Le sanglier-garou effectue deux attaques, réparties à sa guise entre Défense et Javeline. Il peut en remplacer une par une attaque de Coup de défense.\n\n***Coup de défense (forme de sanglier ou hybride uniquement)***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 12 (2d8 + 3) dégâts perforants. Si la cible est un Humanoïde, elle est soumise à l'effet suivant. *JdS Constitution* : DD 12. *Échec* : la cible est maudite. Si la cible maudite tombe à 0 point de vie, elle se retrouve en fait à 10 pv et devient un **sanglier-garou** sous le contrôle du MD. *Réussite* : la cible est immunisée contre la malédiction de ce sanglier-garou pendant 24 heures.\n\n***Défense (forme de sanglier ou hybride uniquement)***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 10 (2d6 + 3) dégâts perforants. Si la cible est une créature de taille M ou inférieure et si le sanglier-garou s'est déplacé en ligne droite d'un minimum de 6 m juste avant de la toucher, la cible subit 7 (2d6) dégâts perforants supplémentaires, ainsi que l'état À terre.\n\n***Javeline (forme humanoïde ou hybride uniquement)***. *Corps à corps ou à distance* : +5, allonge 1,50 m ou portée 9/36 m. *Touché* : 13 (3d6 + 3) dégâts perforants.\n\n## Actions Bonus\n\n***Changement d'aspect***. Le sanglier-garou se transforme en hybride sanglier-humanoïde de taille M ou en sanglier de taille P, ou bien retrouve sa forme véritable d'humanoïde. En dehors de sa catégorie de taille, son profil reste le même, quelle que soit la forme. Rien de ce qu'il porte n'est transformé.",
         "senses": "Perception passive 12",
         "languages": [
@@ -49696,7 +49696,7 @@
       },
       "fr": {
         "name": "Rat-garou",
-        "subtype": "Lycanthrope",
+        "subtype": "lycanthrope",
         "description": "## Actions\n\n***Attaques multiples***. Le rat-garou effectue deux attaques, réparties à sa guise entre Éraflure et Arbalète de poing. Il peut en remplacer une par une attaque de Morsure.\n\n***Éraflure***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 6 (1d6 + 3) dégâts tranchants.\n\n***Morsure (formes de rat et hybride uniquement)***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 8 (2d4 + 3) dégâts perforants. Si la cible est un Humanoïde, elle est soumise à l'effet suivant. *JdS Constitution* : DD 11. *Échec* : la cible est maudite. Si la cible maudite tombe à 0 point de vie, elle se retrouve en fait à 10 pv et devient un **rat-garou** sous le contrôle du MD. *Réussite* : la cible est immunisée contre la malédiction de ce rat-garou pendant 24 heures.\n\n***Arbalète de poing (forme humanoïde ou hybride uniquement)***. *À distance* : +5, portée 9/36 m. *Touché* : 6 (1d6 + 3) dégâts perforants.\n\n## Actions Bonus\n\n***Changement d'aspect***. Le rat-garou se transforme en hybride rat-humanoïde de taille M ou en rat de taille P, ou bien retrouve sa forme véritable d'humanoïde. En dehors de sa catégorie de taille, son profil reste le même, quelle que soit la forme. Rien de ce qu'il porte n'est transformé.",
         "senses": "Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -49797,7 +49797,7 @@
       },
       "fr": {
         "name": "Tigre-garou",
-        "subtype": "Lycanthrope",
+        "subtype": "lycanthrope",
         "description": "## Actions\n\n***Attaques multiples***. Le tigre-garou effectue deux attaques, réparties à sa guise entre Éraflure et Arc long. Il peut en remplacer une par une attaque de Morsure.\n\n***Éraflure***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 10 (2d6 + 3) dégâts tranchants.\n\n***Morsure (forme de tigre ou hybride uniquement)***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 12 (2d8 + 3) dégâts perforants. Si la cible est un Humanoïde, elle est soumise à l'effet suivant. *JdS Constitution* : DD 13. *Échec* : la cible est maudite. Si la cible maudite tombe à 0 point de vie, elle se retrouve en fait à 10 pv et devient un **tigre-garou** sous le contrôle du MD. *Réussite* : la cible est immunisée contre la malédiction de ce tigre-garou pendant 24 heures.\n\n***Arc long (forme humanoïde ou hybride uniquement)***. *À distance* : +4, portée 45/180 m. *Touché* : 11 (2d8 + 2) dégâts perforants.\n\n## Actions Bonus\n\n***Affût (forme de tigre ou hybride uniquement)***. Le tigre-garou se déplace dans les limites de sa Vitesse sans provoquer d'attaque d'Opportunité. À la fin de ce déplacement, il peut prendre l'action Furtivité.\n\n***Changement d'aspect***. Le tigre-garou se transforme en hybride tigre-humanoïde de taille G ou en tigre de taille G, ou bien retrouve sa forme véritable d'humanoïde. En dehors de sa catégorie de taille, son profil reste le même, quelle que soit la forme. Rien de ce qu'il porte n'est transformé.",
         "senses": "Vision dans le noir 18 m, Perception passive 15",
         "languages": [
@@ -49898,7 +49898,7 @@
       },
       "fr": {
         "name": "Loup-garou",
-        "subtype": "Lycanthrope",
+        "subtype": "lycanthrope",
         "description": "## Traits\n\n***Tactique de meute***. Quand au moins un de ses alliés non Incapable d'agir se situe dans un rayon de 1,50 m de la créature qu'il cible, le loup-garou a un Avantage au jet d'attaque correspondant.\n\n## Actions\n\n***Attaques multiples***. Le loup-garou effectue deux attaques, réparties à sa guise entre Éraflure et Arc long. Il peut en remplacer une par une attaque de Morsure.\n\n***Éraflure***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 10 (2d6 + 3) dégâts tranchants.\n\n***Morsure (forme de loup ou hybride uniquement)***. *Corps à corps* : +5, allonge 1,50 m. *Touché* : 12 (2d8 + 3) dégâts perforants. Si la cible est un Humanoïde, elle est soumise à l'effet suivant. *JdS Constitution* : DD 12. *Échec* : la cible est maudite. Si la cible maudite tombe à 0 point de vie, elle se retrouve en fait à 10 pv et devient un **loup-garou** sous le contrôle du MD. *Réussite* : La cible est immunisée contre la malédiction de ce loup-garou pendant 24 heures.\n\n***Arc long (forme humanoïde ou hybride uniquement)***. *À distance* : +4, portée 45/180 m. *Touché* : 11 (2d8 + 2) dégâts perforants.\n\n## Actions Bonus\n\n***Changement d'aspect***. Le loup-garou se transforme en hybride loup-humanoïde de taille G ou en loup de taille M, ou bien retrouve sa forme véritable d'humanoïde. En dehors de sa catégorie de taille, son profil reste le même, quelle que soit la forme. Rien de ce qu'il porte n'est transformé.",
         "senses": "Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -50003,7 +50003,7 @@
       },
       "fr": {
         "name": "Dragon blanc, dragonnet",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Marche sur la glace***. Le dragon peut parcourir et gravir toute surface gelée sans passer par le moindre jet de caractéristique. En outre, tout Terrain difficile composé de glace ou de neige ne lui demande aucune dépense de déplacement supplémentaire.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue deux attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 6 (1d8 + 2) dégâts tranchants plus 2 (1d4) dégâts de froid.\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 12, chaque créature dans un Cône de 4,50 m. *Échec* : 22 (5d8) dégâts de froid. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 3 m, Vision dans le noir 18 m, Perception passive 14",
         "languages": [
@@ -51124,7 +51124,7 @@
       },
       "fr": {
         "name": "Yochlol",
-        "subtype": "Démon",
+        "subtype": "démon",
         "description": "## Traits\n\n***Restauration démoniaque***. Si le yochlol meurt hors des Abysses, son corps se dissout en ichor et il en acquiert aussitôt un nouveau en revenant à la vie avec tous ses pv, quelque part dans les Abysses.\n\n***Résistance à la magie***. Le yochlol a un Avantage aux jets de sauvegarde contre les sorts et autres effets magiques.\n\n***Pattes d'araignée***. Le yochlol peut parcourir les parois les plus difficiles à escalader, y compris les plafonds, sans passer par un jet de caractéristique.\n\n***Marche dans les toiles***. Le yochlol n'est pas soumise aux contraintes de déplacement imposées par les toiles.\n\n## Actions\n\n***Attaques multiples***. Le yochlol effectue deux attaques de Vrille caustique, et il peut utiliser Incantation pour lancer *[toile d'araignée](https://www.aidedd.org/spell/fr/toile-d-araignee)* ou *[domination de personne](https://www.aidedd.org/spell/fr/domination-de-personne)* si disponible.\n\n***Vrille caustique***. *Corps à corps ou à distance* : +8, allonge 3 m ou portée 36 m. *Touché* : 25 (6d6 + 4) acide damage.\n\n***Incantation***. Le yochlol lance l'un des sorts suivants sans composantes matérielles, le Charisme étant sa caractéristique d'incantation (DD de sauvegarde 15) :\n\nÀ volonté : *[détection des pensées](https://www.aidedd.org/spell/fr/detection-des-pensees), [forme gazeuse](https://www.aidedd.org/spell/fr/forme-gazeuse)* (soi-même uniquement), *[toile d'araignée](https://www.aidedd.org/spell/fr/toile-d-araignee)*\n\n1/jour chacun : *[domination de personne](https://www.aidedd.org/spell/fr/domination-de-personne)*\n\n## Actions Bonus\n\n***Changement d'aspect***. Le yochlol se transforme en Humanoïde de taille M ou en araignée de M, ou bien retrouve sa forme véritable. Son profil reste le même, quelle que soit la forme. Rien de ce qu'il porte n'est transformé.\n\n## Réactions\n\n***Évasion toxique***. *Déclencheur* : le yochlol est touché par un jet d'attaque. *Conséquences* : le yochlol réduit de moitié les dégâts qu'il subit (arrondi à l'inférieur) et se téléporte dans un espace libre qu'il peut voir dans un rayon de 9 m. *JdS Constitution* : DD 15, chaque créature dans un rayon de 1,50 m autour de l'espace de destination du yochlol. *Échec* : la cible subit l'état Empoisonné jusqu'à la fin de son prochain tour. Tant qu'elle est empoisonnée, elle subit l'état Incapable d'agir.",
         "senses": "Vision dans le noir 36 m, Perception passive 12",
         "languages": [
@@ -51232,7 +51232,7 @@
       },
       "fr": {
         "name": "Dragon noir, jeune",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +7, allonge 3 m. *Touché* : 9 (2d4 + 4) dégâts tranchants plus 3 (1d6) dégâts d'acide.\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 14, chaque créature dans une Ligne de 9 m de long sur 1,50 m de large. *Échec* : 49 (14d6) dégâts d'acide. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 16",
         "languages": [
@@ -51339,7 +51339,7 @@
       },
       "fr": {
         "name": "Dragon bleu, jeune",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +9, allonge 3 m. *Touché* : 12 (2d6 + 5) dégâts tranchants plus 5 (1d10) dégâts de foudre.\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 16, chaque créature dans une Ligne de 18 m de long sur 1,50 m de large. *Échec* : 55 (10d10) dégâts de foudre. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 19",
         "languages": [
@@ -51446,7 +51446,7 @@
       },
       "fr": {
         "name": "Dragon d'airain, jeune",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer deux de ces attaques par une utilisation de Souffle soporifique.\n\n***Saignée***. *Corps à corps* : +7, allonge 3 m. *Touché* : 15 (2d10 + 4) dégâts tranchants.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 14, chaque créature dans une Ligne de 12 m de long sur 1,50 m de large. *Échec* : 38 (11d6) dégâts de feu. *Réussite* : demi-dégâts.\n\n***Souffle soporifique***. *JdS Constitution* : DD 14, chaque créature dans un Cône de 9 m. *Échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Inconscient pendant 1 minute. Cet effet prend fin pour la cible si celle-ci subit des dégâts ou si une créature dans un rayon de 1,50 m consacre une action à la réveiller.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 16",
         "languages": [
@@ -51553,7 +51553,7 @@
       },
       "fr": {
         "name": "Dragon de bronze, jeune",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de Souffle répulsif.\n\n***Saignée***. *Corps à corps* : +8, allonge 3 m. *Touché* : 16 (2d10 + 5) dégâts tranchants.\n\n***Souffle de foudre (recharge 5–6)***. *JdS Dextérité* : DD 15, chaque créature dans une Ligne de 18 m de long sur 1,50 m de large. *Échec* : 49 (9d10) dégâts de foudre. *Réussite* : demi-dégâts.\n\n***Souffle répulsif***. *JdS Force* : DD 15, chaque créature dans un Cône de 9 m. *Échec* : la cible est repoussée du dragon sur 12 m en ligne droite et subit l'état À terre.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 17",
         "languages": [
@@ -51660,7 +51660,7 @@
       },
       "fr": {
         "name": "Dragon de cuivre, jeune",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de Souffle ralentissant.\n\n***Saignée***. *Corps à corps* : +7, allonge 3 m. *Touché* : 15 (2d10 + 4) dégâts tranchants.\n\n***Souffle d'acide (recharge 5–6)***. *JdS Dextérité* : DD 14, chaque créature dans une Ligne de 12 m de long sur 1,50 m de large. *Échec* : 40 (9d8) dégâts d'acide. *Réussite* : demi-dégâts.\n\n***Souffle ralentissant***. *JdS Constitution* : DD 14, chaque créature dans un Cône de 9 m. *Échec* : la cible voit sa Vitesse réduite de moitié, ne peut pas jouer de Réaction et peut entreprendre une action ou une action Bonus à son tour, mais pas les deux. L'effet persiste jusqu'à la fin de son tour suivant.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 17",
         "languages": [
@@ -51767,7 +51767,7 @@
       },
       "fr": {
         "name": "Dragon d'or, jeune",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de Souffle affaiblissant.\n\n***Saignée***. *Corps à corps* : +10, allonge 3 m. *Touché* : 17 (2d10 + 6) dégâts tranchants.\n\n***Souffle affaiblissant***. *JdS Force* : DD 17, chaque créature non encore affectée par ce souffle dans un Cône de 9 m. *Échec* : la cible subit un Désavantage aux jets de d20 basés sur la Force et soustrait 3 (1d6) à ses jets de dégâts. Elle réitère le JdS à la fin de chacun de ses tours, et met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 17, chaque créature dans un Cône de 9 m. *Échec* : 55 (10d10) dégâts de feu. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 19",
         "languages": [
@@ -51874,7 +51874,7 @@
       },
       "fr": {
         "name": "Dragon vert, jeune",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Amphibie***. Le dragon peut respirer sous l'eau comme à l'air libre.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +7, allonge 3 m. *Touché* : 11 (2d6 + 4) dégâts tranchants plus 7 (2d6) dégâts de poison.\n\n***Souffle empoisonné (recharge 5–6)***. *JdS Constitution* : DD 14, chaque créature dans un Cône de 9 m. *Échec* : 42 (12d6) dégâts de poison. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 17",
         "languages": [
@@ -51981,7 +51981,7 @@
       },
       "fr": {
         "name": "Dragon rouge, jeune",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +10, allonge 3 m. *Touché* : 13 (2d6 + 6) dégâts tranchants plus 3 (1d6) dégâts de feu.\n\n***Souffle de feu (recharge 5–6)***. *JdS Dextérité* : DD 17, chaque créature dans un Cône de 9 m. *Échec* : 56 (16d6) dégâts de feu. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 18",
         "languages": [
@@ -52185,7 +52185,7 @@
       },
       "fr": {
         "name": "Dragon d'argent, jeune",
-        "subtype": "Métallique",
+        "subtype": "métallique",
         "description": "## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée. Il peut remplacer l'une de ces attaques par une utilisation de Souffle paralysant.\n\n***Saignée***. *Corps à corps* : +10, allonge 3 m. *Touché* : 15 (2d8 + 6) dégâts tranchants.\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 17, chaque créature dans un Cône de 9 m. *Échec* : 49 (11d8) dégâts de froid. *Réussite* : 1/2 dégâts.\n\n***Souffle paralysant***. *JdS Constitution* : DD 17, chaque créature dans un Cône de 9 m. *Premier échec* : la cible subit l'état Incapable d'agir jusqu'à la fin de son tour suivant, et réitère alors son JdS. *Deuxième échec* : la cible subit l'état Paralysé et réitère le JdS à la fin de chacun de ses tours ; elle met un terme à l'effet sur elle-même en cas de réussite. Au bout de 1 minute, elle réussit automatiquement ce JdS.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 18",
         "languages": [
@@ -52292,7 +52292,7 @@
       },
       "fr": {
         "name": "Dragon blanc, jeune",
-        "subtype": "Chromatique",
+        "subtype": "chromatique",
         "description": "## Traits\n\n***Marche sur la glace***. Le dragon peut parcourir et gravir toute surface gelée sans passer par le moindre jet de caractéristique. En outre, tout Terrain difficile composé de glace ou de neige ne lui demande aucune dépense de déplacement supplémentaire.\n\n## Actions\n\n***Attaques multiples***. Le dragon effectue trois attaques de Saignée.\n\n***Saignée***. *Corps à corps* : +7, allonge 3 m. *Touché* : 9 (2d4 + 4) dégâts tranchants plus 2 (1d4) dégâts de froid.\n\n***Souffle glacial (recharge 5–6)***. *JdS Constitution* : DD 15, chaque créature dans un Cône de 9 m. *Échec* : 40 (9d8) dégâts de froid. *Réussite* : demi-dégâts.",
         "senses": "Vision aveugle 9 m, Vision dans le noir 36 m, Perception passive 16",
         "languages": [

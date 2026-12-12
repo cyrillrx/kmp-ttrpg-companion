@@ -112,7 +112,7 @@ translations:
     - Understands Celestial and Common but can't speak
   fr:
     name: Colosse
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

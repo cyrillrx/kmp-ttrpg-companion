@@ -92,7 +92,7 @@ translations:
     - None
   fr:
     name: Tyrannosaure Rex
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Actions
 

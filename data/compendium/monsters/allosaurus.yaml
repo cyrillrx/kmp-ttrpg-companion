@@ -87,7 +87,7 @@ translations:
     - None
   fr:
     name: Allosaure
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Actions
 

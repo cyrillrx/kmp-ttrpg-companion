@@ -95,7 +95,7 @@ translations:
     - Common (can't speak in bear form)
   fr:
     name: Ours-garou
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Actions
 

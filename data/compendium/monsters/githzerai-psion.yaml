@@ -103,7 +103,7 @@ translations:
     - Gith
   fr:
     name: Githzerai, psion
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

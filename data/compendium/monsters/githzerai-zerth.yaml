@@ -107,7 +107,7 @@ translations:
     - Gith
   fr:
     name: Githzerai, zerth
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

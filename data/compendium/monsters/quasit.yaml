@@ -96,7 +96,7 @@ translations:
     - Common
   fr:
     name: Quasit
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

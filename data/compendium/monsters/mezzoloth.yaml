@@ -104,7 +104,7 @@ translations:
     - Infernal; telepathy 60 ft.
   fr:
     name: Mezzoloth
-    subtype: Yugoloth
+    subtype: yugoloth
     description: |-
       ## Traits
 

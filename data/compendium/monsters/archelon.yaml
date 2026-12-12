@@ -91,7 +91,7 @@ translations:
     - None
   fr:
     name: Archélon
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Traits
 

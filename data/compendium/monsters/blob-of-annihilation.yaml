@@ -111,7 +111,7 @@ translations:
     languages: []
   fr:
     name: Blob d'annihilation
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

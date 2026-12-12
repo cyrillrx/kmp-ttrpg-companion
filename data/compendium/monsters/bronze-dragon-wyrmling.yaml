@@ -98,7 +98,7 @@ translations:
     - Draconic
   fr:
     name: Dragon de bronze, dragonnet
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Traits
 

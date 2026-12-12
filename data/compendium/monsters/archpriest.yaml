@@ -104,7 +104,7 @@ translations:
     - Common plus two other languages
   fr:
     name: Archiprêtre
-    subtype: Clerc
+    subtype: clerc
     description: |-
       ## Actions
 

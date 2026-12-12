@@ -101,7 +101,7 @@ translations:
     - Goblin
   fr:
     name: Gobelours, traqueur
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Traits
 

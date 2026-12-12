@@ -107,7 +107,7 @@ translations:
     - Gith
   fr:
     name: Githzerai, moine
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

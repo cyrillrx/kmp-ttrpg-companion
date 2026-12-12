@@ -92,7 +92,7 @@ translations:
     - Draconic
   fr:
     name: Dragon rouge, dragonnet
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Actions
 

@@ -110,7 +110,7 @@ translations:
     - Common plus five other languages
   fr:
     name: Archimage
-    subtype: Magicien
+    subtype: magicien
     description: |-
       ## Traits
 

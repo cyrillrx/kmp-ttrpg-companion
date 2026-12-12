@@ -87,7 +87,7 @@ translations:
     - Abyssal; telepathy 60 ft. (works only with creatures that understand Abyssal)
   fr:
     name: Dretch
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Actions
 

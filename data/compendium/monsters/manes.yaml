@@ -85,7 +85,7 @@ translations:
     - Understands Abyssal but can't speak
   fr:
     name: Mâne
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Actions
 
