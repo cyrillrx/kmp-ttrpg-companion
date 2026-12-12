@@ -17,7 +17,6 @@ import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material.icons.outlined.Straighten
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -29,9 +28,9 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import com.cyrillrx.rpg.app.currentLocale
+import com.cyrillrx.rpg.core.presentation.component.CompendiumDetailHeader
 import com.cyrillrx.rpg.core.presentation.component.LabeledParagraph
 import com.cyrillrx.rpg.core.presentation.component.MarkdownText
-import com.cyrillrx.rpg.core.presentation.component.TintedTag
 import com.cyrillrx.rpg.core.presentation.component.dnd.getFormattedSchoolAndLevel
 import com.cyrillrx.rpg.core.presentation.format.getColor
 import com.cyrillrx.rpg.core.presentation.format.getFormattedComponents
@@ -68,7 +67,13 @@ fun SpellDetail(
         modifier = modifier.padding(spacingCommon),
         verticalArrangement = Arrangement.spacedBy(spacingCommon),
     ) {
-        SpellHeader(spell, accent, titleModifier)
+        CompendiumDetailHeader(
+            title = spell.displayName(currentLocale()),
+            subtitle = spell.getFormattedSchoolAndLevel(),
+            accent = accent,
+            titleModifier = titleModifier,
+            tags = spellTags(spell),
+        )
 
         Column(verticalArrangement = Arrangement.spacedBy(spacingSmall)) {
             Row(
@@ -120,41 +125,9 @@ fun SpellDetail(
 }
 
 @Composable
-private fun SpellHeader(spell: Spell, accent: Color, titleModifier: Modifier = Modifier) {
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(spacingSmall),
-        modifier = Modifier.fillMaxWidth(),
-    ) {
-        Text(
-            text = spell.displayName(currentLocale()),
-            style = MaterialTheme.typography.headlineMedium,
-            fontWeight = FontWeight.Bold,
-            textAlign = TextAlign.Center,
-            color = MaterialTheme.colorScheme.onSurface,
-            modifier = titleModifier,
-        )
-        Text(
-            text = spell.getFormattedSchoolAndLevel().uppercase(),
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.Bold,
-            color = accent,
-        )
-        HorizontalDivider(
-            color = accent,
-            modifier = Modifier.padding(horizontal = spacingCommon, vertical = spacingSmall),
-        )
-        val tags = buildList {
-            if (spell.ritual) add(stringResource(Res.string.spell_ritual))
-            if (spell.concentration) add(stringResource(Res.string.spell_concentration))
-        }
-
-        if (tags.isNotEmpty()) {
-            Row(horizontalArrangement = Arrangement.spacedBy(spacingSmall)) {
-                tags.forEach { TintedTag(it, accent) }
-            }
-        }
-    }
+private fun spellTags(spell: Spell): List<String> = buildList {
+    if (spell.ritual) add(stringResource(Res.string.spell_ritual))
+    if (spell.concentration) add(stringResource(Res.string.spell_concentration))
 }
 
 @Composable

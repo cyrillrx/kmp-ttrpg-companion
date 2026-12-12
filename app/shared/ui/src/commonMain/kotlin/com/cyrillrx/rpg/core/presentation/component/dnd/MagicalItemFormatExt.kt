@@ -2,6 +2,7 @@ package com.cyrillrx.rpg.core.presentation.component.dnd
 
 import androidx.compose.runtime.Composable
 import com.cyrillrx.rpg.core.presentation.format.SUBTITLE_SEPARATOR
+import com.cyrillrx.rpg.core.presentation.format.withSubtype
 import com.cyrillrx.rpg.magicalitem.domain.MagicalItem
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
@@ -54,4 +55,5 @@ fun MagicalItem.Rarity.toFormattedString(): String {
 }
 
 @Composable
-fun MagicalItem.getSubtitle(): String = type.toFormattedString() + SUBTITLE_SEPARATOR + rarity.toFormattedString()
+fun MagicalItem.getSubtitle(subtype: String? = null): String =
+    withSubtype(type.toFormattedString(), subtype) + SUBTITLE_SEPARATOR + rarity.toFormattedString()

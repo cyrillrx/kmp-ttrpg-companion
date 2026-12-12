@@ -20,6 +20,7 @@ import com.cyrillrx.rpg.core.presentation.component.dnd.toFormattedString
 import com.cyrillrx.rpg.core.presentation.format.SUBTITLE_SEPARATOR
 import com.cyrillrx.rpg.core.presentation.format.getColor
 import com.cyrillrx.rpg.core.presentation.format.joinNonNull
+import com.cyrillrx.rpg.core.presentation.format.subtypeSuffix
 import com.cyrillrx.rpg.core.presentation.theme.AppThemePreview
 import com.cyrillrx.rpg.core.presentation.theme.spacingCommon
 import com.cyrillrx.rpg.core.presentation.theme.spacingMedium
@@ -77,7 +78,7 @@ fun MagicalItemListItem(
 
 @Composable
 private fun getSubtitle(magicalItem: MagicalItem, translation: MagicalItem.Translation): String? {
-    val subtype = translation.subtype?.let { " ($it)" }
+    val subtype = subtypeSuffix(translation.subtype)
     val attunement = if (magicalItem.attunement) {
         SUBTITLE_SEPARATOR + stringResource(Res.string.item_requires_attunement)
     } else {

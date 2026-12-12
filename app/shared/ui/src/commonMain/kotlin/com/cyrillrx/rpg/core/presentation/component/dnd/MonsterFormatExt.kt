@@ -1,6 +1,7 @@
 package com.cyrillrx.rpg.core.presentation.component.dnd
 
 import androidx.compose.runtime.Composable
+import com.cyrillrx.rpg.core.presentation.format.withSubtype
 import com.cyrillrx.rpg.creature.domain.Monster
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
@@ -50,9 +51,9 @@ fun Set<Monster.Type>.toFormattedString(): String =
     map { it.toFormattedString() }.joinToString(" / ")
 
 @Composable
-fun Monster.getSubtitle(): String = stringResource(
+fun Monster.getSubtitle(subtype: String? = null): String = stringResource(
     Res.string.monster_subtitle,
-    types.toFormattedString(),
+    withSubtype(types.toFormattedString(), subtype),
     size.toFormattedString(),
     alignment.toFormattedString(),
 )
