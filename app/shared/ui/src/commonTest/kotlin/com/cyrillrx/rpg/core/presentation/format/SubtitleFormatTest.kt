@@ -12,7 +12,7 @@ class SubtitleFormatTest {
 
     @Test
     fun `subtypeSuffix wraps the subtype in parentheses after a space`() {
-        assertEquals(expected = " (chromatic)", actual = subtypeSuffix("chromatic"))
+        assertEquals(expected = " (chromatic)", actual = subtypeSuffix(subtype = "chromatic"))
     }
 
     @Test
@@ -22,17 +22,17 @@ class SubtitleFormatTest {
 
     @Test
     fun `subtypeSuffix returns null for a blank subtype`() {
-        assertNull(subtypeSuffix("  "))
+        assertNull(subtypeSuffix(subtype = "  "))
     }
 
     @Test
     fun `withSubtype appends the subtype to the type`() {
-        assertEquals(expected = "Dragon (chromatic)", actual = withSubtype("Dragon", "chromatic"))
+        assertEquals(expected = "Dragon (chromatic)", actual = withSubtype(type = "Dragon", subtype = "chromatic"))
     }
 
     @Test
     fun `withSubtype leaves the type alone without a subtype`() {
-        assertEquals(expected = "Dragon", actual = withSubtype("Dragon", subtype = null))
+        assertEquals(expected = "Dragon", actual = withSubtype(type = "Dragon", subtype = null))
     }
 
     @Test
