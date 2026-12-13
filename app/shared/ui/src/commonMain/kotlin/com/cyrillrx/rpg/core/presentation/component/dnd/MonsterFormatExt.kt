@@ -51,7 +51,7 @@ fun Set<Monster.Type>.toFormattedString(): String =
     map { it.toFormattedString() }.joinToString(" / ")
 
 @Composable
-fun Monster.getSubtitle(subtype: String? = null): String = stringResource(
+fun Monster.getSubtitle(subtype: String?): String = stringResource(
     Res.string.monster_subtitle,
     withSubtype(types.toFormattedString(), subtype),
     size.toFormattedString(),

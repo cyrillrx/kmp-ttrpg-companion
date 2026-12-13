@@ -55,5 +55,5 @@ fun MagicalItem.Rarity.toFormattedString(): String {
 }
 
 @Composable
-fun MagicalItem.getSubtitle(subtype: String? = null): String =
+fun MagicalItem.getSubtitle(subtype: String?): String =
     withSubtype(type.toFormattedString(), subtype) + SUBTITLE_SEPARATOR + rarity.toFormattedString()
