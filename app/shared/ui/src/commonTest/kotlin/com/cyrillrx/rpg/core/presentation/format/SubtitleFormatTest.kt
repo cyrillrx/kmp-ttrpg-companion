@@ -17,7 +17,7 @@ class SubtitleFormatTest {
 
     @Test
     fun `subtypeSuffix returns null for a missing subtype`() {
-        assertNull(subtypeSuffix(null))
+        assertNull(subtypeSuffix(subtype = null))
     }
 
     @Test
@@ -32,7 +32,7 @@ class SubtitleFormatTest {
 
     @Test
     fun `withSubtype leaves the type alone without a subtype`() {
-        assertEquals(expected = "Dragon", actual = withSubtype("Dragon", null))
+        assertEquals(expected = "Dragon", actual = withSubtype("Dragon", subtype = null))
     }
 
     @Test
