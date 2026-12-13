@@ -8,10 +8,10 @@ import androidx.compose.ui.text.withStyle
 
 const val SUBTITLE_SEPARATOR = " · "
 
+fun withSubtype(type: String, subtype: String?): String = type + subtypeSuffix(subtype).orEmpty()
+
 // e.g. " (chromatic)"
 fun subtypeSuffix(subtype: String?): String? = subtype?.takeIf { it.isNotBlank() }?.let { " ($it)" }
-
-fun withSubtype(type: String, subtype: String?): String = type + subtypeSuffix(subtype).orEmpty()
 
 fun joinNonNull(vararg segments: String?): String? {
     val validSegments = segments.filterNotNull()
