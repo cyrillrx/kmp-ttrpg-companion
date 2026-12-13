@@ -11,7 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.style.TextAlign
 import com.cyrillrx.rpg.app.currentLocale
 import com.cyrillrx.rpg.core.presentation.component.dnd.getFormattedSchoolAndLevel
 import com.cyrillrx.rpg.core.presentation.theme.spacingMedium
@@ -55,9 +55,8 @@ class SpellAddToCollectionProvider(
             Text(
                 text = entity.getFormattedSchoolAndLevel(),
                 style = MaterialTheme.typography.bodyLarge,
+                textAlign = TextAlign.Center,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
             )
             HorizontalDivider(modifier = Modifier.padding(spacingMedium))
         }
