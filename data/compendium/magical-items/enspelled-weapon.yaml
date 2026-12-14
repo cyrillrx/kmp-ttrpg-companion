@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Enspelled Weapon
-    subtype: Any Simple or Martial
+    subtype: any simple or martial
     description: |-
       *Weapon (Any Simple or Martial), Rarity Varies (Requires Attunement)*
 

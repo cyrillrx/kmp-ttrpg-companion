@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Blackrazor
-    subtype: Greatsword
+    subtype: greatsword
     description: |-
       Hidden in the dungeon of White Plume Mountain, *Blackrazor* shines like a piece of night sky filled with stars. Its black scabbard is decorated with pieces of cut obsidian.
 

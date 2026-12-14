@@ -79,7 +79,7 @@ conditionImmunities:
 translations:
   en:
     name: Githyanki Warrior
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

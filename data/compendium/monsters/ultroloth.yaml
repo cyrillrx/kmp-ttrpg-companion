@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Ultroloth
-    subtype: Yugoloth
+    subtype: yugoloth
     description: |-
       ## Traits
 

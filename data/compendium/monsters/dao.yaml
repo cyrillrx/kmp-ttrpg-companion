@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Dao
-    subtype: Genie
+    subtype: genie
     description: |-
       ## Traits
 

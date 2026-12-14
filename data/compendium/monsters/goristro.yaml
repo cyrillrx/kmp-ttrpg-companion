@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Goristro
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 

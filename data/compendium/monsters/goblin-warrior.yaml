@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Goblin Warrior
-    subtype: Goblinoid
+    subtype: goblinoid
     description: |-
       ## Actions
 

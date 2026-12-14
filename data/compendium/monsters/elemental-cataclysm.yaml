@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Elemental Cataclysm
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

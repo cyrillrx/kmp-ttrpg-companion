@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Copper Dragon Wyrmling
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Actions
 

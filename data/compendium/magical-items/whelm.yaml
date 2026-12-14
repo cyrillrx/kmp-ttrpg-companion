@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Whelm
-    subtype: Warhammer
+    subtype: warhammer
     description: |-
       *Whelm* is a powerful weapon forged by dwarves and lost in the dungeon of White Plume Mountain.
 

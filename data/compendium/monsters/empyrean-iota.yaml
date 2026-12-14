@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Empyrean Iota
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

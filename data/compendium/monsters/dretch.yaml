@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Dretch
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Actions
 

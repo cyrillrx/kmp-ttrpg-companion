@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Wave
-    subtype: Trident
+    subtype: trident
     description: |-
       Held in the dungeon of White Plume Mountain, *Wave* is engraved with images of waves, shells, and sea creatures.
 

@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Smoldering Armor
-    subtype: Any Heavy, Medium, or Light
+    subtype: any heavy, medium, or light
     description: |-
       Wisps of harmless, odorless smoke rise from this armor while it is worn.
   fr:

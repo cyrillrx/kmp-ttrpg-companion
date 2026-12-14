@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Nine Lives Stealer
-    subtype: Any Simple or Martial
+    subtype: any simple or martial
     description: |-
       You gain a +2 bonus to attack rolls and damage rolls made with this magic weapon.
 

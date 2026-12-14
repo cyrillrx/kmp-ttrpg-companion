@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Adult White Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 

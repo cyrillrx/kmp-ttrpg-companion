@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Walloping Ammunition
-    subtype: Any Ammunition
+    subtype: any ammunition
     description: |-
       A creature hit by this ammunition must succeed on a DC 10 Strength saving throw or have the Prone condition.
   fr:

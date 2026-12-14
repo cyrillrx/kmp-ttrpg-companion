@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Pteranodon
-    subtype: Dinosaur
+    subtype: dinosaur
     description: |-
       ## Traits
 

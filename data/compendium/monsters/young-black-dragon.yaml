@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Young Black Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 

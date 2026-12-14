@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Marid
-    subtype: Genie
+    subtype: genie
     description: |-
       ## Traits
 

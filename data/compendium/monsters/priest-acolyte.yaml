@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Priest Acolyte
-    subtype: Cleric
+    subtype: cleric
     description: |-
       ## Actions
 

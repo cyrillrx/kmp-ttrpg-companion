@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Spectator
-    subtype: Beholder
+    subtype: beholder
     description: |-
       ## Actions
 

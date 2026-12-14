@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Armor, +1, +2, or +3
-    subtype: Any Light, Medium, or Heavy
+    subtype: any light, medium, or heavy
     description: |-
       You have a bonus to Armor Class while wearing this armor. The bonus is determined by its rarity.
   fr:

@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Demon Armor
-    subtype: Any Light, Medium, or Heavy
+    subtype: any light, medium, or heavy
     description: |-
       While wearing this armor, you gain a +1 bonus to Armor Class, and you know Abyssal. In addition, the armor's clawed gauntlets allow your Unarmed Strikes to deal 1d8 Slashing damage instead of the usual Bludgeoning damage, and you gain a +1 bonus to the attack and damage rolls of your Unarmed Strikes.
 

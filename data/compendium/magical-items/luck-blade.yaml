@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Luck Blade
-    subtype: Glaive, Greatsword, Longsword, Rapier, Scimitar, Sickle, or Shortsword
+    subtype: glaive, greatsword, longsword, rapier, scimitar, sickle, or shortsword
     description: |-
       You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon. While the weapon is on your person, you also gain a +1 bonus to saving throws.
 

@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Weretiger
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Actions
 

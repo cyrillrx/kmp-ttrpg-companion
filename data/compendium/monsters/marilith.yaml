@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Marilith
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 

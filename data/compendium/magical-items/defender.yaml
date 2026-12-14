@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Defender
-    subtype: Any Melee Weapon
+    subtype: any melee weapon
     description: |-
       You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon.
 

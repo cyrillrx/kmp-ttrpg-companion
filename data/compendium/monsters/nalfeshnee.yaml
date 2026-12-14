@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Nalfeshnee
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 

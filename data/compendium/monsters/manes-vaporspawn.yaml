@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Manes Vaporspawn
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 

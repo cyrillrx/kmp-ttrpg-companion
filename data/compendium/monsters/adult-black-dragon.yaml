@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Adult Black Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 

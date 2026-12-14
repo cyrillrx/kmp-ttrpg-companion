@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Swarm of Lemures
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 

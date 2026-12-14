@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Young Red Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Actions
 

@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Mage Apprentice
-    subtype: Wizard
+    subtype: wizard
     description: |-
       ## Actions
 

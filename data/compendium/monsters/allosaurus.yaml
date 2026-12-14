@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Allosaurus
-    subtype: Dinosaur
+    subtype: dinosaur
     description: |-
       ## Actions
 

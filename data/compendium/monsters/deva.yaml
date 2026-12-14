@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Deva
-    subtype: Angel
+    subtype: angel
     description: |-
       ## Traits
 

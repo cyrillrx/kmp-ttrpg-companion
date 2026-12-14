@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Barbed Devil
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 

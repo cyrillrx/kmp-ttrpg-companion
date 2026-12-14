@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Manes
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Actions
 

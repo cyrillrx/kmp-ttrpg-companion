@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Ancient Copper Dragon
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Traits
 

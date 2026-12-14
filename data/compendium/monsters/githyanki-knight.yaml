@@ -79,7 +79,7 @@ conditionImmunities:
 translations:
   en:
     name: Githyanki Knight
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

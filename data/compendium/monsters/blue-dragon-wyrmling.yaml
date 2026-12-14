@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Blue Dragon Wyrmling
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Actions
 

@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Werewolf
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Traits
 

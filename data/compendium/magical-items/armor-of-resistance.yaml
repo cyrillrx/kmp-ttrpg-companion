@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Armor of Resistance
-    subtype: Any Light, Medium, or Heavy
+    subtype: any light, medium, or heavy
     description: |-
       You have Resistance to one type of damage while you wear this armor. The DM chooses the type or determines it randomly by rolling on the following table.
 

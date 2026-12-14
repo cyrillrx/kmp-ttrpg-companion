@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Imp
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 

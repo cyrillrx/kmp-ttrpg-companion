@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Thunderous Greatclub
-    subtype: Greatclub
+    subtype: greatclub
     description: |-
       While you are attuned to this magic weapon, your Strength is 20 unless your Strength is already equal to or greater than that score. The weapon deals an extra 1d8 Thunder damage to any creature it hits and an extra 3d8 Thunder damage to objects it hits that aren't being worn or carried.
 

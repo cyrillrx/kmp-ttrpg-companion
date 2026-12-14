@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Berserker Axe
-    subtype: Battleaxe, Greataxe, or Halberd
+    subtype: battleaxe, greataxe, or halberd
     description: |-
       You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon. In addition, while you are attuned to this weapon, your Hit Point maximum increases by 1 for each level you have attained.
 

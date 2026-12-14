@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Swarm of Dretches
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 

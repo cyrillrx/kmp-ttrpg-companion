@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Githyanki Dracomancer
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

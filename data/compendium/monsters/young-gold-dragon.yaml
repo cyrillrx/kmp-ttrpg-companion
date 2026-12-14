@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Young Gold Dragon
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Traits
 

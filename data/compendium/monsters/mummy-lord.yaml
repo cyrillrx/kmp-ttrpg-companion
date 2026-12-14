@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Mummy Lord
-    subtype: Cleric
+    subtype: cleric
     description: |-
       ## Traits
 
