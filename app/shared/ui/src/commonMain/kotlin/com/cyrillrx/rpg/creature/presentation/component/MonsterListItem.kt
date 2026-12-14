@@ -26,6 +26,7 @@ import com.cyrillrx.rpg.core.presentation.format.formatCRValue
 import com.cyrillrx.rpg.core.presentation.format.getColor
 import com.cyrillrx.rpg.core.presentation.format.getIcon
 import com.cyrillrx.rpg.core.presentation.format.joinNonNull
+import com.cyrillrx.rpg.core.presentation.format.subtypeSuffix
 import com.cyrillrx.rpg.core.presentation.theme.AppThemePreview
 import com.cyrillrx.rpg.core.presentation.theme.spacingCommon
 import com.cyrillrx.rpg.core.presentation.theme.spacingMedium
@@ -102,7 +103,7 @@ fun MonsterListItem(
 
 @Composable
 private fun getSubtitle(monster: Monster, translation: Monster.Translation): String? {
-    val subtype = translation.subtype?.let { " ($it)" }
+    val subtype = subtypeSuffix(translation.subtype)
     val size = SUBTITLE_SEPARATOR + monster.size.toFormattedString()
     val alignment = SUBTITLE_SEPARATOR + monster.alignment.toFormattedString()
 
