@@ -32,6 +32,13 @@ A **build script** (`scripts/build_compendium.py`) aggregates these files back i
 
 YAML keys use **camelCase**, identical to the JSON output, to keep a 1:1 mapping and avoid translation errors in the build script.
 
+### Subtype casing
+
+Every `translations.{locale}.subtype` is written in **lowercase in every locale**, as the word reads mid-sentence in plain prose (`goblinoid`, `gobelinoïde`, `shield`, `bouclier`), unless it is a proper noun. The client capitalizes it where it starts a line.
+
+- **Game-agnostic**: the compendium is meant to host several rule systems (PRD-000), so its casing does not follow the editorial style of any one book or publisher. One rule holds for every locale and every system.
+- **Lossless**: capitalizing a lowercase word for display is mechanical; recovering the lowercase form of a capitalized word is not, since a proper noun cannot be told from a common one.
+
 ### Rationale
 
 - **Git ergonomics**: adding or editing an entity produces a diff scoped to a single file. Merge conflicts on the monolithic JSON files were a persistent friction point.

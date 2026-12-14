@@ -134,7 +134,7 @@ translations:
 - `hitDice` — format `NdX` or `NdX+Y` (e.g., `2d6`, `23d8+92`) (ADR-001 §9)
 - `speeds` — all values in **feet** (integers); `null` when the movement type does not apply; always present, never omitted
 - `translations.{locale}.name` — when multiple official names exist, separate with ` / `. Never use `|` as a separator.
-- `translations.{locale}.subtype`: locale-specific string or `null`; always present, never omitted. Written in lowercase in every locale, as it reads mid-sentence in plain prose (`goblinoid`, `gobelinoïde`), unless it is a proper noun: the client capitalizes it where it starts a line
+- `translations.{locale}.subtype`: locale-specific string or `null`; always present, never omitted. Lowercase in every locale unless a proper noun, e.g. `goblinoid`, `gobelinoïde` (ADR-002 §1)
 - `translations.{locale}.senses` — raw locale text; EN uses feet, FR uses rounded metres
 - `translations.{locale}.languages` — array of strings (locale-specific names)
 - `translations.{locale}.description` — GFM Markdown containing traits, actions, reactions, and legendary actions; use `|-` block scalar (strip chomping, no trailing newline)
