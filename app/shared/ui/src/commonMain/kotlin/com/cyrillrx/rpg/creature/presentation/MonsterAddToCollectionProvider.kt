@@ -50,6 +50,7 @@ class MonsterAddToCollectionProvider(
                 text = translation.name,
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
+                textAlign = TextAlign.Center,
                 color = MaterialTheme.colorScheme.onSurface,
             )
             Text(
