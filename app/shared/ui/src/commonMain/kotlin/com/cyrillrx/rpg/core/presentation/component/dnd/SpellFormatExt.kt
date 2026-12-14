@@ -28,6 +28,7 @@ import rpg_companion.app.shared.ui.generated.resources.spell_level_8th
 import rpg_companion.app.shared.ui.generated.resources.spell_level_9th
 import rpg_companion.app.shared.ui.generated.resources.spell_level_cantrip
 
+// TODO(#478): name a cantrip instead of printing level 0
 @Composable
 fun Spell.getFormattedSchoolAndLevel() =
     stringResource(Res.string.formatted_spell_school_level, getSchool(), level)
