@@ -15,7 +15,7 @@ translations:
       **Wish**. The weapon has 1d3 charges. While holding it, you can expend 1 charge and cast *Wish* from it. Once used, this property can't be used again until the next dawn. The weapon loses this property if it has no charges.
   fr:
     name: Lame porte-bonheur
-    subtype: coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée
+    subtype: coutille, épée à deux mains, épée longue, rapière, cimeterre, serpe ou épée courte
       courte
     description: |-
       Vous obtenez un bonus de +1 aux jets d'attaque et de dégâts effectués avec cette arme magique. Lorsque vous portez l'arme, vous obtenez également un bonus de +1 aux jets de sauvegarde.

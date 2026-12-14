@@ -15,7 +15,7 @@ translations:
       When you draw this weapon, you can extinguish all nonmagical flames within 30 feet of yourself. Once used, this property can't be used again for 1 hour.
   fr:
     name: Fer gelé
-    subtype: coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée
+    subtype: coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte
       courte
     description: |-
       Lorsque vous touchez avec cette arme magique, la cible subit 1d6 dégâts de froid supplémentaires. De plus, lorsque vous tenez l'arme, vous bénéficiez d'une Résistance aux dégâts de feu.

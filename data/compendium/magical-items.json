@@ -2179,7 +2179,7 @@
       },
       "fr": {
         "name": "Fer gelé",
-        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte",
+        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte courte",
         "description": "Lorsque vous touchez avec cette arme magique, la cible subit 1d6 dégâts de froid supplémentaires. De plus, lorsque vous tenez l'arme, vous bénéficiez d'une Résistance aux dégâts de feu.\n\nPar temps glacial, l'arme diffuse une Lumière vive sur un rayon de 3 mètres et une Lumière faible sur 3 mètres supplémentaires.\n\nLorsque vous dégainez cette arme, vous pouvez éteindre toutes les flammes non magiques dans un rayon de 9 mètres autour de vous. Une fois utilisée, cette propriété est inutilisable pendant 1 heure."
       }
     }
@@ -2939,7 +2939,7 @@
       },
       "fr": {
         "name": "Lame porte-bonheur",
-        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte",
+        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre, serpe ou épée courte courte",
         "description": "Vous obtenez un bonus de +1 aux jets d'attaque et de dégâts effectués avec cette arme magique. Lorsque vous portez l'arme, vous obtenez également un bonus de +1 aux jets de sauvegarde.\n\n**Chance**. Si vous portez l'arme, vous pouvez faire appel à sa chance (aucune action requise) pour relancer un d20 raté si vous n'avez pas l'état Incapable d'agir. Vous devez utiliser le second jet. Une fois utilisée, cette propriété ne peut plus être utilisée avant l'aube suivante.\n\n**Souhait**. L'arme possède 1d3 charges. Lorsque vous la tenez, vous pouvez dépenser 1 charge et lancer *souhait* depuis elle. Une fois utilisée, cette propriété ne peut plus être utilisée avant l'aube suivante. L'arme perd cette propriété si elle n'a plus de charges."
       }
     }
@@ -3205,7 +3205,7 @@
       },
       "fr": {
         "name": "Épée sélène",
-        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte",
+        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte courte",
         "description": "Dans les Ténèbres, la lame dégainée de cette arme projette un clair de lune, créant une Lumière vive dans un rayon de 4,50 mètres et une lumière faible sur 4,50 mètres supplémentaires."
       }
     }
@@ -5789,7 +5789,7 @@
       },
       "fr": {
         "name": "Épée voleuse de vie",
-        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte",
+        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte courte",
         "description": "Lorsque vous attaquez une créature avec cette arme magique et obtenez un 20 sur le d20 pour le jet d'attaque, la cible subit 15 dégâts nécrotiques supplémentaires si elle n'est pas un Artificiel ou un Mort-vivant, et vous gagnez des points de vie temporaires égaux au montant des dégâts nécrotiques subis."
       }
     }
@@ -5827,7 +5827,7 @@
       },
       "fr": {
         "name": "Épée vengeresse",
-        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte",
+        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte courte",
         "description": "Vous obtenez un bonus de +1 aux jets d'attaque et de dégâts effectués avec cette arme magique.\n\n**Malédiction**. Cette arme est maudite et possédée par un esprit vengeur. En vous y liant, la malédiction vous est transmise. Tant que vous êtes maudit, vous refusez de vous séparer de l'arme et la gardez sur vous en permanence. Tant que vous êtes en lien avec cette arme, vous avez un Désavantage aux jets d'attaque effectués avec d'autres armes.\n\nDe plus, tant que vous portez l'arme, vous devez réussir un jet de sauvegarde de Sagesse DD 15 chaque fois que vous subissez des dégâts d'une autre créature au combat. En cas d'échec, vous devez attaquer la créature qui vous a blessé jusqu'à ce que vos points de vie tombent à 0, qu'elle tombe à 0 ou que vous ne puissiez plus l'atteindre pour l'attaquer au corps à corps.\n\nVous pouvez briser la malédiction de façon classique. Vous pouvez également lancer le sort *bannissement* sur l'arme pour forcer l'esprit vengeur à la quitter. L'arme devient alors une arme +1 sans autre propriété."
       }
     }
@@ -5846,7 +5846,7 @@
       },
       "fr": {
         "name": "Épée mordante",
-        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte",
+        "subtype": "coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte courte",
         "description": "Lorsque vous touchez une créature avec une attaque utilisant cette arme magique, la cible subit 2d6 dégâts nécrotiques supplémentaires et doit réussir un jet de sauvegarde de Constitution DD 15, sous peine de ne pas pouvoir récupérer de points de vie pendant 1 heure. La cible renouvelle ce jet à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite."
       }
     }
