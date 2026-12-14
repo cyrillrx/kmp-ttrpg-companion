@@ -3,7 +3,7 @@ name: ingest
 description: Ingest new compendium entities from an external source file (JSON, YAML, or HTML) into the normalized YAML format
 argument-hint: <entity-type> <source-file>
 allowed-tools:
-  - Bash(python3 scripts/build_compendium.py*)
+  - Bash(python3 data/scripts/build_compendium.py*)
   - Bash(ls data/compendium/*)
   - Bash(git branch:*)
   - Read
@@ -115,8 +115,8 @@ Do not overwrite an existing file without explicit user confirmation.
 Run the build script to regenerate the JSON and verify the round-trip:
 
 ```bash
-python3 scripts/build_compendium.py
-python3 scripts/build_compendium.py --check
+python3 data/scripts/build_compendium.py
+python3 data/scripts/build_compendium.py --check
 ```
 
 If `--check` fails, show the error and stop. Do not proceed to git steps until the check passes.
