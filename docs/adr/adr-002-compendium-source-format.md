@@ -34,10 +34,13 @@ YAML keys use **camelCase**, identical to the JSON output, to keep a 1:1 mapping
 
 ### Subtype casing
 
+Subtypes were ingested with the casing of their source book: capitalized in English (`Goblinoid`), mixed in French, so the same field read differently across entities and locales.
+
 Every `translations.{locale}.subtype` is written in **lowercase in every locale**, as the word reads mid-sentence in plain prose (`goblinoid`, `gobelinoïde`, `shield`, `bouclier`), unless it is a proper noun. The client capitalizes it where it starts a line.
 
 - **Game-agnostic**: the compendium is meant to host several rule systems (PRD-000), so its casing does not follow the editorial style of any one book or publisher. One rule holds for every locale and every system.
 - **Lossless**: capitalizing a lowercase word for display is mechanical; recovering the lowercase form of a capitalized word is not, since a proper noun cannot be told from a common one.
+- **Rejected, casing per locale** (capitalized in English, mid-sentence case in French): it follows each publisher's style, so every new locale or rule system would bring its own rule.
 
 ### Rationale
 
@@ -101,6 +104,7 @@ A migration script (`scripts/migrate_json_to_yaml.py`) handles the one-time conv
 ### Negative / Trade-offs
 
 - A build step is now required before the app or server can pick up data changes. CI enforces this.
+- Every consumer that shows a subtype at the start of a line must capitalize it: the servers return it as stored, in lowercase.
 - The HTML → Markdown migration is automated but not perfect; manual review of a sample set is required after running the migration script.
 - The Compose renderer does not yet render GFM tables. This is addressed in Phase 2 (separate feature branch `feat/compose-markdown-renderer`).
 
