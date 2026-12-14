@@ -26,7 +26,7 @@ data/compendium/
     innkeeper.yaml
 ```
 
-A **build script** (`scripts/build_compendium.py`) aggregates these files back into the three JSON files consumed by the KMP app and the Rust server. The JSON files remain in the repository as generated artifacts so that the app and server require no changes.
+A **build script** (`data/scripts/build_compendium.py`) aggregates these files back into the three JSON files consumed by the KMP app and the Rust server. The JSON files remain in the repository as generated artifacts so that the app and server require no changes.
 
 ### Field naming
 
@@ -64,7 +64,7 @@ Description fields use **GitHub Flavored Markdown (GFM)** in the YAML source fil
 
 ```
 data/compendium/{type}/*.yaml
-    ↓  scripts/build_compendium.py
+    ↓  data/scripts/build_compendium.py
 data/compendium/{spells,monsters,magical-items,pc-presets,npc-presets}.json   ← generated, do not edit
     ↓  symlinks
 app/shared/ui/src/commonMain/composeResources/files/
@@ -72,11 +72,11 @@ app/shared/ui/src/commonMain/composeResources/files/
 
 The build script supports three modes:
 
-| Command                                       | Effect                                                                        |
-|-----------------------------------------------|-------------------------------------------------------------------------------|
-| `python scripts/build_compendium.py`          | Aggregate YAML → JSON (default build)                                         |
-| `python scripts/build_compendium.py --fmt`    | Reformat YAML files in place (normalise block scalar style for descriptions)  |
-| `python scripts/build_compendium.py --check`  | CI mode — verify committed JSON matches YAML source; exits 1 if not           |
+| Command                                            | Effect                                                                       |
+|----------------------------------------------------|------------------------------------------------------------------------------|
+| `python3 data/scripts/build_compendium.py`         | Aggregate YAML → JSON (default build)                                        |
+| `python3 data/scripts/build_compendium.py --fmt`   | Reformat YAML files in place (normalise block scalar style for descriptions) |
+| `python3 data/scripts/build_compendium.py --check` | CI mode: verify committed JSON matches YAML source; exits 1 if not           |
 
 A CI workflow (`.github/workflows/ci-compendium.yml`) runs the build script on every PR that touches `data/compendium/**/*.yaml` and verifies that the committed JSON files are up to date.
 
