@@ -68,7 +68,7 @@ fun SpellDetail(
         verticalArrangement = Arrangement.spacedBy(spacingCommon),
     ) {
         CompendiumDetailHeader(
-            title = spell.displayName(currentLocale()),
+            title = translation.name,
             subtitle = spell.getFormattedSchoolAndLevel(),
             accent = accent,
             titleModifier = titleModifier,
