@@ -5,9 +5,9 @@ import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavKey
 import com.cyrillrx.rpg.magicalitem.domain.MagicalItem
 import com.cyrillrx.rpg.magicalitem.domain.MagicalItemRepository
-import com.cyrillrx.rpg.magicalitem.presentation.MagicalItemItemProvider
 import com.cyrillrx.rpg.magicalitem.presentation.component.MagicalItemAddToCollectionProvider
 import com.cyrillrx.rpg.magicalitem.presentation.component.MagicalItemDetailScreen
+import com.cyrillrx.rpg.magicalitem.presentation.component.MagicalItemItemProvider
 import com.cyrillrx.rpg.magicalitem.presentation.component.MagicalItemListScreen
 import com.cyrillrx.rpg.magicalitem.presentation.viewmodel.MagicalItemDetailViewModel
 import com.cyrillrx.rpg.magicalitem.presentation.viewmodel.MagicalItemDetailViewModelFactory

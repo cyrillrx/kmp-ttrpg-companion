@@ -6,9 +6,9 @@ import androidx.navigation3.runtime.NavKey
 import com.cyrillrx.rpg.settings.domain.UserPreferencesRepository
 import com.cyrillrx.rpg.spell.domain.Spell
 import com.cyrillrx.rpg.spell.domain.SpellRepository
-import com.cyrillrx.rpg.spell.presentation.SpellItemProvider
 import com.cyrillrx.rpg.spell.presentation.component.SpellAddToCollectionProvider
 import com.cyrillrx.rpg.spell.presentation.component.SpellDetailScreen
+import com.cyrillrx.rpg.spell.presentation.component.SpellItemProvider
 import com.cyrillrx.rpg.spell.presentation.component.SpellListScreen
 import com.cyrillrx.rpg.spell.presentation.viewmodel.SpellDetailViewModel
 import com.cyrillrx.rpg.spell.presentation.viewmodel.SpellDetailViewModelFactory
