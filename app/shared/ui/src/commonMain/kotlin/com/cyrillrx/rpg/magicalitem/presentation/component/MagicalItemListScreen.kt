@@ -38,7 +38,7 @@ import com.cyrillrx.rpg.magicalitem.presentation.MagicalItemListState
 import com.cyrillrx.rpg.magicalitem.presentation.navigation.MagicalItemRouter
 import com.cyrillrx.rpg.magicalitem.presentation.viewmodel.MagicalItemListViewModel
 import com.cyrillrx.rpg.usercollection.data.SampleUserCollectionRepository
-import com.cyrillrx.rpg.usercollection.presentation.AddToCollectionProvider
+import com.cyrillrx.rpg.usercollection.presentation.component.AddToCollectionProvider
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 import org.jetbrains.compose.resources.stringResource
