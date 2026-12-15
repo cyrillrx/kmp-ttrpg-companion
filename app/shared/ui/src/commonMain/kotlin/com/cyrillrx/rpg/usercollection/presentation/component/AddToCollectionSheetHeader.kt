@@ -51,7 +51,7 @@ private fun PreviewAddToCollectionSheetHeaderLight() {
     AppThemePreview(darkTheme = false) {
         AddToCollectionSheetHeader(
             title = "Mithral Armor",
-            subtitle = "Armor (Any Medium or Heavy, Except Hide Armor) · Uncommon",
+            subtitle = "Armor (any medium or heavy, except hide armor) · Uncommon",
         )
     }
 }
@@ -62,7 +62,7 @@ private fun PreviewAddToCollectionSheetHeaderDark() {
     AppThemePreview(darkTheme = true) {
         AddToCollectionSheetHeader(
             title = "Mithral Armor",
-            subtitle = "Armor (Any Medium or Heavy, Except Hide Armor) · Uncommon",
+            subtitle = "Armor (any medium or heavy, except hide armor) · Uncommon",
         )
     }
 }
