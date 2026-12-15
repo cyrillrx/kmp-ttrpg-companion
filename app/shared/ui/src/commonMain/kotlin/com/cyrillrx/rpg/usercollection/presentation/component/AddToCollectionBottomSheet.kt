@@ -34,7 +34,7 @@ import com.cyrillrx.rpg.core.presentation.theme.spacingCommon
 import com.cyrillrx.rpg.core.presentation.theme.spacingMedium
 import com.cyrillrx.rpg.core.presentation.theme.spacingSmall
 import com.cyrillrx.rpg.spell.data.SampleSpellRepository
-import com.cyrillrx.rpg.spell.presentation.SpellAddToCollectionProvider
+import com.cyrillrx.rpg.spell.presentation.component.SpellAddToCollectionProvider
 import com.cyrillrx.rpg.usercollection.data.SampleUserCollectionRepository
 import com.cyrillrx.rpg.usercollection.presentation.AddToCollectionState
 import com.cyrillrx.rpg.usercollection.presentation.viewmodel.AddToCollectionViewModel

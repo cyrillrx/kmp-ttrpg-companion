@@ -5,8 +5,8 @@ import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavKey
 import com.cyrillrx.rpg.creature.domain.Monster
 import com.cyrillrx.rpg.creature.domain.MonsterRepository
-import com.cyrillrx.rpg.creature.presentation.MonsterAddToCollectionProvider
 import com.cyrillrx.rpg.creature.presentation.MonsterItemProvider
+import com.cyrillrx.rpg.creature.presentation.component.MonsterAddToCollectionProvider
 import com.cyrillrx.rpg.creature.presentation.component.MonsterDetailScreen
 import com.cyrillrx.rpg.creature.presentation.component.MonsterListScreen
 import com.cyrillrx.rpg.creature.presentation.viewmodel.MonsterDetailViewModel
