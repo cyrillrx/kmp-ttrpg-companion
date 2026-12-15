@@ -95,7 +95,7 @@ def fmt_collection(name: str) -> int:
         if entity is not None:
             with open(path, "w", encoding="utf-8") as f:
                 _mark_descriptions(entity)
-                yaml.dump(entity, f, allow_unicode=True, sort_keys=False, default_flow_style=False)
+                yaml.dump(entity, f, allow_unicode=True, sort_keys=False, default_flow_style=False, width=float("inf"))
     print(f"  {name}: {len(yaml_files)} files formatted")
     return len(yaml_files)
 
