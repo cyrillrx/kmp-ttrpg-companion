@@ -17,7 +17,7 @@ translations:
       You can break the curse in the usual ways. Alternatively, casting *Banishment* on the weapon forces the vengeful spirit to leave it. The weapon then becomes a +1 Weapon with no other properties.
   fr:
     name: Épée vengeresse
-    subtype: coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée courte
+    subtype: coutille, épée à deux mains, épée longue, rapière, cimeterre ou épée
       courte
     description: |-
       Vous obtenez un bonus de +1 aux jets d'attaque et de dégâts effectués avec cette arme magique.
