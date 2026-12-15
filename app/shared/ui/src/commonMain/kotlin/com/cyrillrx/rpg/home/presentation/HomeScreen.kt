@@ -29,7 +29,6 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.cyrillrx.rpg.character.data.SampleCharacterRepository
-import com.cyrillrx.rpg.character.domain.Character
 import com.cyrillrx.rpg.core.presentation.HOME_MAGICAL_ITEM_ENTRY_TEST_TAG
 import com.cyrillrx.rpg.core.presentation.HOME_MONSTER_ENTRY_TEST_TAG
 import com.cyrillrx.rpg.core.presentation.HOME_SPELL_ENTRY_TEST_TAG
