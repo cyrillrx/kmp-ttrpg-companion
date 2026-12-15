@@ -1,6 +1,6 @@
 # ADR-002: Compendium Source Format: YAML per Entity with Markdown Descriptions
 
-**Status**: Accepted  
+**Status**: Accepted, amended 2026-12-15 (subtype casing)  
 **Date**: 2026-05-04  
 **Context**: Improving contributor ergonomics before the compendium editing tool is built.
 
@@ -40,7 +40,8 @@ Every `translations.{locale}.subtype` is written in **lowercase in every locale*
 
 - **Game-agnostic**: the compendium is meant to host several rule systems (PRD-000), so its casing does not follow the editorial style of any one book or publisher. One rule holds for every locale and every system.
 - **Lossless**: capitalizing a lowercase word for display is mechanical; recovering the lowercase form of a capitalized word is not, since a proper noun cannot be told from a common one.
-- **Rejected, casing per locale** (capitalized in English, mid-sentence case in French): it follows each publisher's style, so every new locale or rule system would bring its own rule.
+
+**Casing per locale** (capitalized in English, mid-sentence case in French). Rejected: it follows each publisher's style, so every new locale or rule system would bring its own rule.
 
 ### Rationale
 
