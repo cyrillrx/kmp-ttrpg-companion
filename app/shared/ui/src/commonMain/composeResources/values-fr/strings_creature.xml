@@ -83,9 +83,6 @@
     <string name="monster_type_undead">Mort-vivant</string>
     <string name="monster_type_unknown">Inconnu</string>
 
-    <!-- Monster header -->
-    <string name="monster_subtitle">%1$s · %2$s · %3$s</string>
-
     <!-- Monster stat block -->
     <string name="label_senses">Sens</string>
     <string name="label_challenge_rating">Indice de dangerosité</string>
