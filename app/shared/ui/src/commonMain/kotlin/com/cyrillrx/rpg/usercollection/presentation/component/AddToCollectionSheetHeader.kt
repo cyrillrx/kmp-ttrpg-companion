@@ -1,4 +1,4 @@
-package com.cyrillrx.rpg.core.presentation.component
+package com.cyrillrx.rpg.usercollection.presentation.component
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -18,7 +18,7 @@ import com.cyrillrx.rpg.core.presentation.theme.spacingSmall
 import org.jetbrains.compose.ui.tooling.preview.Preview
 
 @Composable
-fun CollectionSheetHeader(
+fun AddToCollectionSheetHeader(
     title: String,
     subtitle: String,
     modifier: Modifier = Modifier,
@@ -47,9 +47,9 @@ fun CollectionSheetHeader(
 
 @Preview
 @Composable
-private fun PreviewCollectionSheetHeaderLight() {
+private fun PreviewAddToCollectionSheetHeaderLight() {
     AppThemePreview(darkTheme = false) {
-        CollectionSheetHeader(
+        AddToCollectionSheetHeader(
             title = "Mithral Armor",
             subtitle = "Armor (Any Medium or Heavy, Except Hide Armor) · Uncommon",
         )
@@ -58,9 +58,9 @@ private fun PreviewCollectionSheetHeaderLight() {
 
 @Preview
 @Composable
-private fun PreviewCollectionSheetHeaderDark() {
+private fun PreviewAddToCollectionSheetHeaderDark() {
     AppThemePreview(darkTheme = true) {
-        CollectionSheetHeader(
+        AddToCollectionSheetHeader(
             title = "Mithral Armor",
             subtitle = "Armor (Any Medium or Heavy, Except Hide Armor) · Uncommon",
         )
