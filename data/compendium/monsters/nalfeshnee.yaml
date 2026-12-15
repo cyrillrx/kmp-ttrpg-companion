@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Nalfeshnee
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 
@@ -108,7 +108,7 @@ translations:
     - Abyssal; telepathy 120 ft.
   fr:
     name: Nalfeshnie
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

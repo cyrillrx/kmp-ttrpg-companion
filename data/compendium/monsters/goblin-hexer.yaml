@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Goblin Hexer
-    subtype: Goblinoid
+    subtype: goblinoid
     description: |-
       ## Actions
 
@@ -98,7 +98,7 @@ translations:
     - Goblin
   fr:
     name: Gobelin, maléficeur
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Actions
 

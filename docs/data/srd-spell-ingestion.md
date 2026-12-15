@@ -7,7 +7,7 @@ For the data model decisions behind these formats, see [`docs/adr/adr-001-data-m
 For the source format decision, see [`docs/adr/adr-002-compendium-source-format.md`](../adr/adr-002-compendium-source-format.md).
 
 > **Source files are in `data/compendium/spells/*.yaml`.**  
-> The JSON files (`data/compendium/spells.json`, `composeResources/files/spells.json`) are **generated** — run `scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
+> The JSON files (`data/compendium/spells.json`, `composeResources/files/spells.json`) are **generated**: run `python3 data/scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
 
 ## General Rules
 
@@ -92,4 +92,4 @@ When a description field is empty after parsing the source:
 
 - **No unknown fallback without documentation**: if a source value has no matching entry in the translation map, document it in [`srd-fr-en.md`](srd-fr-en.md) before adding it to the data file.
 - **No pre-computed modifiers**: store levels and flags; let the app compute display strings.
-- **Run the build script** after any change: `python scripts/build_compendium.py`
+- **Run the build script** after any change: `python3 data/scripts/build_compendium.py`

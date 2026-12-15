@@ -77,7 +77,7 @@ conditionImmunities:
 translations:
   en:
     name: Ankylosaurus
-    subtype: Dinosaur
+    subtype: dinosaur
     description: |-
       ## Actions
 
@@ -89,7 +89,7 @@ translations:
     - None
   fr:
     name: Ankylosaure
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Actions
 

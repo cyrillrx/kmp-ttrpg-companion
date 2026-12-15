@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Ultroloth
-    subtype: Yugoloth
+    subtype: yugoloth
     description: |-
       ## Traits
 
@@ -106,7 +106,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Ultroloth
-    subtype: Yugoloth
+    subtype: yugoloth
     description: |-
       ## Traits
 

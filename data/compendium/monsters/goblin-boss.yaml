@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Goblin Boss
-    subtype: Goblinoid
+    subtype: goblinoid
     description: |-
       ## Actions
 
@@ -98,7 +98,7 @@ translations:
     - Goblin
   fr:
     name: Gobelin, chef
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Actions
 

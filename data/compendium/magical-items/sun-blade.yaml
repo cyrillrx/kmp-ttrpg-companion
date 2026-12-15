@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Sun Blade
-    subtype: Longsword
+    subtype: longsword
     description: |-
       This item appears to be a sword hilt.
 

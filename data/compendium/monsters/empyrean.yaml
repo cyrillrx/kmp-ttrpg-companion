@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Empyrean
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 
@@ -114,7 +114,7 @@ translations:
     - All
   fr:
     name: Empyréen
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

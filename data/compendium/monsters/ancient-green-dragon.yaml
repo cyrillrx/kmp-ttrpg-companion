@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Ancient Green Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 
@@ -115,7 +115,7 @@ translations:
     - Draconic
   fr:
     name: Dragon vert, ancien
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

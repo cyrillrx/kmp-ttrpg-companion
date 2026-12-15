@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Sylvan Talon
-    subtype: Dagger, Rapier, Scimitar, Shortsword, Sickle, or Spear
+    subtype: dagger, rapier, scimitar, shortsword, sickle, or spear
     description: |-
       While this weapon is on your person, you understand the nonwritten communication of all Fey, and they understand yours.
 

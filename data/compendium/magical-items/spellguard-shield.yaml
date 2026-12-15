@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Spellguard Shield
-    subtype: Shield
+    subtype: shield
     description: |-
       While holding this Shield, you have Advantage on saving throws against spells and other magical effects, and spell attack rolls have Disadvantage against you.
   fr:

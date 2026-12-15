@@ -79,7 +79,7 @@ conditionImmunities:
 translations:
   en:
     name: Bearded Devil
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 
@@ -98,7 +98,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Diable barbu
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

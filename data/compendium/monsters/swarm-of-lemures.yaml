@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Swarm of Lemures
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 
@@ -94,7 +94,7 @@ translations:
     - Understands Infernal but can't speak
   fr:
     name: Nuée de lémures
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

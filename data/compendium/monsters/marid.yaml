@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Marid
-    subtype: Genie
+    subtype: genie
     description: |-
       ## Traits
 
@@ -110,7 +110,7 @@ translations:
     - Primordial (Aquan)
   fr:
     name: Maride
-    subtype: Génie
+    subtype: génie
     description: |-
       ## Traits
 

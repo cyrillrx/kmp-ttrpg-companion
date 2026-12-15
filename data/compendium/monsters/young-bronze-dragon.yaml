@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Young Bronze Dragon
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Traits
 
@@ -99,7 +99,7 @@ translations:
     - Draconic
   fr:
     name: Dragon de bronze, jeune
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Traits
 

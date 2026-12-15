@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Bone Devil
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 
@@ -101,7 +101,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Diable osseux
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

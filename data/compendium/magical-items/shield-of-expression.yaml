@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Shield of Expression
-    subtype: Shield
+    subtype: shield
     description: |-
       The front of this Shield is shaped in the likeness of a face. While bearing the Shield, you can take a Bonus Action to alter the face's expression.
   fr:

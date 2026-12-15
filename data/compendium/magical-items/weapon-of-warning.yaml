@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Weapon of Warning
-    subtype: Any Simple or Martial
+    subtype: any simple or martial
     description: |-
       As long as this weapon is within your reach and you are attuned to it, you and allies within 30 feet of you gain the following benefits.
 

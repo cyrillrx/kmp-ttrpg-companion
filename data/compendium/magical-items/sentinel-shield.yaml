@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Sentinel Shield
-    subtype: Shield
+    subtype: shield
     description: |-
       While holding this Shield, you have Advantage on Initiative rolls and Wisdom (Perception) checks. The Shield is emblazoned with a symbol of an eye.
   fr:

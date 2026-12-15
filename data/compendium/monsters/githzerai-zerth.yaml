@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Githzerai Zerth
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 
@@ -107,7 +107,7 @@ translations:
     - Gith
   fr:
     name: Githzerai, zerth
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

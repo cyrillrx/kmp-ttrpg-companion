@@ -7,7 +7,7 @@ For the data model decisions behind these formats, see [`docs/adr/adr-001-data-m
 For the source format decision, see [`docs/adr/adr-002-compendium-source-format.md`](../adr/adr-002-compendium-source-format.md).
 
 > **Source files are in `data/compendium/monsters/*.yaml`.**  
-> The JSON files (`data/compendium/monsters.json`, `composeResources/files/monsters.json`) are **generated** — run `scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
+> The JSON files (`data/compendium/monsters.json`, `composeResources/files/monsters.json`) are **generated**: run `python3 data/scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
 
 ## General Rules
 
@@ -99,7 +99,7 @@ conditionImmunities:
 translations:
   en:
     name: Goblin
-    subtype: Goblinoid
+    subtype: goblinoid
     description: |-
       ## Actions
 
@@ -111,7 +111,7 @@ translations:
       - Goblin
   fr:
     name: Gobelin
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Actions
 
@@ -134,7 +134,7 @@ translations:
 - `hitDice` — format `NdX` or `NdX+Y` (e.g., `2d6`, `23d8+92`) (ADR-001 §9)
 - `speeds` — all values in **feet** (integers); `null` when the movement type does not apply; always present, never omitted
 - `translations.{locale}.name` — when multiple official names exist, separate with ` / `. Never use `|` as a separator.
-- `translations.{locale}.subtype` — locale-specific string or `null`; always present, never omitted
+- `translations.{locale}.subtype`: locale-specific string or `null`; always present, never omitted. Lowercase in every locale unless a proper noun, e.g. `goblinoid`, `gobelinoïde` (ADR-002 §1)
 - `translations.{locale}.senses` — raw locale text; EN uses feet, FR uses rounded metres
 - `translations.{locale}.languages` — array of strings (locale-specific names)
 - `translations.{locale}.description` — GFM Markdown containing traits, actions, reactions, and legendary actions; use `|-` block scalar (strip chomping, no trailing newline)
@@ -191,4 +191,4 @@ The 16 damage type keys: `acid`, `bludgeoning`, `cold`, `fire`, `force`, `lightn
 - **Languages belong in `translations`**: never store language names as locale-independent data.
 - **No pre-computed modifiers**: store scores and proficiency levels; let the app compute bonuses.
 - **All bounded objects must be exhaustive**: `skills` (18 keys), `damageAffinities` (16 keys), `conditionImmunities` (14 keys) — all keys always present.
-- **Run the build script** after any change: `python scripts/build_compendium.py`
+- **Run the build script** after any change: `python3 data/scripts/build_compendium.py`

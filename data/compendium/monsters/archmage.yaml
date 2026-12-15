@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Archmage
-    subtype: Wizard
+    subtype: wizard
     description: |-
       ## Traits
 
@@ -110,7 +110,7 @@ translations:
     - Common plus five other languages
   fr:
     name: Archimage
-    subtype: Magicien
+    subtype: magicien
     description: |-
       ## Traits
 

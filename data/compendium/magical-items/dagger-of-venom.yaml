@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Dagger of Venom
-    subtype: Dagger
+    subtype: dagger
     description: |-
       You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.
 

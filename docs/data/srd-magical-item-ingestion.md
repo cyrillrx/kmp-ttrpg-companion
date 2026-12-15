@@ -7,7 +7,7 @@ For the data model decisions behind these formats, see [`docs/adr/adr-001-data-m
 For the source format decision, see [`docs/adr/adr-002-compendium-source-format.md`](../adr/adr-002-compendium-source-format.md).
 
 > **Source files are in `data/compendium/magical-items/*.yaml`.**  
-> The JSON files (`data/compendium/magical-items.json`, `composeResources/files/magical-items.json`) are **generated** — run `scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
+> The JSON files (`data/compendium/magical-items.json`, `composeResources/files/magical-items.json`) are **generated**: run `python3 data/scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
 
 ## General Rules
 
@@ -28,13 +28,13 @@ attunement: false
 translations:
   en:
     name: "Shield, +1"
-    subtype: Shield
+    subtype: shield
     description: |-
       While holding this shield, you have a +1 bonus to AC.
       This bonus is in addition to the shield's normal bonus to AC.
   fr:
     name: Bouclier +1
-    subtype: Bouclier
+    subtype: bouclier
     description: |-
       Lorsque vous tenez ce bouclier, vous bénéficiez d'un bonus de +1 à la CA.
       Ce bonus s'ajoute au bonus normal du bouclier à la CA.
@@ -43,10 +43,10 @@ translations:
 ### Notes
 
 - `attunement` — boolean; any non-null French source string (e.g., `"harmonisation requise"`) maps to `true`
-- `translations.{locale}.subtype` — optional locale-specific weapon/armor sub-category; always present, set to `null` if absent
+- `translations.{locale}.subtype`: optional locale-specific weapon/armor sub-category; always present, set to `null` if absent. Same casing rule as the monster subtype (ADR-002 §1)
 - `translations.{locale}.name` — when multiple official names exist, separate with ` / ` (e.g. `"Selle du cavalier / du hussard"`). Never use `|` as a separator.
 - `translations.{locale}.description` — GFM Markdown
-- The display subtitle (`"Objet merveilleux · Peu courant · Harmonisation"`) is computed by the client from typed fields — not stored
+- The display subtitle is composed by the client from the typed fields and the subtype; it is not stored as such
 
 ### Empty Descriptions
 
@@ -69,4 +69,4 @@ When a description field is empty after parsing the source:
 ## Validation Rules
 
 - **No unknown fallback without documentation**: if a source value has no matching entry in the translation map, document it in [`srd-fr-en.md`](srd-fr-en.md) before adding it to the data file.
-- **Run the build script** after any change: `python scripts/build_compendium.py`
+- **Run the build script** after any change: `python3 data/scripts/build_compendium.py`

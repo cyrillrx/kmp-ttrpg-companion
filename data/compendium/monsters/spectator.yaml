@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Spectator
-    subtype: Beholder
+    subtype: beholder
     description: |-
       ## Actions
 
@@ -102,7 +102,7 @@ translations:
     - Undercommon; telepathy 120 ft.
   fr:
     name: Spectateur
-    subtype: Tyrannoeil
+    subtype: tyrannoeil
     description: |-
       ## Actions
 

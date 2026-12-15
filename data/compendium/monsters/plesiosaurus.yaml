@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Plesiosaurus
-    subtype: Dinosaur
+    subtype: dinosaur
     description: |-
       ## Traits
 
@@ -89,7 +89,7 @@ translations:
     - None
   fr:
     name: Plésiosaure
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Traits
 

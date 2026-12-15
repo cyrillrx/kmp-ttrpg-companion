@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Lich
-    subtype: Wizard
+    subtype: wizard
     description: |-
       ## Traits
 
@@ -122,7 +122,7 @@ translations:
     - All
   fr:
     name: Liche
-    subtype: Magicien
+    subtype: magicien
     description: |-
       ## Traits
 

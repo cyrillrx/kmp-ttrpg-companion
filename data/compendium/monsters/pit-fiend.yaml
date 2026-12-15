@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Pit Fiend
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 
@@ -106,7 +106,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Diantrefosse
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

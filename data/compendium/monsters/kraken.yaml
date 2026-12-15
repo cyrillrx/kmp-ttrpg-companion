@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Kraken
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 
@@ -117,7 +117,7 @@ translations:
     - and Primordial but can't speak; telepathy 120 ft.
   fr:
     name: Kraken
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

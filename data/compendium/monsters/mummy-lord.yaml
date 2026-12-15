@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Mummy Lord
-    subtype: Cleric
+    subtype: cleric
     description: |-
       ## Traits
 
@@ -122,7 +122,7 @@ translations:
     - Common plus three other languages
   fr:
     name: Seigneur momie / Momie auguste
-    subtype: Clerc
+    subtype: clerc
     description: |-
       ## Traits
 

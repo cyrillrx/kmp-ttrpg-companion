@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Triceratops
-    subtype: Dinosaur
+    subtype: dinosaur
     description: |-
       ## Actions
 
@@ -87,7 +87,7 @@ translations:
     - None
   fr:
     name: Tricératops
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Actions
 

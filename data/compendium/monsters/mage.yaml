@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Mage
-    subtype: Wizard
+    subtype: wizard
     description: |-
       ## Actions
 
@@ -106,7 +106,7 @@ translations:
     - Common plus three other languages
   fr:
     name: Mage
-    subtype: Magicien
+    subtype: magicien
     description: |-
       ## Actions
 

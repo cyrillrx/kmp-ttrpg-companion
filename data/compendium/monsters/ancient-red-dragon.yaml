@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Ancient Red Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 
@@ -113,7 +113,7 @@ translations:
     - Draconic
   fr:
     name: Dragon rouge, ancien
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

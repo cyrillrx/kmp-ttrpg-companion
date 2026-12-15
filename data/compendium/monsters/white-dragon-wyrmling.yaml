@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: White Dragon Wyrmling
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 
@@ -96,7 +96,7 @@ translations:
     - Draconic
   fr:
     name: Dragon blanc, dragonnet
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

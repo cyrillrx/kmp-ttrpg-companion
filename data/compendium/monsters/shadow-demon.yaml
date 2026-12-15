@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Shadow Demon
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 
@@ -100,7 +100,7 @@ translations:
     - Abyssal; telepathy 120 ft.
   fr:
     name: Démon des ombres
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Nycaloth
-    subtype: Yugoloth
+    subtype: yugoloth
     description: |-
       ## Traits
 
@@ -98,7 +98,7 @@ translations:
     - Infernal; telepathy 60 ft.
   fr:
     name: Nycaloth
-    subtype: Yugoloth
+    subtype: yugoloth
     description: |-
       ## Traits
 

@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Executioner's Axe
-    subtype: Battleaxe, Greataxe, Halberd, or Handaxe
+    subtype: battleaxe, greataxe, halberd, or handaxe
     description: |-
       You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.
 

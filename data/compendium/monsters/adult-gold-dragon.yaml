@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Adult Gold Dragon
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Traits
 
@@ -115,7 +115,7 @@ translations:
     - Draconic
   fr:
     name: Dragon d'or, adulte
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Traits
 

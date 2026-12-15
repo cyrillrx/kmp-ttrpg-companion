@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Armor of Gleaming
-    subtype: Any Light, Medium, or Heavy
+    subtype: any light, medium, or heavy
     description: |-
       This armor never gets dirty.
   fr:

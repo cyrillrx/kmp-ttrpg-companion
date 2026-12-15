@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Goristro
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 
@@ -106,7 +106,7 @@ translations:
     - Abyssal
   fr:
     name: Goristro
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

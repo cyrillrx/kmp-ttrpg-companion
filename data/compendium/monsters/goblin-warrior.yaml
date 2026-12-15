@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Goblin Warrior
-    subtype: Goblinoid
+    subtype: goblinoid
     description: |-
       ## Actions
 
@@ -92,7 +92,7 @@ translations:
     - Goblin
   fr:
     name: Gobelin, combattant
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Actions
 

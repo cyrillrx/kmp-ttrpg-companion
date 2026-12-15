@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Tarrasque
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 
@@ -120,7 +120,7 @@ translations:
     - None
   fr:
     name: Tarasque
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

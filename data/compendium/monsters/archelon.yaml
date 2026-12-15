@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Archelon
-    subtype: Dinosaur
+    subtype: dinosaur
     description: |-
       ## Traits
 
@@ -91,7 +91,7 @@ translations:
     - None
   fr:
     name: Archélon
-    subtype: Dinosaure
+    subtype: dinosaure
     description: |-
       ## Traits
 

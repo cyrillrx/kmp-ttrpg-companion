@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Young Silver Dragon
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Actions
 
@@ -95,7 +95,7 @@ translations:
     - Draconic
   fr:
     name: Dragon d'argent, jeune
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Actions
 

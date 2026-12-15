@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Glabrezu
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 
@@ -106,7 +106,7 @@ translations:
     - Abyssal; telepathy 120 ft.
   fr:
     name: Glabrezu
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

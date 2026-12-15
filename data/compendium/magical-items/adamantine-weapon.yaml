@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Adamantine Weapon
-    subtype: Any Ammunition or Melee Weapon
+    subtype: any ammunition or melee weapon
     description: |-
       This weapon or piece of ammunition is made of adamantine, one of the hardest substances in existence. Whenever this weapon or piece of ammunition hits an object, the hit is a Critical Hit.
   fr:

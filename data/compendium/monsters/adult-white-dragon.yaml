@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Adult White Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 
@@ -109,7 +109,7 @@ translations:
     - Draconic
   fr:
     name: Dragon blanc, adulte
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

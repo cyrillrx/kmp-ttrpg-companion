@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Death Tyrant
-    subtype: Beholder
+    subtype: beholder
     description: |-
       ## Traits
 
@@ -129,7 +129,7 @@ translations:
     - Undercommon
   fr:
     name: Tyramort
-    subtype: Tyrannoeil
+    subtype: tyrannoeil
     description: |-
       ## Traits
 

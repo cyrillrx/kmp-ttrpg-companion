@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Mace of Smiting
-    subtype: Mace
+    subtype: mace
     description: |-
       You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon. The bonus increases to +3 when you use the weapon to attack a Construct.
 

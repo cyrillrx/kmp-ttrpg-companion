@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Hobgoblin Captain
-    subtype: Goblinoid
+    subtype: goblinoid
     description: |-
       ## Traits
 
@@ -94,7 +94,7 @@ translations:
     - Goblin
   fr:
     name: Hobgobelin, capitaine
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Traits
 

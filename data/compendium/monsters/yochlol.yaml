@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Yochlol
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 
@@ -118,7 +118,7 @@ translations:
     - Undercommon
   fr:
     name: Yochlol
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 

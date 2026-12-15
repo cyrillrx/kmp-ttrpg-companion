@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Blue Dragon Wyrmling
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Actions
 
@@ -92,7 +92,7 @@ translations:
     - Draconic
   fr:
     name: Dragon bleu, dragonnet
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Actions
 

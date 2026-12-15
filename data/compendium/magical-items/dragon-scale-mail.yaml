@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Dragon Scale Mail
-    subtype: Scale Mail
+    subtype: scale mail
     description: |-
       *Dragon Scale Mail* is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, *Dragon Scale Mail* is highly valued.
 

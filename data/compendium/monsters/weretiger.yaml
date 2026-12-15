@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Weretiger
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Actions
 
@@ -97,7 +97,7 @@ translations:
     - Common (can't speak in tiger form)
   fr:
     name: Tigre-garou
-    subtype: Lycanthrope
+    subtype: lycanthrope
     description: |-
       ## Actions
 

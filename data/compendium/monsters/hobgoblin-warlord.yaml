@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Hobgoblin Warlord
-    subtype: Goblinoid
+    subtype: goblinoid
     description: |-
       ## Traits
 
@@ -103,7 +103,7 @@ translations:
     - Goblin
   fr:
     name: Hobgobelin, seigneur de guerre
-    subtype: Gobelinoïde
+    subtype: gobelinoïde
     description: |-
       ## Traits
 

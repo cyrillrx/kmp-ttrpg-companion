@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Dao
-    subtype: Genie
+    subtype: genie
     description: |-
       ## Traits
 
@@ -108,7 +108,7 @@ translations:
     - Primordial (Terran)
   fr:
     name: Dao
-    subtype: Génie
+    subtype: génie
     description: |-
       ## Traits
 

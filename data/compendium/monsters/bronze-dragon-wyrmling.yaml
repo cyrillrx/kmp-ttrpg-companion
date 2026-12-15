@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Bronze Dragon Wyrmling
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Traits
 
@@ -98,7 +98,7 @@ translations:
     - Draconic
   fr:
     name: Dragon de bronze, dragonnet
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Traits
 

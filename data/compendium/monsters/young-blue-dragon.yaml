@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Young Blue Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Actions
 
@@ -93,7 +93,7 @@ translations:
     - Draconic
   fr:
     name: Dragon bleu, jeune
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Actions
 

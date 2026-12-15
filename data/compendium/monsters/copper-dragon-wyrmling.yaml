@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Copper Dragon Wyrmling
-    subtype: Metallic
+    subtype: metallic
     description: |-
       ## Actions
 
@@ -92,7 +92,7 @@ translations:
     - Draconic
   fr:
     name: Dragon de cuivre, dragonnet
-    subtype: Métallique
+    subtype: métallique
     description: |-
       ## Actions
 

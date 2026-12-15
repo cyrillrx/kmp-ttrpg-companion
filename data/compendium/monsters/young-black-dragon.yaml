@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Young Black Dragon
-    subtype: Chromatic
+    subtype: chromatic
     description: |-
       ## Traits
 
@@ -97,7 +97,7 @@ translations:
     - Draconic
   fr:
     name: Dragon noir, jeune
-    subtype: Chromatique
+    subtype: chromatique
     description: |-
       ## Traits
 

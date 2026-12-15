@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Githzerai Psion
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 
@@ -103,7 +103,7 @@ translations:
     - Gith
   fr:
     name: Githzerai, psion
-    subtype: Gith
+    subtype: gith
     description: |-
       ## Actions
 

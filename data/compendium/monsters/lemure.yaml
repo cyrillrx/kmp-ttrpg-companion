@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Lemure
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 
@@ -90,7 +90,7 @@ translations:
     - Understands Infernal but can't speak
   fr:
     name: Lémure
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Efreeti Chain
-    subtype: Chain Mail or Chain Shirt
+    subtype: chain mail or chain shirt
     description: |-
       While wearing this armor, you gain a +3 bonus to Armor Class, you have Immunity to Fire damage, and you know Primordial. In addition, you can stand on and move across molten rock as if it were solid ground.
   fr:

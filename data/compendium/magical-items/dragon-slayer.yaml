@@ -6,7 +6,7 @@ attunement: false
 translations:
   en:
     name: Dragon Slayer
-    subtype: Any Simple or Martial
+    subtype: any simple or martial
     description: |-
       You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.
 

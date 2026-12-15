@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Energy Bow
-    subtype: Longbow or Shortbow
+    subtype: longbow or shortbow
     description: |-
       You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon, which has no string. Each time you pull your arm back in a firing motion, a magical arrow made of golden energy appears nocked and ready to fire. An arrow produced by this weapon deals Force damage instead of Piercing damage on a hit, and it disappears after it hits or misses its target. Until it disappears, the arrow emits Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.
 

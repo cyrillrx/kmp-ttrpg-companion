@@ -78,7 +78,7 @@ conditionImmunities:
 translations:
   en:
     name: Blob of Annihilation
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 
@@ -111,7 +111,7 @@ translations:
     languages: []
   fr:
     name: Blob d'annihilation
-    subtype: Titan
+    subtype: titan
     description: |-
       ## Traits
 

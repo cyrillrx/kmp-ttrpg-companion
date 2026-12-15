@@ -6,7 +6,7 @@ attunement: true
 translations:
   en:
     name: Enspelled Armor
-    subtype: Any Light, Medium, or Heavy
+    subtype: any light, medium, or heavy
     description: |-
       *Armor (Any Light, Medium, or Heavy), Rarity Varies (Requires Attunement)*
 

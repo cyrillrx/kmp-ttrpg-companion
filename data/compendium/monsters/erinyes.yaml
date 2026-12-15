@@ -79,7 +79,7 @@ conditionImmunities:
 translations:
   en:
     name: Erinyes
-    subtype: Devil
+    subtype: devil
     description: |-
       ## Traits
 
@@ -105,7 +105,7 @@ translations:
     - Infernal; telepathy 120 ft.
   fr:
     name: Érinye
-    subtype: Diable
+    subtype: diable
     description: |-
       ## Traits
 

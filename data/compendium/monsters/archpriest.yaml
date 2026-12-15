@@ -80,7 +80,7 @@ conditionImmunities:
 translations:
   en:
     name: Archpriest
-    subtype: Cleric
+    subtype: cleric
     description: |-
       ## Actions
 
@@ -104,7 +104,7 @@ translations:
     - Common plus two other languages
   fr:
     name: Archiprêtre
-    subtype: Clerc
+    subtype: clerc
     description: |-
       ## Actions
 

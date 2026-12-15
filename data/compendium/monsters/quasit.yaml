@@ -75,7 +75,7 @@ conditionImmunities:
 translations:
   en:
     name: Quasit
-    subtype: Demon
+    subtype: demon
     description: |-
       ## Traits
 
@@ -96,7 +96,7 @@ translations:
     - Common
   fr:
     name: Quasit
-    subtype: Démon
+    subtype: démon
     description: |-
       ## Traits
 
