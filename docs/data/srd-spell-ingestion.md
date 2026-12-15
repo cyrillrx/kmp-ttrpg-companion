@@ -7,7 +7,7 @@ For the data model decisions behind these formats, see [`docs/adr/adr-001-data-m
 For the source format decision, see [`docs/adr/adr-002-compendium-source-format.md`](../adr/adr-002-compendium-source-format.md).
 
 > **Source files are in `data/compendium/spells/*.yaml`.**  
-> The JSON files (`data/compendium/spells.json`, `composeResources/files/spells.json`) are **generated**: run `data/scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
+> The JSON files (`data/compendium/spells.json`, `composeResources/files/spells.json`) are **generated**: run `python3 data/scripts/build_compendium.py` after editing. Do not edit the JSON files directly.
 
 ## General Rules
 
