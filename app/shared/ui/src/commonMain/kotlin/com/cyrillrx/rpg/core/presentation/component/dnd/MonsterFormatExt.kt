@@ -1,12 +1,12 @@
 package com.cyrillrx.rpg.core.presentation.component.dnd
 
 import androidx.compose.runtime.Composable
-import com.cyrillrx.rpg.core.presentation.format.withSubtype
+import com.cyrillrx.rpg.core.presentation.format.SUBTITLE_SEPARATOR
+import com.cyrillrx.rpg.core.presentation.format.subtypeSuffix
 import com.cyrillrx.rpg.creature.domain.Monster
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
 import rpg_companion.app.shared.ui.generated.resources.Res
-import rpg_companion.app.shared.ui.generated.resources.monster_subtitle
 import rpg_companion.app.shared.ui.generated.resources.monster_type_aberration
 import rpg_companion.app.shared.ui.generated.resources.monster_type_beast
 import rpg_companion.app.shared.ui.generated.resources.monster_type_celestial
@@ -51,9 +51,11 @@ fun Set<Monster.Type>.toFormattedString(): String =
     map { it.toFormattedString() }.joinToString(" / ")
 
 @Composable
-fun Monster.getSubtitle(subtype: String?): String = stringResource(
-    Res.string.monster_subtitle,
-    withSubtype(types.toFormattedString(), subtype),
-    size.toFormattedString(),
-    alignment.toFormattedString(),
-)
+fun Monster.getSubtitle(subtype: String?): String = types.toFormattedString() + getTypeQualifiers(subtype)
+
+// e.g. " (goblinoid) · Small · Neutral evil"
+@Composable
+fun Monster.getTypeQualifiers(subtype: String?): String =
+    subtypeSuffix(subtype).orEmpty() +
+        SUBTITLE_SEPARATOR + size.toFormattedString() +
+        SUBTITLE_SEPARATOR + alignment.toFormattedString()
