@@ -20,7 +20,7 @@ import com.cyrillrx.rpg.app.currentLocale
 import com.cyrillrx.rpg.core.presentation.component.AppCard
 import com.cyrillrx.rpg.core.presentation.component.IconLabel
 import com.cyrillrx.rpg.core.presentation.component.TintedSubtitle
-import com.cyrillrx.rpg.core.presentation.component.dnd.getTypeQualifiers
+import com.cyrillrx.rpg.core.presentation.component.dnd.getSubtitleAfterType
 import com.cyrillrx.rpg.core.presentation.component.dnd.toFormattedString
 import com.cyrillrx.rpg.core.presentation.format.formatCRValue
 import com.cyrillrx.rpg.core.presentation.format.getColor
@@ -69,7 +69,7 @@ fun MonsterListItem(
                     icon = monsterType.getIcon(),
                     type = monster.types.toFormattedString(),
                     color = accent,
-                    subtitle = monster.getTypeQualifiers(translation.subtype),
+                    subtitle = monster.getSubtitleAfterType(translation.subtype),
                 )
 
                 Row(

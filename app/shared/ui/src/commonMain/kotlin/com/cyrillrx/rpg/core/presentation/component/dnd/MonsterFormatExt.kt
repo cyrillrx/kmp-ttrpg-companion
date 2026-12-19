@@ -51,11 +51,11 @@ fun Set<Monster.Type>.toFormattedString(): String =
     map { it.toFormattedString() }.joinToString(" / ")
 
 @Composable
-fun Monster.getSubtitle(subtype: String?): String = types.toFormattedString() + getTypeQualifiers(subtype)
+fun Monster.getSubtitle(subtype: String?): String = types.toFormattedString() + getSubtitleAfterType(subtype)
 
 // e.g. " (goblinoid) · Small · Neutral evil"
 @Composable
-fun Monster.getTypeQualifiers(subtype: String?): String =
+fun Monster.getSubtitleAfterType(subtype: String?): String =
     subtypeSuffix(subtype).orEmpty() +
         SUBTITLE_SEPARATOR + size.toFormattedString() +
         SUBTITLE_SEPARATOR + alignment.toFormattedString()
