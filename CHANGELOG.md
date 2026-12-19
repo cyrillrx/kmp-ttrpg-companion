@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.2.0](https://github.com/cyrillrx/kmp-ttrpg-companion/compare/v1.1.0...v1.2.0) (2026-12-19)
+
+
+### Added
+
+* **ui:** scale the description headings below the detail title ([#461](https://github.com/cyrillrx/kmp-ttrpg-companion/issues/461)) ([dfc0304](https://github.com/cyrillrx/kmp-ttrpg-companion/commit/dfc0304a422268ae9710d1ce04f280172568ff5e))
+* **ui:** share the compendium detail header and fold the subtype into the type ([#469](https://github.com/cyrillrx/kmp-ttrpg-companion/issues/469)) ([45607cc](https://github.com/cyrillrx/kmp-ttrpg-companion/commit/45607cc8042c2bb503b391bd235bc830f3dcf3d5))
+
+
+### Fixed
+
+* **compendium:** add the missing sickle to the French Luck Blade subtype ([#479](https://github.com/cyrillrx/kmp-ttrpg-companion/issues/479)) ([dc27ddc](https://github.com/cyrillrx/kmp-ttrpg-companion/commit/dc27ddcb0565774d18e8ae9d2d3b72a04849f7a7))
+* **compendium:** write every subtype in lowercase ([#470](https://github.com/cyrillrx/kmp-ttrpg-companion/issues/470)) ([76a8176](https://github.com/cyrillrx/kmp-ttrpg-companion/commit/76a81768f7686b3209432ba05ee18f5b18bd1827))
+* **i18n:** split the monster subtitle into segments ([#471](https://github.com/cyrillrx/kmp-ttrpg-companion/issues/471)) ([ef5d2ef](https://github.com/cyrillrx/kmp-ttrpg-companion/commit/ef5d2ef5f264b6b65f5c85737fdf840d4afe1307))
+
 ## [1.1.0](https://github.com/cyrillrx/kmp-ttrpg-companion/compare/v1.0.0...v1.1.0) (2026-12-03)
 
 
