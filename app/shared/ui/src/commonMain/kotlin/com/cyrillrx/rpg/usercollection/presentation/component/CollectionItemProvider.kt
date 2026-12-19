@@ -1,9 +1,8 @@
-package com.cyrillrx.rpg.usercollection.presentation
+package com.cyrillrx.rpg.usercollection.presentation.component
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
-import com.cyrillrx.rpg.usercollection.presentation.component.EmptyCollectionLayout
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
 import rpg_companion.app.shared.ui.generated.resources.Res

@@ -1,4 +1,4 @@
-package com.cyrillrx.rpg.creature.presentation
+package com.cyrillrx.rpg.creature.presentation.component
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Pets
@@ -6,8 +6,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.cyrillrx.rpg.creature.domain.Monster
-import com.cyrillrx.rpg.creature.presentation.component.MonsterListItem
-import com.cyrillrx.rpg.usercollection.presentation.CollectionItemProvider
+import com.cyrillrx.rpg.usercollection.presentation.component.CollectionItemProvider
 import org.jetbrains.compose.resources.StringResource
 import rpg_companion.app.shared.ui.generated.resources.Res
 import rpg_companion.app.shared.ui.generated.resources.empty_collection_browse_creatures

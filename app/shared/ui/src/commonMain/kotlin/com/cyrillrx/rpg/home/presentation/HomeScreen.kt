@@ -29,7 +29,6 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.cyrillrx.rpg.character.data.SampleCharacterRepository
-import com.cyrillrx.rpg.character.domain.Character
 import com.cyrillrx.rpg.core.presentation.HOME_MAGICAL_ITEM_ENTRY_TEST_TAG
 import com.cyrillrx.rpg.core.presentation.HOME_MONSTER_ENTRY_TEST_TAG
 import com.cyrillrx.rpg.core.presentation.HOME_SPELL_ENTRY_TEST_TAG
@@ -42,6 +41,7 @@ import com.cyrillrx.rpg.core.presentation.theme.widthExpandedMin
 import com.cyrillrx.rpg.home.presentation.component.CharacterPreviewSection
 import com.cyrillrx.rpg.home.presentation.component.HomeButton
 import com.cyrillrx.rpg.home.presentation.component.IconLabelButton
+import com.cyrillrx.rpg.home.presentation.component.PreviewHomeRouter
 import com.cyrillrx.rpg.home.presentation.component.SectionHeader
 import com.cyrillrx.rpg.home.presentation.navigation.HomeRouter
 import com.cyrillrx.rpg.home.presentation.viewmodel.HomeViewModel
@@ -241,22 +241,6 @@ private fun ToolsSection(router: HomeRouter, modifier: Modifier = Modifier) {
             Spacer(modifier = Modifier.weight(1f))
         }
     }
-}
-
-internal object PreviewHomeRouter : HomeRouter {
-    override fun openCampaignList() {}
-    override fun openCharacterSheetList() {}
-    override fun openCharacterDetail(character: Character) {}
-    override fun openCreateCharacter() {}
-    override fun openPresetGallery() {}
-    override fun openSpellCompendium() {}
-    override fun openMagicalItemCompendium() {}
-    override fun openMonsterCompendium() {}
-    override fun openMySpellCollections() {}
-    override fun openMyMagicalItemCollections() {}
-    override fun openMyMonsterCollections() {}
-    override fun openDiceRoller() {}
-    override fun openSettings() {}
 }
 
 @Composable

@@ -1,11 +1,10 @@
-package com.cyrillrx.rpg.usercollection.presentation
+package com.cyrillrx.rpg.usercollection.presentation.component
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.cyrillrx.rpg.core.domain.Entity
 import com.cyrillrx.rpg.usercollection.domain.UserCollection
-import com.cyrillrx.rpg.usercollection.presentation.component.AddToCollectionBottomSheet
 import com.cyrillrx.rpg.usercollection.presentation.viewmodel.AddToCollectionViewModel
 import com.cyrillrx.rpg.usercollection.presentation.viewmodel.AddToCollectionViewModelFactory
 
