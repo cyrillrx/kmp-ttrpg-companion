@@ -28,8 +28,7 @@ translations:
     castingTime: 10 minutes
     range: Personnelle
     duration: 10 jours
-    materialDescription: une statuette à votre effigie incrustée de gemmes d'une valeur
-      minimale de 1500 po
+    materialDescription: une statuette à votre effigie incrustée de gemmes d'une valeur minimale de 1500 po
     description: |-
       Choisissez un sort de niveau 5 ou inférieur que vous pouvez lancer, dont le temps d'incantation est d'une action et qui peut vous cibler. Vous lancez le sort concerné, qu'on appellera « sort prémédité », dans le cadre de l'incantation de *préméditation*, et acquittez les emplacements des deux sorts. Le sort prémédité n'agit toutefois pas aussitôt. Au lieu de cela, il ne prendra effet que lorsqu'un déclencheur précis se présentera. Vous décrivez ce déclencheur à l'incantation des deux sorts. Exemple : une *préméditation* lancée en conjonction avec *respiration aquatique* pourrait stipuler que respiration aquatique prendra effet lorsque vous serez englouti par les eaux ou un liquide comparable.
 

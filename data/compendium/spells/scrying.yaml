@@ -20,8 +20,7 @@ translations:
     castingTime: 10 minutes
     range: Self
     duration: Concentration, up to 10 minutes
-    materialDescription: a focus worth 1,000+ GP, such as a crystal ball, mirror,
-      or water-filled font
+    materialDescription: a focus worth 1,000+ GP, such as a crystal ball, mirror, or water-filled font
     description: |-
       You can see and hear a creature you choose that is on the same plane of existence as you. The target makes a Wisdom saving throw, which is modified (see the tables below) by how well you know the target and the sort of physical connection you have to it. The target doesn't know what it is making the save against, only that it feels uneasy.
 
@@ -51,8 +50,7 @@ translations:
     castingTime: 10 minutes
     range: Personnelle
     duration: Concentration, jusqu'à 10 minutes
-    materialDescription: un focaliseur d'une valeur minimale de 1000 po, comme une
-      boule de cristal, un miroir en argent ou une vasque remplie d'eau bénite
+    materialDescription: un focaliseur d'une valeur minimale de 1000 po, comme une boule de cristal, un miroir en argent ou une vasque remplie d'eau bénite
     description: |-
       Vous pouvez voir et entendre une créature de votre choix qui se trouve sur le même plan d'existence que vous. La cible effectue un jet de sauvegarde de Sagesse, qui est modifié (voir les tables ci-dessous) par votre connaissance de la cible et le type de connexion physique que vous entretenez avec elle. La cible ne sait pas contre quoi elle effectue ce jet de sauvegarde, juste qu'elle ressent un malaise.
 

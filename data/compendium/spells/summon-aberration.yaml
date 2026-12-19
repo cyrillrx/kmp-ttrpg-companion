@@ -17,8 +17,7 @@ translations:
     castingTime: Action
     range: 90 feet
     duration: Concentration, up to 1 hour
-    materialDescription: a pickled tentacle and an eyeball in a platinum-inlaid vial
-      worth 400+ GP
+    materialDescription: a pickled tentacle and an eyeball in a platinum-inlaid vial worth 400+ GP
     description: |-
       You call forth an aberrant spirit. It manifests in an unoccupied space that you can see within range and uses the **[Aberrant Spirit](https://www.aidedd.org/monster/aberrant-spirit)** stat block. When you cast the spell, choose Beholderkin, Mind Flayer, or Slaad. The creature resembles an Aberration of that kind, which determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.
 
@@ -30,8 +29,7 @@ translations:
     castingTime: Action
     range: 27 m
     duration: Concentration, jusqu'à 1 heure
-    materialDescription: un tentacule mariné et un globe oculaire dans un flacon incrusté
-      de platine d'une valeur minimale de 400 po
+    materialDescription: un tentacule mariné et un globe oculaire dans un flacon incrusté de platine d'une valeur minimale de 400 po
     description: |-
       Vous invoquez l'esprit d'une aberration. Celui-ci se manifeste dans un espace libre que vous pouvez voir à portée et utilise le profil de l'**[esprit aberrant](https://www.aidedd.org/monster/fr/esprit-aberrant)**. Lorsque vous lancez le sort, choisissez entre tyrannoeillidé, slaad ou flagelleur mental. La créature ressemble à une Aberration de ce type, ce qui détermine certains détails de son profil. La créature disparaît lorsqu'elle tombe à 0 point de vie ou à la fin du sort.
 

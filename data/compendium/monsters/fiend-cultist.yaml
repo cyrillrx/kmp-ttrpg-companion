@@ -95,8 +95,7 @@ translations:
       ## Reactions
 
       ***Hellish Rebuke***. The cultist casts *[Hellish Rebuke](https://www.aidedd.org/spell/hellish-rebuke)* in response to that spell's trigger, using the same spellcasting ability as Spellcasting.
-    senses: Darkvision 90 ft. (unimpeded by magical Darkness), Passive Perception
-      17
+    senses: Darkvision 90 ft. (unimpeded by magical Darkness), Passive Perception 17
     languages:
     - Abyssal
     - Common
@@ -120,8 +119,7 @@ translations:
       ## Réactions
 
       ***Représailles infernales***. Le cultiste lance *[représailles infernales](https://www.aidedd.org/spell/fr/represailles-infernales)* en réponse au déclencheur de ce sort, en utilisant la même caractéristique d'incantation que pour Incantation.
-    senses: Vision dans le noir 27 m (perce les Ténèbres magiques), Perception passive
-      17
+    senses: Vision dans le noir 27 m (perce les Ténèbres magiques), Perception passive 17
     languages:
     - abyssal
     - commun

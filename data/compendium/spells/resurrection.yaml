@@ -31,8 +31,7 @@ translations:
     castingTime: 1 heure
     range: Contact
     duration: Instantanée
-    materialDescription: un diamant d'une valeur minimale de 1000 po, que le sort
-      consomme
+    materialDescription: un diamant d'une valeur minimale de 1000 po, que le sort consomme
     description: |-
       D'un contact, vous ramenez à la vie une créature dont la mort ne remonte pas à plus d'un siècle, qui n'est pas morte de vieillesse et n'était pas un Mort-vivant au moment de mourir.
 

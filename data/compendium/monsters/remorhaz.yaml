@@ -105,6 +105,5 @@ translations:
       ## Actions Bonus
 
       ***Engloutissement***. *JdS Force* : DD 19, une créature de taille G ou inférieure Agrippée par le remorhaz (qui peut contenir simultanément un maximum de deux créatures englouties). *Échec* : la cible est engloutie par le remorhaz, et l'état Agrippé prend fin. Une créature engloutie subit les états Aveuglé et Entravé, bénéficie d'un Abri total contre les attaques et effets émanant de l'extérieur du remorhaz et subit 10 (3d6) dégâts d'acide plus 10 (3d6) dégâts de feu au début de chacun des tours du monstre. Si le remorhaz subit 30 dégâts ou plus lors d'un même tour de la part d'une créature engloutie, il doit réussir un jet de sauvegarde de Constitution DD 15 à la fin de ce tour sous peine de régurgiter toutes les créatures englouties, chacune tombant dans un espace situé dans un rayon de 1,50 m et subissant l'état À terre. Si le remorhaz meurt, les créatures englouties ne subissent plus l'état Entravé et peuvent s'extraire du cadavre en dépensant 4,50 m de déplacement, pour se retrouver avec l'état À terre.
-    senses: Vision dans le noir 18 m, perception des vibrations 18 m, Perception passive
-      10
+    senses: Vision dans le noir 18 m, perception des vibrations 18 m, Perception passive 10
     languages: []

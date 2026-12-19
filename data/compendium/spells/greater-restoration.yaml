@@ -34,8 +34,7 @@ translations:
     castingTime: Action
     range: Contact
     duration: Instantanée
-    materialDescription: poudre de diamant d'une valeur minimale de 100 po, que le
-      sort consomme
+    materialDescription: poudre de diamant d'une valeur minimale de 100 po, que le sort consomme
     description: |-
       Vous touchez une créature et lui retirez magiquement l'un des effets suivants :
 

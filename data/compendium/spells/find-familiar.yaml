@@ -34,8 +34,7 @@ translations:
     castingTime: 1 heure ou Rituel
     range: 3 m
     duration: Instantanée
-    materialDescription: de l'encens qui brûle d'une valeur minimale de 10 po, que
-      le sort consomme
+    materialDescription: de l'encens qui brûle d'une valeur minimale de 10 po, que le sort consomme
     description: |-
       Vous obtenez les services d'un familier, un esprit qui prend une forme animale de votre choix : **[chauve-souris](https://www.aidedd.org/monster/fr/chauve-souris), [chat](https://www.aidedd.org/monster/fr/chat), [grenouille](https://www.aidedd.org/monster/fr/grenouille), [faucon](https://www.aidedd.org/monster/fr/faucon), [lézard](https://www.aidedd.org/monster/fr/lezard), [pieuvre](https://www.aidedd.org/monster/fr/pieuvre), [chouette](https://www.aidedd.org/monster/fr/chouette), [rat](https://www.aidedd.org/monster/fr/rat), [corbeau](https://www.aidedd.org/monster/fr/corbeau), [araignée](https://www.aidedd.org/monster/fr/araignee), [belette](https://www.aidedd.org/monster/fr/belette)** ou autre Bête dont le FP est de 0. Il apparait dans une case libre à portée et possède le profil de la forme choisie, mais est du type Céleste, Fée ou Fiélon (selon votre choix) au lieu de Bête. Votre familier agit indépendamment de vous, mais obéit à vos ordres.
 

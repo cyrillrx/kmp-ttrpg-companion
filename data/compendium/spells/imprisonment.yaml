@@ -41,8 +41,7 @@ translations:
     castingTime: 1 minute
     range: 9 m
     duration: Jusqu'à dissipation
-    materialDescription: une statuette à l'effigie de la cible d'une valeur minimale
-      de 5000 po
+    materialDescription: une statuette à l'effigie de la cible d'une valeur minimale de 5000 po
     description: |-
       Vous créez des entraves magiques pour retenir une créature que vous voyez à portée. La cible effectue un jet de sauvegarde de Sagesse. En cas de réussite, la cible n'est pas affectée et elle est immunisée contre ce sort pendant 24 heures. En cas d'échec, la cible est emprisonnée. Tant qu'elle est emprisonnée, la cible se passe de respirer, de s'alimenter et de s'hydrater, et ne vieillit pas. Les sorts de Divination ne permettent pas de localiser ni de percevoir la cible emprisonnée, qui ne peut en outre pas user de téléportation.
 

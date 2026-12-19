@@ -97,8 +97,7 @@ translations:
       ## Reactions
 
       ***Unnerving Gaze***. *Trigger* : A creature the devil can see starts its turn within 30 feet of the devil and can see the devil. Response— *Wisdom Saving Throw* : DC 15, the triggering creature. *Failure* : The target has the Frightened condition until the end of its turn. *Success* : The target is immune to this devil's Unnerving Gaze for 24 hours.
-    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception
-      11
+    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 11
     languages:
     - Infernal; telepathy 120 ft.
   fr:
@@ -122,7 +121,6 @@ translations:
       ## Réactions
 
       ***Regard dérangeant***. *Déclencheur* : une créature que le diable voit commence son tour dans un rayon de 9 m du diable et peut le voir. *Conséquences—JdS Sagesse* : DD 15, la créature ayant déclenché la Réaction. *Échec* : la cible subit l'état Effrayé jusqu'à la fin de son tour suivant. *Réussite* : la cible est immunisée contre le Regard dérangeant de ce diable pendant 24 heures.
-    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive
-      11
+    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 11
     languages:
     - infernal ; télépathie 36 m

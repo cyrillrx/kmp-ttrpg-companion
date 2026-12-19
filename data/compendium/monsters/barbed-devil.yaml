@@ -99,8 +99,7 @@ translations:
       ***Tail***. *Melee Attack Roll* : +6, reach 10 ft. *Hit* : 14 (2d10 + 3) Slashing damage.
 
       ***Hurl Flame***. *Ranged Attack Roll* : +5, range 150 ft. *Hit* : 17 (5d6) Fire damage. If the target is a flammable object that isn't being worn or carried, it starts burning.
-    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception
-      18
+    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 18
     languages:
     - Infernal; telepathy 120 ft.
   fr:
@@ -124,7 +123,6 @@ translations:
       ***Queue***. *Corps à corps* : +6, allonge 3 m. *Touché* : 14 (2d10 + 3) dégâts tranchants.
 
       ***Jet de flammes***. *À distance* : +5, portée 45 m. *Touché* : 17 (5d6) dégâts de feu. Si la cible est un objet inflammable qui n'est porté par personne, elle s'embrase.
-    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive
-      18
+    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 18
     languages:
     - infernal ; télépathie 36 m

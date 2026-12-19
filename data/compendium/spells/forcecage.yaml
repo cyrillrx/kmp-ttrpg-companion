@@ -34,8 +34,7 @@ translations:
     castingTime: Action
     range: 30 m
     duration: Concentration, jusqu'à 1 heure
-    materialDescription: poudre de rubis d'une valeur minimale de 1500 po, que le
-      sort consomme
+    materialDescription: poudre de rubis d'une valeur minimale de 1500 po, que le sort consomme
     description: |-
       Une prison cubique, immobile et Invisible de force magique se matérialise autour d'une zone que vous choisissez à portée. Il peut s'agir d'une cage ou d'une cellule aux parois pleines, à votre convenance.
 

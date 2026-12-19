@@ -18,8 +18,7 @@ translations:
     castingTime: 1 minute or Ritual
     range: Self
     duration: Instantaneous
-    materialDescription: special marked sticks, bones, cards, or other divinatory
-      tokens worth 25+ GP
+    materialDescription: special marked sticks, bones, cards, or other divinatory tokens worth 25+ GP
     description: |-
       You receive an omen from an otherworldly entity about the results of a course of action that you plan to take within the next 30 minutes. The DM chooses the omen from the Omens table.
 
@@ -40,8 +39,7 @@ translations:
     castingTime: 1 minute ou Rituel
     range: Personnelle
     duration: Instantanée
-    materialDescription: cartes, os ou bâtonnets gravés spécialement, ou autres objets
-      divinatoires comparables, d'une valeur minimale de 25 po
+    materialDescription: cartes, os ou bâtonnets gravés spécialement, ou autres objets divinatoires comparables, d'une valeur minimale de 25 po
     description: |-
       Vous recevez un présage d'une entité surnaturelle concernant les résultats d'une action que vous prévoyez d'entreprendre dans les 30 prochaines minutes. Le MD choisit le présage dans la table ci-dessous.
 
