@@ -13,8 +13,7 @@ availableClasses:
 translations:
   en:
     name: Lightning Arrow
-    castingTime: Bonus Action, which you can take immediately after hitting or missing
-      a target with a ranged attack using a weapon
+    castingTime: Bonus Action, which you can take immediately after hitting or missing a target with a ranged attack using a weapon
     range: Self
     duration: Instantaneous
     materialDescription: null
@@ -26,8 +25,7 @@ translations:
       ***Using a Higher-Level Spell Slot***. The damage for both effects of the spell increases by 1d8 for each spell slot level above 3.
   fr:
     name: Flèche de foudre
-    castingTime: Action bonus, que vous pouvez prendre immédiatement après avoir touché
-      ou manqué une cible avec une attaque à distance en utilisant une arme
+    castingTime: Action bonus, que vous pouvez prendre immédiatement après avoir touché ou manqué une cible avec une attaque à distance en utilisant une arme
     range: Personnelle
     duration: Instantanée
     materialDescription: null

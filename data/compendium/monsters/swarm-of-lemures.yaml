@@ -88,8 +88,7 @@ translations:
       ***Multiattack***. The swarm makes two Vile Slime attacks.
 
       ***Vile Slime***. *Melee Attack Roll* : +4, reach 5 ft. *Hit* : 11 (2d8 + 2) Poison damage, or 9 (2d6 + 2) Poison damage if the swarm is Bloodied.
-    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception
-      11
+    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 11
     languages:
     - Understands Infernal but can't speak
   fr:
@@ -107,7 +106,6 @@ translations:
       ***Attaques multiples***. La nuée effectue deux attaques de Limon abject.
 
       ***Limon abject***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 11 (2d8 + 2) dégâts de poison, ou 9 (2d6 + 2) dégâts de poison si la nuée est En péril.
-    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive
-      11
+    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 11
     languages:
     - comprend l'infernal mais ne parle pas

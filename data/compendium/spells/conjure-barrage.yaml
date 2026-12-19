@@ -26,8 +26,7 @@ translations:
     castingTime: Action
     range: Personnelle
     duration: Instantanée
-    materialDescription: une arme de corps à corps ou à distance d'une valeur minimale
-      de 1 pc
+    materialDescription: une arme de corps à corps ou à distance d'une valeur minimale de 1 pc
     description: |-
       Vous brandissez l'arme utilisée pour lancer le sort et invoquez des armes spectrales similaires (ou des munitions adaptées à l'arme) qui se projettent vers l'avant puis disparaissent. Chaque créature de votre choix que vous pouvez voir dans un Cône de 18 mètres effectue un jet de sauvegarde de Dextérité, subissant 5d8 dégâts de Force en cas d'échec ou la moitié de ces dégâts en cas de réussite.
 

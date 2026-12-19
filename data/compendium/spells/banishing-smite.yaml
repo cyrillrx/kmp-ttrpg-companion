@@ -13,8 +13,7 @@ availableClasses:
 translations:
   en:
     name: Banishing Smite
-    castingTime: Bonus Action, which you take immediately after hitting a creature
-      with a Melee weapon or an Unarmed Strike
+    castingTime: Bonus Action, which you take immediately after hitting a creature with a Melee weapon or an Unarmed Strike
     range: Self
     duration: Concentration, up to 1 minute
     materialDescription: null
@@ -22,8 +21,7 @@ translations:
       The target hit by the attack roll takes an extra 5d10 Force damage from the attack. If the attack reduces the target to 50 Hit Points or fewer, the target must succeed on a Charisma saving throw or be transported to a harmless demiplane for the duration. While there, the target has the Incapacitated condition. When the spell ends, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.
   fr:
     name: Châtiment du ban
-    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une
-      créature avec une arme de corps au corps ou une frappe à mains nues
+    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une créature avec une arme de corps au corps ou une frappe à mains nues
     range: Personnelle
     duration: Concentration, jusqu'à 1 minute
     materialDescription: null

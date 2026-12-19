@@ -122,7 +122,6 @@ translations:
       ***5-6***. La cible ne prend aucune action ni action Bonus et utilise tout son mouvement pour se déplacer dans une direction aléatoire.
 
       ***7-8***. La cible effectue une attaque de corps à corps contre une créature aléatoire à portée, ou ne fait rien si elle ne peut pas effectuer une telle attaque.
-    senses: Vision dans le noir 36 m, perception des vibrations 18 m, Perception passive
-      10
+    senses: Vision dans le noir 36 m, perception des vibrations 18 m, Perception passive 10
     languages:
     - mastodonte des ombres

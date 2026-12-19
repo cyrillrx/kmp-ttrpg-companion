@@ -18,8 +18,7 @@ translations:
     castingTime: 1 minute
     range: Self
     duration: Concentration, up to 1 day
-    materialDescription: a set of divination tools-such as cards or runes-worth 100+
-      GP
+    materialDescription: a set of divination tools-such as cards or runes-worth 100+ GP
     description: |-
       You magically sense the most direct physical route to a location you name. You must be familiar with the location, and the spell fails if you name a destination on another plane of existence, a moving destination (such as a mobile fortress), or an unspecific destination (such as “a green dragon's lair”).
 
@@ -29,8 +28,7 @@ translations:
     castingTime: 1 minute
     range: Personnelle
     duration: Concentration, jusqu'à 1 jour
-    materialDescription: des accessoires de divination, comme des cartes ou des runes,
-      d'une valeur minimale de 100 po
+    materialDescription: des accessoires de divination, comme des cartes ou des runes, d'une valeur minimale de 100 po
     description: |-
       Vous trouvez magiquement le chemin le plus direct jusqu'à un lieu que vous nommez. Vous devez connaître cet endroit et le sort échoue si le lieu nommé est sur un autre plan d'existence, est une destination mobile (comme une forteresse en mouvement) ou un endroit générique (comme « l'antre d'un dragon vert »).
 

@@ -28,7 +28,6 @@ translations:
     castingTime: Action
     range: Contact
     duration: 1 heure
-    materialDescription: poudre de champignons d'une valeur minimale de 25 po, que
-      le sort consomme
+    materialDescription: poudre de champignons d'une valeur minimale de 25 po, que le sort consomme
     description: |-
       Pour toute la durée, une créature consentante que vous touchez physiquement acquiert la Vision véritable sur 36 m.

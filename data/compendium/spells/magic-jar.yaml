@@ -36,8 +36,7 @@ translations:
     castingTime: 1 minute
     range: Personnelle
     duration: Jusqu'à dissipation
-    materialDescription: une gemme, un cristal ou un reliquaire d'une valeur minimale
-      de 500 po
+    materialDescription: une gemme, un cristal ou un reliquaire d'une valeur minimale de 500 po
     description: |-
       Votre corps sombre en catatonie tandis que votre âme le quitte pour pénétrer dans le récipient ayant servi de composante matérielle au sort. Tant que votre âme occupe ce contenant, vous restez conscient de l'environnement comme si vous occupiez l'espace du récipient. Vous ne pouvez pas vous déplacer ni jouer de Réactions. La seule action que vous puissiez entreprendre consiste à projeter votre âme à une distance maximale de 30 m du récipient, soit en reprenant possession de votre corps (ce qui met un terme au sort), soit en tentant de posséder un autre corps Humanoïde.
 

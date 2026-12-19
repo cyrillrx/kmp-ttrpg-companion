@@ -49,8 +49,7 @@ translations:
     castingTime: 1 minute
     range: Contact
     duration: Jusqu'à dissipation ou déclenchement
-    materialDescription: poudre de diamant d'une valeur minimale de 1000 po, que le
-      sort consomme
+    materialDescription: poudre de diamant d'une valeur minimale de 1000 po, que le sort consomme
     description: |-
       Vous inscrivez un glyphe nuisible à d'autres créatures, soit sur une surface (comme un pan de mur ou de sol), soit à l'intérieur d'un objet que l'on peut fermer (comme un livre ou un coffre). Le glyphe peut recouvrir une zone dont le diamètre ne dépasse pas 3 m. Si vous optez pour un objet, celui-ci doit rester à sa place ; si on le déplace de plus de 3 m de l'endroit où vous avez lancé le sort, le glyphe est rompu et le sort prend fin sans avoir été activé.
 

@@ -28,8 +28,7 @@ translations:
     castingTime: Action
     range: 45 m
     duration: Instantanée
-    materialDescription: une perle noir réduite en poudre d'une valeur minimale de
-      500 po
+    materialDescription: une perle noir réduite en poudre d'une valeur minimale de 500 po
     description: |-
       Des ondes d'énergie négative rayonnent sous forme d'une Sphère de 18 m de rayon centrée sur un point que vous choisissez à portée. Chaque créature prise dans la zone effectue un jet de sauvegarde de Constitution et subit 8d8 dégâts nécrotiques en cas d'échec, la moitié en cas de réussite.
 

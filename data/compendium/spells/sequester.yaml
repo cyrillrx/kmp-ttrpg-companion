@@ -28,8 +28,7 @@ translations:
     castingTime: Action
     range: Contact
     duration: Jusqu'à dissipation
-    materialDescription: poudre de gemme d'une valeur minimale de 5000 po, que le
-      sort consomme
+    materialDescription: poudre de gemme d'une valeur minimale de 5000 po, que le sort consomme
     description: |-
       D'un contact, vous isolez magiquement un objet ou une créature consentante. Pour toute la durée, la cible a l'état Invisible et les sorts de Divination ne peuvent pas la cibler, aucune magie ne peut la détecter ni l'observer à distance.
 

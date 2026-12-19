@@ -29,8 +29,7 @@ translations:
     castingTime: 1 heure
     range: Contact
     duration: Instantanée
-    materialDescription: des diamants d'une valeur minimale de 25000 po, que le sort
-      consomme
+    materialDescription: des diamants d'une valeur minimale de 25000 po, que le sort consomme
     description: |-
       Vous touchez une créature morte depuis un maximum de 200 ans pour quelque raison que ce soit, hormis de vieillesse. La créature est ranimée avec tous ses points de vie.
 

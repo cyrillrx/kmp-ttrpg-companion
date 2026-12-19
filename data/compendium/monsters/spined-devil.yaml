@@ -90,8 +90,7 @@ translations:
       ***Infernal Fork***. *Melee Attack Roll* : +4, reach 5 ft. *Hit* : 5 (1d6 + 2) Piercing damage plus 3 (1d6) Fire damage.
 
       ***Tail Spine***. *Ranged Attack Roll* : +4, range 20/80 ft. *Hit* : 4 (1d4 + 2) Piercing damage plus 3 (1d6) Fire damage.
-    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception
-      12
+    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 12
     languages:
     - Infernal; telepathy 120 ft.
   fr:
@@ -111,7 +110,6 @@ translations:
       ***Fourche infernale***. *Corps à corps* : +4, allonge 1,50 m. *Touché* : 5 (1d6 + 2) dégâts perforants plus 3 (1d6) dégâts de feu.
 
       ***Épine caudale***. *À distance* : +4, portée 6/24 m. *Touché* : 4 (1d4 + 2) dégâts perforants plus 3 (1d6) dégâts de feu.
-    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive
-      12
+    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 12
     languages:
     - infernal ; télépathie 36 m

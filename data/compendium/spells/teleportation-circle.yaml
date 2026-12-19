@@ -33,8 +33,7 @@ translations:
     castingTime: 1 minute
     range: 3 m
     duration: 1 round
-    materialDescription: encres rares d'une valeur minimale de 50 po, que le sort
-      consomme
+    materialDescription: encres rares d'une valeur minimale de 50 po, que le sort consomme
     description: |-
       En lançant le sort, vous dessinez au sol un cercle de 1,50 mètre de rayon, gravé de sceaux qui relient votre position à un cercle de téléportation permanent de votre choix, dont vous connaissez la séquence de sceaux et qui se trouve sur le même plan d'existence que vous. Un portail scintillant s'ouvre à l'intérieur du cercle dessiné et reste ouvert jusqu'à la fin de votre prochain tour. Toute créature qui pénètre dans le portail apparaît instantanément 1,50 mètre ou moins du cercle de destination ou dans l'emplacement libre le plus proche si cet emplacement est occupé.
 

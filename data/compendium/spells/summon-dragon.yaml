@@ -16,8 +16,7 @@ translations:
     castingTime: Action
     range: 60 feet
     duration: Concentration, up to 1 hour
-    materialDescription: an object with the image of a dragon engraved on it worth
-      500+ GP
+    materialDescription: an object with the image of a dragon engraved on it worth 500+ GP
     description: |-
       You call forth a Dragon spirit. It manifests in an unoccupied space that you can see within range and uses the **[Draconic Spirit](https://www.aidedd.org/monster/draconic-spirit)** stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.
 
@@ -29,8 +28,7 @@ translations:
     castingTime: Action
     range: 18 m
     duration: Concentration, jusqu'à 1 heure
-    materialDescription: un objet gravé d'une représentation de dragon d'une valeur
-      minimale de 500 po
+    materialDescription: un objet gravé d'une représentation de dragon d'une valeur minimale de 500 po
     description: |-
       Vous invoquez l'esprit d'un dragon. Celui-ci se manifeste dans un espace libre que vous pouvez voir à portée et utilise le profil de l'**[esprit draconique](https://www.aidedd.org/monster/fr/esprit-draconique)**. La créature disparaît lorsqu'elle tombe à 0 point de vie ou à la fin du sort.
 

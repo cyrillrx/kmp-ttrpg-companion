@@ -13,8 +13,7 @@ availableClasses:
 translations:
   en:
     name: Hail of Thorns
-    castingTime: Bonus Action, which you take immediately after hitting a creature
-      with a Ranged weapon
+    castingTime: Bonus Action, which you take immediately after hitting a creature with a Ranged weapon
     range: Self
     duration: Instantaneous
     materialDescription: null
@@ -24,8 +23,7 @@ translations:
       ***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 1.
   fr:
     name: Grêle d'épines
-    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une
-      créature avec une arme à distance
+    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une créature avec une arme à distance
     range: Personnelle
     duration: Instantanée
     materialDescription: null

@@ -20,8 +20,7 @@ translations:
     castingTime: Action
     range: Touch
     duration: Instantaneous
-    materialDescription: a forked, metal rod worth 250+ GP and attuned to a particular
-      plane of existence
+    materialDescription: a forked, metal rod worth 250+ GP and attuned to a particular plane of existence
     description: |-
       You and up to eight willing creatures who link hands in a circle are transported to a different plane of existence. You can specify a target destination in general terms, such as the City of Brass on the Elemental Plane of Fire or the palace of Dispater on the second level of the Nine Hells, and you appear in or near that destination, as determined by the DM.
 
@@ -31,8 +30,7 @@ translations:
     castingTime: Action
     range: Contact
     duration: Instantanée
-    materialDescription: une badine métallique fourchue d'une valeur minimale de 250
-      po, lié avec un plan d'existence
+    materialDescription: une badine métallique fourchue d'une valeur minimale de 250 po, lié avec un plan d'existence
     description: |-
       Vous et un maximum de huit créatures consentantes avec lesquelles vous formez un cercle en vous tenant par la main êtes transportés sur un autre plan d'existence. Vous pouvez spécifier une destination en des termes généraux, comme une cité donnée du Plan Élémentaire du Feu ou un palais précis sur la deuxième strate des Neuf Enfers, auquel cas vous apparaissez à destination ou à proximité (à l'appréciation du MD).
 

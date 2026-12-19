@@ -42,8 +42,7 @@ translations:
     castingTime: 1 heure
     range: Contact
     duration: Jusqu'à dissipation ou déclenchement
-    materialDescription: poudre de diamant d'une valeur minimale de 200 po, que le
-      sort consomme
+    materialDescription: poudre de diamant d'une valeur minimale de 200 po, que le sort consomme
     description: |-
       Vous inscrivez un glyphe qui déclenche ensuite un effet magique. Vous l'inscrivez soit sur une surface (comme une table ou un morceau de sol), soit dans un objet pouvant être fermé (comme un livre ou un coffre) pour le dissimuler. Le glyphe peut couvrir une zone ne dépassant pas 3 mètres de diamètre. Si la surface ou l'objet est déplacé à plus de 3 mètres de l'endroit où vous avez lancé le sort, le glyphe est brisé et le sort prend fin sans être déclenché.
 

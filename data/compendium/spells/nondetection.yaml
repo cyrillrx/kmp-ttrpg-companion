@@ -26,7 +26,6 @@ translations:
     castingTime: Action
     range: Contact
     duration: 8 heures
-    materialDescription: une pincée de poudre de diamant d'une valeur minimale de
-      25 po, que le sort consomme
+    materialDescription: une pincée de poudre de diamant d'une valeur minimale de 25 po, que le sort consomme
     description: |-
       Pendant la durée du sort, vous protégez une cible que vous touchez des sorts de divination. La cible peut être une créature consentante, ou un lieu ou un objet mesurant moins de 3 mètres de large, quelle que soit sa dimension. La cible ne peut alors être ciblée par aucun sort de Divination ni détectée par des capteurs de scrutation magique.
