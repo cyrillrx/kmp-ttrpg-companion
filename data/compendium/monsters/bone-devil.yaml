@@ -95,8 +95,7 @@ translations:
       ***Claw***. *Melee Attack Roll* : +8, reach 10 ft. *Hit* : 13 (2d8 + 4) Slashing damage.
 
       ***Infernal Sting***. *Melee Attack Roll* : +8, reach 10 ft. *Hit* : 15 (2d10 + 4) Piercing damage plus 18 (4d8) Poison damage, and the target has the Poisoned condition until the start of the devil's next turn. While Poisoned, the target can't regain Hit Points.
-    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception
-      12
+    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 12
     languages:
     - Infernal; telepathy 120 ft.
   fr:
@@ -116,7 +115,6 @@ translations:
       ***Dard infernal***. *Corps à corps* : +8, allonge 3 m. *Touché* : 15 (2d10 + 4) dégâts perforants plus 18 (4d8) dégâts de poison, et la cible subit l'état Empoisonné jusqu'au début du tour suivant du diable. Ainsi Empoisonnée, la cible ne peut pas récupérer de points de vie.
 
       ***Griffe***. *Corps à corps* : +8, allonge 3 m. *Touché* : 13 (2d8 + 4) dégâts tranchants.
-    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive
-      12
+    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 12
     languages:
     - infernal ; télépathie 36 m

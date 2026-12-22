@@ -28,7 +28,6 @@ translations:
     castingTime: Action
     range: Contact
     duration: Concentration, jusqu'à 10 minutes
-    materialDescription: une flasque d'eau bénite d'une valeur minimale de 25 po,
-      que le sort consomme
+    materialDescription: une flasque d'eau bénite d'une valeur minimale de 25 po, que le sort consomme
     description: |-
       Jusqu'à la fin du sort, une créature consentante que vous touchez est protégée contre les aberrations, célestes, élémentaires, fées, fiélons et morts-vivants. Cette protection confère plusieurs avantages. Ces créatures ont un Désavantage aux jets d'attaque contre la cible. De plus, la cible ne peut pas être possédée par ces créatures ni subir les états Charmé ou Effrayé. Si la cible est déjà possédée, charmée ou effrayée par de telles créatures, elle bénéficie d'un Avantage à tout nouveau jet de sauvegarde contre l'effet concerné.

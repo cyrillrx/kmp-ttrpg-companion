@@ -29,8 +29,7 @@ translations:
     castingTime: Action
     range: 750 km
     duration: Concentration, jusqu'à 1 jour
-    materialDescription: une statuette à votre effigie d'une valeur minimale de 5
-      po
+    materialDescription: une statuette à votre effigie d'une valeur minimale de 5 po
     description: |-
       Vous créez une réplique illusoire de vous-même qui persiste pour toute la durée. Ce double peut apparaître en n'importe quel lieu à portée que vous avez déjà vu, quels que soient les obstacles qui vous en séparent. L'illusion présente votre aspect et sonne comme vous, mais elle est intangible. Si elle subit des dégâts, l'illusion disparaît et le sort prend fin.
 

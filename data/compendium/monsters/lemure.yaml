@@ -84,8 +84,7 @@ translations:
       ## Actions
 
       ***Vile Slime***. *Melee Attack Roll* : +2, reach 5 ft. *Hit* : 2 (1d4) Poison damage.
-    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception
-      10
+    senses: Darkvision 120 ft. (unimpeded by magical Darkness), Passive Perception 10
     languages:
     - Understands Infernal but can't speak
   fr:
@@ -99,7 +98,6 @@ translations:
       ## Actions
 
       ***Limon abject***. *Corps à corps* : +2, allonge 1,50 m. *Touché* : 2 (1d4) dégâts de poison.
-    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive
-      10
+    senses: Vision dans le noir 36 m (perce les Ténèbres magiques), Perception passive 10
     languages:
     - comprend l'infernal mais ne parle pas

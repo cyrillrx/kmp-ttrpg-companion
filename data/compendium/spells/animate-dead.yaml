@@ -31,8 +31,7 @@ translations:
     castingTime: 1 minute
     range: 3 m
     duration: Instantanée
-    materialDescription: une goutte de sang, un morceau de chair et une pincée de
-      poudre d'os
+    materialDescription: une goutte de sang, un morceau de chair et une pincée de poudre d'os
     description: |-
       Choisissez un tas d'os ou le cadavre d'un humanoïde de taille M ou S à portée. La cible devient une créature morte-vivante : un **[squelette](https://www.aidedd.org/monster/fr/squelette)** si vous choisissez des os ou un **[zombi](https://www.aidedd.org/monster/fr/zombi)** si vous choisissez un cadavre.
 

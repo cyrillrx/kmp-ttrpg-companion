@@ -28,8 +28,7 @@ translations:
     castingTime: 10 minutes
     range: Personnelle
     duration: Instantanée
-    materialDescription: un vase incrusté de gemmes d'une valeur minimale de 1000
-      po, que le sort consomme
+    materialDescription: un vase incrusté de gemmes d'une valeur minimale de 1000 po, que le sort consomme
     description: |-
       Vous invoquez un festin qui se présente sur une surface dans un Cube inoccupé de 3 m, à côté de vous. Il faut 1 heure pour ingérer ce festin, tous les plats disparaissant à l'issue de cet intervalle. Les bénéfices ne se font pas sentir avant la fin de l'heure. Un maximum de douze créatures peuvent participer au banquet.
 

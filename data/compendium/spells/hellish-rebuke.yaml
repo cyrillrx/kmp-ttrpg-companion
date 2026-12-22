@@ -13,8 +13,7 @@ availableClasses:
 translations:
   en:
     name: Hellish Rebuke
-    castingTime: Reaction, which you take in response to taking damage from a creature
-      that you can see within 60 feet of yourself
+    castingTime: Reaction, which you take in response to taking damage from a creature that you can see within 60 feet of yourself
     range: 60 feet
     duration: Instantaneous
     materialDescription: null
@@ -24,8 +23,7 @@ translations:
       ***Using a Higher-Level Spell Slot***. The damage increases by 1d10 for each spell slot level above 1.
   fr:
     name: Représailles infernales
-    castingTime: Réaction, que vous prenez en réponse aux dégâts subis par une créature
-      que vous pouvez voir dans un rayon de 18 m
+    castingTime: Réaction, que vous prenez en réponse aux dégâts subis par une créature que vous pouvez voir dans un rayon de 18 m
     range: 18 m
     duration: Instantanée
     materialDescription: null

@@ -116,6 +116,5 @@ translations:
       ## Actions Bonus
 
       ***Engloutissement***. *JdS Force* : DD 19, une créature de taille G ou inférieure Agrippée par le ver (qui peut contenir simultanément un maximum de trois créatures). *Échec* : la cible est engloutie par le ver, et l'état Agrippé prend fin. Une créature engloutie subit les états Aveuglé et Entravé, bénéficie d'un Abri total contre les attaques et effets émanant de l'extérieur du ver et subit 17 (5d6) dégâts d'acide au début de chacun des tours du ver. Si le ver subit 30 dégâts ou plus lors d'un même tour de la part d'une créature engloutie, il doit réussir un jet de sauvegarde de Constitution DD 21 à la fin de ce tour sous peine de régurgiter toutes les créatures englouties, chacune tombant dans un espace situé dans un rayon de 1,50 m du ver et subissant l'état À terre. Si le ver meurt, les créatures englouties ne subissent plus l'état Entravé et peuvent s'extraire du cadavre en dépensant 6 m de déplacement, pour se retrouver avec l'état À terre.
-    senses: Vision aveugle 9 m, perception des vibrations 18 m, Perception passive
-      9
+    senses: Vision aveugle 9 m, perception des vibrations 18 m, Perception passive 9
     languages: []

@@ -29,8 +29,7 @@ translations:
     castingTime: 1 minute ou Rituel
     range: 9 m
     duration: Jusqu'à dissipation
-    materialDescription: poudre de jade d'une valeur minimale de 10 po, que le sort
-      consomme
+    materialDescription: poudre de jade d'une valeur minimale de 10 po, que le sort consomme
     description: |-
       Vous implantez un message dans un objet à portée. Ce message est prononcé lorsqu'une condition de déclenchement est remplie. Choisissez un objet que vous pouvez voir et qui n'est pas porté par une autre créature. Prononcez ensuite le message, qui doit comporter 25 mots maximum, mais peut durer jusqu'à 10 minutes. Enfin, déterminez la circonstance qui déclenchera le sort.
 

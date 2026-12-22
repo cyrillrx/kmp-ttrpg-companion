@@ -96,5 +96,4 @@ translations:
       ***Nuage fétide (1/jour)***. *JdS Constitution* : DD 11, chaque créature dans une Émanation de 3 m centrée sur le dretch. *Échec* : la cible subit l'état Empoisonné jusqu'à la fin de son tour suivant. Tant qu'elle est ainsi Empoisonnée, la créature ne peut pas jouer de Réaction et n'a droit qu'à une action ou une action Bonus lors de son tour (pas les deux).
     senses: Vision dans le noir 18 m, Perception passive 9
     languages:
-    - abyssal ; télépathie 18 m (ne fonctionne qu'avec des créatures qui comprennent
-      l'abyssal)
+    - abyssal ; télépathie 18 m (ne fonctionne qu'avec des créatures qui comprennent l'abyssal)

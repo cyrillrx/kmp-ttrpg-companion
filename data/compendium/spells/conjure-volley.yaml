@@ -26,8 +26,7 @@ translations:
     castingTime: Action
     range: 45 m
     duration: Instantanée
-    materialDescription: une arme de corps à corps ou à distance d'une valeur minimale
-      de 1 pc
+    materialDescription: une arme de corps à corps ou à distance d'une valeur minimale de 1 pc
     description: |-
       Vous brandissez l'arme utilisée pour lancer le sort et choisissez un point à portée. Des centaines d'armes spectrales similaires (ou de munitions adaptées) tombent en une volée puis disparaissent.
 

@@ -97,8 +97,7 @@ translations:
       ***Hurl Flame***. *Ranged Attack Roll* : +8, range 150 ft. *Hit* : 26 (5d8 + 4) Fire damage. If the target is a flammable object that isn't being worn or carried, it starts burning.
 
       ***Infernal Tail***. *Dexterity Saving Throw* : DC 17, one creature the devil can see within 10 feet. *Failure* : 10 (1d8 + 6) Necrotic damage, and the target receives an infernal wound if it doesn't have one. While wounded, the target loses 10 (3d6) Hit Points at the start of each of its turns. The wound closes after 1 minute, after a spell restores Hit Points to the target, or after the target or a creature within 5 feet of it takes an action to stanch the wound, doing so by succeeding on a DC 17 Wisdom (Medicine) check.
-    senses: Darkvision 150 ft. (unimpeded by magical Darkness), Passive Perception
-      13
+    senses: Darkvision 150 ft. (unimpeded by magical Darkness), Passive Perception 13
     languages:
     - Infernal; telepathy 120 ft.
   fr:
@@ -120,7 +119,6 @@ translations:
       ***Jet de flammes***. *À distance* : +8, portée 45 m. *Touché* : 26 (5d8 + 4) dégâts de feu. Si la cible est un objet inflammable qui n'est porté par personne, elle s'embrase.
 
       ***Queue infernale***. *JdS Dextérité* : DD 17, une créature que le diable voit dans un rayon de 3 m. *Échec* : 10 (1d8 + 6) dégâts nécrotiques, et la cible subit une plaie infernale si elle n'en a pas déjà une. Ainsi blessée, la cible perd 10 (3d6) points de vie au début de chacun de ses tours. La plaie se referme au bout de 1 minute, si un sort restitue des points de vie à la cible ou si elle-même ou une créature dans un rayon de 1,50 m d'elle consacre une action à panser la plaie et réussit un jet de Sagesse (Médecine) DD 17.
-    senses: Vision dans le noir 45 m (perce les Ténèbres magiques), Perception passive
-      13
+    senses: Vision dans le noir 45 m (perce les Ténèbres magiques), Perception passive 13
     languages:
     - infernal ; télépathie 36 m

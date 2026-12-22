@@ -13,8 +13,7 @@ availableClasses:
 translations:
   en:
     name: Ensnaring Strike
-    castingTime: Bonus Action, which you take immediately after hitting a creature
-      with a weapon
+    castingTime: Bonus Action, which you take immediately after hitting a creature with a weapon
     range: Self
     duration: Concentration, up to 1 minute
     materialDescription: null
@@ -26,8 +25,7 @@ translations:
       ***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 1.
   fr:
     name: Frappe piégeuse
-    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une
-      créature avec une arme
+    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une créature avec une arme
     range: Personnelle
     duration: Concentration, jusqu'à 1 minute
     materialDescription: null

@@ -13,8 +13,7 @@ availableClasses:
 translations:
   en:
     name: Shining Smite
-    castingTime: Bonus Action, which you take immediately after hitting a creature
-      with a Melee weapon or an Unarmed Strike
+    castingTime: Bonus Action, which you take immediately after hitting a creature with a Melee weapon or an Unarmed Strike
     range: Self
     duration: Concentration, up to 1 minute
     materialDescription: null
@@ -24,8 +23,7 @@ translations:
       ***Using a Higher-Level Spell Slot***. The damage increases by 1d6 for each spell slot level above 2.
   fr:
     name: Châtiment de révélation
-    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une
-      créature avec une arme de corps au corps ou une frappe à mains nues
+    castingTime: Action bonus, que vous prenez immédiatement après avoir touché une créature avec une arme de corps au corps ou une frappe à mains nues
     range: Personnelle
     duration: Concentration, jusqu'à 1 minute
     materialDescription: null

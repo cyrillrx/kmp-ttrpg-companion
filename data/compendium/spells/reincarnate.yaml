@@ -41,8 +41,7 @@ translations:
     castingTime: 1 heure
     range: Contact
     duration: Instantanée
-    materialDescription: des huiles rares d'une valeur minimale de 1000 po, que le
-      sort consomme
+    materialDescription: des huiles rares d'une valeur minimale de 1000 po, que le sort consomme
     description: |-
       Vous touchez un humanoïde mort ou des restes de celui-ci. Si la créature n'est pas morte depuis plus de 10 jours, le sort lui crée un nouveau corps et appelle l'âme à y entrer. Lancez 1d10 et consultez la table ci-dessous pour déterminer l'espèce du corps, ou le MD choisira une autre espèce jouable.
 

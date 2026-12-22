@@ -27,7 +27,6 @@ translations:
     castingTime: Action
     range: Contact
     duration: Concentration, jusqu'à 1 heure
-    materialDescription: poudre de diamant d'une valeur minimale de 100 po, que le
-      sort consomme
+    materialDescription: poudre de diamant d'une valeur minimale de 100 po, que le sort consomme
     description: |-
       Jusqu'à la fin du sort, une créature consentante que vous touchez obtient la résistance aux dégâts contondants, perforants et tranchants.

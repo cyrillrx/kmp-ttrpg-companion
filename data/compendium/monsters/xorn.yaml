@@ -118,7 +118,6 @@ translations:
       ## Actions Bonus
 
       ***Charge***. Le xorn se déplace en ligne droite dans les limites de sa Vitesse ou de sa Vitesse de fouissement vers un ennemi qu'il perçoit.
-    senses: Vision dans le noir 18 m, perception des vibrations 18 m, Perception passive
-      16
+    senses: Vision dans le noir 18 m, perception des vibrations 18 m, Perception passive 16
     languages:
     - primordial (terreux)

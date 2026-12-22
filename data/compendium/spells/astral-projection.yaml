@@ -18,8 +18,7 @@ translations:
     castingTime: 1 hour
     range: 10 feet
     duration: Until dispelled
-    materialDescription: for each of the spell's targets, one jacinth worth 1,000+
-      GP and one silver bar worth 100+ GP, all of which the spell consumes
+    materialDescription: for each of the spell's targets, one jacinth worth 1,000+ GP and one silver bar worth 100+ GP, all of which the spell consumes
     description: |-
       You and up to eight willing creatures within range project your astral bodies into the Astral Plane (the spell ends instantly if you are already on that plane). Each target's body is left behind in a state of suspended animation; it has the Unconscious condition, doesn't need food or air, and doesn't age.
 
@@ -35,9 +34,7 @@ translations:
     castingTime: 1 heure
     range: 3 m
     duration: Jusqu'à dissipation
-    materialDescription: pour chaque cible du sort, une jacinthe d'une valeur minimale
-      de 1000 po et un lingot d'argent ouvragé d'une valeur minimale de 100 po, que
-      le sort consomme
+    materialDescription: pour chaque cible du sort, une jacinthe d'une valeur minimale de 1000 po et un lingot d'argent ouvragé d'une valeur minimale de 100 po, que le sort consomme
     description: |-
       Vous et un maximum de huit créatures consentantes à portée projetez vos corps astraux dans le Plan Astral (le sort prend aussitôt fin si vous occupez déjà ce plan). Le corps abandonné par chaque cible reçoit l'état Inconscient, dans un état d'animation suspendue ; il n'a pas besoin de s'alimenter ni de respirer et ne vieillit pas.
 

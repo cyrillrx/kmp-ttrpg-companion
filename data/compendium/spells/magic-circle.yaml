@@ -37,8 +37,7 @@ translations:
     castingTime: 1 minute
     range: 3 m
     duration: 1 heure
-    materialDescription: poudre d'argent et de sel d'une valeur minimale de 100 po,
-      que le sort consomme
+    materialDescription: poudre d'argent et de sel d'une valeur minimale de 100 po, que le sort consomme
     description: |-
       Vous créez un Cylindre d'énergie magique de 3 mètres de rayon et 6 mètres de haut, centré sur un point au sol que vous pouvez voir à portée. Des runes lumineuses apparaissent à chaque intersection du cylindre avec le sol ou une autre surface.
 
