@@ -83,9 +83,6 @@
     <string name="monster_type_undead">Undead</string>
     <string name="monster_type_unknown">Unknown</string>
 
-    <!-- Monster header -->
-    <string name="monster_subtitle">%1$s · %2$s · %3$s</string>
-
     <!-- Monster stat block -->
     <string name="label_senses">Senses</string>
     <string name="label_challenge_rating">Challenge Rating</string>
