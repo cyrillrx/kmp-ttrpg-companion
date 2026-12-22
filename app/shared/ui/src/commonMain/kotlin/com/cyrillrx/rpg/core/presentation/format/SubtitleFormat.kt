@@ -13,13 +13,6 @@ fun withSubtype(type: String, subtype: String?): String = type + subtypeSuffix(s
 // e.g. " (chromatic)"
 fun subtypeSuffix(subtype: String?): String? = subtype?.takeIf { it.isNotBlank() }?.let { " ($it)" }
 
-fun joinNonNull(vararg segments: String?): String? {
-    val validSegments = segments.filterNotNull()
-    if (validSegments.isEmpty()) return null
-
-    return validSegments.joinToString("")
-}
-
 internal fun buildSubtitle(
     type: String,
     typeColor: Color,
