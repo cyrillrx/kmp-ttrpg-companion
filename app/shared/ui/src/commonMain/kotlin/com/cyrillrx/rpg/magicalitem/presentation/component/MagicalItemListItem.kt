@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Link
+import androidx.compose.material.icons.filled.SelfImprovement
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -72,7 +72,7 @@ fun MagicalItemListItem(
 
             if (magicalItem.attunement) {
                 Icon(
-                    imageVector = Icons.Filled.Link,
+                    imageVector = Icons.Filled.SelfImprovement,
                     contentDescription = stringResource(Res.string.item_requires_attunement),
                     tint = accent,
                     modifier = Modifier.size(iconSizeSmall),
