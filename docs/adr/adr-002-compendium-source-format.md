@@ -59,7 +59,7 @@ Description fields use **GitHub Flavored Markdown (GFM)** in the YAML source fil
 ### Rationale
 
 - GFM tables are significantly easier to read and edit than HTML tables.
-- The `MarkdownText` cross-platform renderer (introduced in Phase 2) handles GFM natively.
+- The `MarkdownText` cross-platform renderer handles GFM natively, tables included.
 - Round-trip fidelity (YAML → JSON) is exact; no conversion is needed.
 
 ## 3. Build Pipeline
@@ -86,13 +86,12 @@ A CI workflow (`.github/workflows/ci-compendium.yml`) runs the build script on e
 
 The JSON files in `app/shared/ui/src/commonMain/composeResources/files/` are **symlinks** to `data/compendium/*.json`. Writing to `data/compendium/spells.json` automatically updates the app resources: no copy step is needed. Do not replace these symlinks with regular files.
 
-A migration script (`scripts/migrate_json_to_yaml.py`) handles the one-time conversion from the current JSON format to the new YAML source files. Descriptions are carried over as-is (HTML) — see §2.
+A one-time migration script converted the monolithic JSON files to the YAML sources (#86) and was removed once the migration was complete (#87). The descriptions, carried over in HTML, were then converted to GFM (#91).
 
 ### Rationale
 
 - Keeping the generated JSON in the repo means zero changes to consumers (KMP app, Rust server).
 - CI enforcement prevents contributors from forgetting to run the build step.
-- The migration script is retained in the repository for traceability, even after it has been run.
 
 ## 4. Consequences
 
@@ -100,17 +99,14 @@ A migration script (`scripts/migrate_json_to_yaml.py`) handles the one-time conv
 
 - Editing a single entity no longer requires locating it inside a large file.
 - The future editing tool can read/write individual YAML files without loading the entire compendium.
-- Phase 2: descriptions in GFM Markdown will make tables human-readable and editable directly in source.
+- Descriptions in GFM make tables human-readable and editable directly in source.
 
 ### Negative / Trade-offs
 
 - A build step is now required before the app or server can pick up data changes. CI enforces this.
 - Every consumer that shows a subtype at the start of a line must capitalize it: the servers return it as stored, in lowercase.
-- The HTML → Markdown migration is automated but not perfect; manual review of a sample set is required after running the migration script.
-- The Compose renderer does not yet render GFM tables. This is addressed in Phase 2 (separate feature branch `feat/compose-markdown-renderer`).
 
 ### Out of Scope
 
 - Cross-entity linking — tracked in a future ADR.
 - User-authored notes (lore, session logs, character annotations) — separate feature (PRD-004).
-- The Compose Markdown renderer update — separate feature branch (`feat/compose-markdown-renderer`).
