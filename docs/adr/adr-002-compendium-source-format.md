@@ -1,6 +1,6 @@
 # ADR-002: Compendium Source Format: YAML per Entity with Markdown Descriptions
 
-**Status**: Accepted, amended 2026-12-15 (subtype casing)  
+**Status**: Implemented, amended 2026-12-15 (subtype casing)  
 **Date**: 2026-05-04  
 **Context**: Improving contributor ergonomics before the compendium editing tool is built.
 
@@ -52,7 +52,7 @@ Every `translations.{locale}.subtype` is written in **lowercase in every locale*
 
 ## 2. Description Format — GitHub Flavored Markdown
 
-### Decision (current)
+### Decision
 
 Description fields use **GitHub Flavored Markdown (GFM)** in the YAML source files. The build script aggregates them unchanged. The Compose renderer (`MarkdownText`) renders GFM directly.
 
@@ -86,7 +86,7 @@ A CI workflow (`.github/workflows/ci-compendium.yml`) runs the build script on e
 
 The JSON files in `app/shared/ui/src/commonMain/composeResources/files/` are **symlinks** to `data/compendium/*.json`. Writing to `data/compendium/spells.json` automatically updates the app resources: no copy step is needed. Do not replace these symlinks with regular files.
 
-A one-time migration script converted the monolithic JSON files to the YAML sources (#86) and was removed once the migration was complete (#87). The descriptions, carried over in HTML, were then converted to GFM (#91).
+A one-time migration script, added in #86, converted the monolithic JSON files to the YAML sources and was removed once the migration was complete (#87). The descriptions, carried over in HTML, were then converted to GFM (#91).
 
 ### Rationale
 
