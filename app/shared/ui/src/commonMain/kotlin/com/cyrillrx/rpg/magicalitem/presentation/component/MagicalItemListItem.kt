@@ -5,7 +5,11 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.SelfImprovement
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -17,11 +21,10 @@ import com.cyrillrx.rpg.app.currentLocale
 import com.cyrillrx.rpg.core.presentation.component.AppCard
 import com.cyrillrx.rpg.core.presentation.component.TintedSubtitle
 import com.cyrillrx.rpg.core.presentation.component.dnd.toFormattedString
-import com.cyrillrx.rpg.core.presentation.format.SUBTITLE_SEPARATOR
 import com.cyrillrx.rpg.core.presentation.format.getColor
-import com.cyrillrx.rpg.core.presentation.format.joinNonNull
 import com.cyrillrx.rpg.core.presentation.format.subtypeSuffix
 import com.cyrillrx.rpg.core.presentation.theme.AppThemePreview
+import com.cyrillrx.rpg.core.presentation.theme.iconSizeSmall
 import com.cyrillrx.rpg.core.presentation.theme.spacingCommon
 import com.cyrillrx.rpg.core.presentation.theme.spacingMedium
 import com.cyrillrx.rpg.core.presentation.theme.spacingSmall
@@ -39,6 +42,7 @@ fun MagicalItemListItem(
     modifier: Modifier = Modifier,
 ) {
     val translation = magicalItem.resolveTranslation(currentLocale())
+    val accent = magicalItem.getColor()
     AppCard(onClick = onClick, modifier = modifier) {
         Row(
             verticalAlignment = Alignment.CenterVertically,
@@ -59,12 +63,22 @@ fun MagicalItemListItem(
                 TintedSubtitle(
                     icon = null,
                     type = magicalItem.type.toFormattedString(),
-                    color = magicalItem.getColor(),
-                    subtitle = getSubtitle(magicalItem, translation),
+                    color = accent,
+                    subtitle = subtypeSuffix(translation.subtype),
                 )
             }
 
             Spacer(modifier = Modifier.width(spacingMedium))
+
+            if (magicalItem.attunement) {
+                Icon(
+                    imageVector = Icons.Filled.SelfImprovement,
+                    contentDescription = stringResource(Res.string.item_requires_attunement),
+                    tint = accent,
+                    modifier = Modifier.size(iconSizeSmall),
+                )
+                Spacer(modifier = Modifier.width(spacingSmall))
+            }
 
             Text(
                 text = magicalItem.rarity.toFormattedString(),
@@ -74,18 +88,6 @@ fun MagicalItemListItem(
             )
         }
     }
-}
-
-@Composable
-private fun getSubtitle(magicalItem: MagicalItem, translation: MagicalItem.Translation): String? {
-    val subtype = subtypeSuffix(translation.subtype)
-    val attunement = if (magicalItem.attunement) {
-        SUBTITLE_SEPARATOR + stringResource(Res.string.item_requires_attunement)
-    } else {
-        null
-    }
-
-    return joinNonNull(subtype, attunement)
 }
 
 @Preview
