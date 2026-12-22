@@ -15,7 +15,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import com.cyrillrx.rpg.app.currentLocale
@@ -72,7 +71,12 @@ fun MagicalItemListItem(
             Spacer(modifier = Modifier.width(spacingMedium))
 
             if (magicalItem.attunement) {
-                AttunementIcon(tint = accent)
+                Icon(
+                    imageVector = Icons.Filled.Link,
+                    contentDescription = stringResource(Res.string.item_requires_attunement),
+                    tint = accent,
+                    modifier = Modifier.size(iconSizeSmall),
+                )
                 Spacer(modifier = Modifier.width(spacingSmall))
             }
 
@@ -84,16 +88,6 @@ fun MagicalItemListItem(
             )
         }
     }
-}
-
-@Composable
-private fun AttunementIcon(tint: Color) {
-    Icon(
-        imageVector = Icons.Filled.Link,
-        contentDescription = stringResource(Res.string.item_requires_attunement),
-        tint = tint,
-        modifier = Modifier.size(iconSizeSmall),
-    )
 }
 
 @Preview
