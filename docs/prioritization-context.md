@@ -15,7 +15,7 @@ Two users today, both on Android: one player and one game master. More friends w
 | Collections                | 10    | The game master for spell and reference lists, the player for their spells, inventory and level-up preparation |
 | Home, settings, navigation | 10    | On every path                                                                                                  |
 | Android build and release  | 10    | Every user installs the Android app                                                                            |
-| Campaigns                  | 0     | List, create and placeholder detail screens, not used; a local campaign feature counts 5, a shared one 10      |
+| Campaigns                  | 0     | List, create and placeholder detail screens, not used; counts 5 while local (game master only), 10 once shared |
 | Notes                      | 0     | Not built; a future notes feature counts 10, open to every user                                                |
 | Generators                 | 0     | Not built; a future generator counts 10, open to every user                                                    |
 | Dice roller                | 0     | The roller screen and its history, not used; the dice rolled from a sheet count under Character sheets         |
