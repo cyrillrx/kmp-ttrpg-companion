@@ -4,24 +4,25 @@ The project-specific input of the [Backlog Prioritization](https://github.com/cy
 
 ## Users
 
-The app is in a closed test on Google Play, used by a small group of friends and family who play tabletop RPGs, as players and as game masters in about equal parts. There is no public release and no installed base to migrate (see [PRD-000](prd/prd-000-vision.md)).
+The app is used by a small group of friends and family who play tabletop RPGs, as players and as game masters in about equal parts. It reaches them through Google Play internal testing; desktop packages are also published on the GitHub Release, and iOS is not distributed (see [Release](release.md)). There is no public release and no installed base to migrate.
 
 ## Reach per area
 
-| Area                       | Reach | Why                                                                                |
-|----------------------------|-------|------------------------------------------------------------------------------------|
-| Compendium                 | 10    | Spells, items, bestiary, filters and detail pages: every tester uses it            |
-| Character sheets           | 6     | Players use their own sheet; game masters mostly use the presets for NPCs          |
-| Collections                | 5     | Used, but not by everyone                                                          |
-| Home, settings, navigation | 10    | On every path                                                                      |
-| Android build and release  | 10    | Every tester installs the Android app                                              |
-| Campaigns                  | 1     | Phase 6 not built; a future campaign feature counts 5, as half the users run games |
-| Notes, generators          | 1     | Not built; a future feature counts 5                                               |
-| Dice roller                | 1     | Built, but nobody uses it                                                          |
-| Desktop app                | 1     | No tester runs it                                                                  |
-| iOS app                    | 1     | Not distributed                                                                    |
+| Area                       | Reach | Why                                                                                                         |
+|----------------------------|-------|-------------------------------------------------------------------------------------------------------------|
+| Compendium                 | 10    | Spells, items, bestiary, filters and detail pages: every tester uses it                                     |
+| Character sheets           | 6     | Every player uses their own sheet, half the users; game masters open the NPC presets now and then           |
+| Collections                | 5     | Used, but not by everyone                                                                                   |
+| Home, settings, navigation | 10    | On every path                                                                                               |
+| Android build and release  | 10    | Every tester installs the Android app                                                                       |
+| Campaigns                  | 0     | List and create screens only, reached from Home but not used; Phase 6 counts 5, as half the users run games |
+| Notes                      | 0     | Not built; a future notes feature counts 10, open to every user                                             |
+| Generators                 | 0     | Not built; a future generator counts 5, a game master tool                                                  |
+| Dice roller                | 0     | Built, but nobody uses it                                                                                   |
+| Desktop app                | 0     | No tester runs it                                                                                           |
+| iOS app                    | 0     | Not distributed                                                                                             |
 
-Most testers read the app in French: a French wording or casing defect takes the reach of the whole area it appears in, not a share of it.
+Most testers read the app in French: the French locale does not reduce an item's share, so a French wording or casing defect counts every user of the path it is on.
 
 ## What weighs on severity
 
@@ -35,4 +36,3 @@ Read when a ticket's `severity:*` label is set, not at ranking time.
 
 - Roadmap: [`docs/roadmap.md`](roadmap.md). A roadmap item has no issue.
 - Tickets: the GitHub issues of this repository, labelled per [Issue Labels](https://github.com/cyrillrx/coding-conventions/blob/main/collaboration/issue-labels.md).
-- Ranking: `docs/backlog-priorities.md`, written by each ranking.
