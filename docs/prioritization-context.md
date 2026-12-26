@@ -21,17 +21,16 @@ Two users today, both on Android: one player and one game master. More friends w
 | Dice roller                | 0     | The roller screen and its history, not used; the dice rolled from a sheet count under Character sheets               |
 | Desktop app                | 0     | No user runs it                                                                                                      |
 | iOS app                    | 0     | Not distributed                                                                                                      |
+| Servers and API tests      | 0     | Not deployed: no user reaches them                                                                                   |
 
-Online features (accounts, sync, sharing) count 10: both users would meet them.
+An online feature takes the share of users who meet it: 10 for accounts, sync and campaign sharing, which bring in the player too, and 5 for a game master tool such as online generators.
 
 Both users read the app in French: the French locale does not reduce an item's share, so a French wording or casing defect counts every user of the path it is on.
 
 ## What weighs on severity
 
-Read when a ticket's `severity:*` label is set, not at ranking time.
-
 - No public release: a local data loss on an upgrade weighs less than it would in production, but losing a tester's characters or collections is still felt.
-- Screen reader support is a nit here; font size and touch targets are real defects.
+- Accessibility follows [PRD-000](prd/prd-000-vision.md#non-functional-requirements): a screen reader gap is a nit, a large font or touch target defect is real.
 - A defect seen only on Windows 10 or older is not one: those versions are not supported.
 
 ## Where the backlog lives
