@@ -70,7 +70,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 *Requires: Character Sheets, collections attached to the character included, so this phase also waits for the collection export*
 
-- [ ] Create, list and edit campaigns
+- [ ] Give the campaign created with the notes (Phase 7) a description and a game system
 - [ ] Attach characters (PCs and NPCs) to a campaign
 - [ ] Attach creatures from the compendium to a campaign, the same way collections attach to a character - same PRD to write as the collections attached to the character
 
@@ -78,12 +78,13 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 > Create and manage system-agnostic notes, then connect them to campaigns and other entities. - [PRD-004](prd/prd-004-notes.md)
 
-*Requires: Campaigns, to attach notes to them*
+*Independent of Phase 6: notes attach to a minimal campaign (a name and an id), which Phase 6 extends*
 
-- [ ] Create, list and edit notes
-- [ ] Create lists of notes
-- [ ] Attach notes to campaigns
-- [ ] Link notes to other entities (characters, creatures, spells, items, other notes), by simple reference or inline
+- [ ] Create, list and edit notes, with a Markdown body
+- [ ] Tag notes with free tags (suggested: Person, Place, Clue, Session) and filter by tag
+- [ ] Create minimal campaigns (a name) and attach notes to them
+- [ ] Reference a note from another, with backlinks
+- [ ] Reference the other entities (characters, creatures, spells, items) from a note
 
 ## UI & Polish
 
@@ -114,6 +115,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 - [ ] Share character sheets with campaign members - [PRD-002](prd/prd-002-character-sheet.md)
 - [ ] GM assigns items to a player's inventory - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Visibility of notes and resources / Secret folders (GM vs. players) - [PRD-003](prd/prd-003-campaigns.md)
+- [ ] Share notes between the players of a campaign - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Share custom compendium entries within a group of players - PRD to write; reopens the served compendium question ([PRD-000](prd/prd-000-vision.md))
 
 ## Standalone Features

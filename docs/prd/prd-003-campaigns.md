@@ -1,12 +1,14 @@
 # PRD-003: Campaigns
 
 **Status**: Draft  
-**Version**: 0.3  
-**Last updated**: 2026-11-21
+**Version**: 0.4  
+**Last updated**: 2026-12-26
 
 ## Overview
 
 The Campaign module allows a GM to create and manage a campaign, attach resources (characters, monsters, notes), and — when online — share the campaign with players with granular access control.
+
+A campaign is not only the GM's: a player can create one to keep their own notes on a campaign they play in, such as what the party has understood of an investigation.
 
 ## Goals
 
@@ -27,22 +29,33 @@ The Campaign module allows a GM to create and manage a campaign, attach resource
 | GM     | Promote a player to co-GM _(Online)_                                   | I can elevate a trusted player to help manage the campaign            |
 | Player | View a campaign I've been invited to _(Online)_                        | I can see campaign info and my character sheet                        |
 | GM     | Give an item to a player by adding it to their inventory _(Future)_    | I can reward loot without requiring manual entry on the player's side |
-| GM     | Attach notes to a campaign _(Phase 2)_                                 | I can track what happened in previous sessions                        |
+| User   | Create a campaign by giving it a name _(Phase 0)_                      | I can attach my notes to it before the rest of the module exists      |
+| User   | Attach notes to a campaign _(Phase 0)_                                 | I can track what happened in previous sessions                        |
+| Player | Keep my own notes on a campaign I play in _(Phase 0)_                  | I can track what my character has understood                          |
 | GM     | Mark a note or resource as Secret _(Future)_                           | Players cannot see it until I choose to reveal it                     |
 | GM     | Organize notes and resources into folders _(Future)_                   | I can separate secret GM content from player-facing content           |
 | GM     | Reveal a secret note or resource to players _(Future)_                 | I can progressively share information as the story unfolds            |
 | Player | See only the notes and resources the GM has made visible _(Future)_    | I only discover what my character would know                          |
+| Player | Share notes with the other players _(Online)_                          | The party builds its understanding of the story together              |
 
 ## Functional Requirements
+
+### Phase 0: Minimal campaign, with the Notes module
+
+Notes are defined as standalone entities in [PRD-004: Notes](prd-004-notes.md). They do not wait for the campaign MVP: they attach to a minimal campaign, which ships with the Notes module (its Phase 3). Phase 1 extends this campaign; it does not replace it.
+
+- [ ] Create, rename, and delete a campaign holding only a name and a stable id. Any user can create one, GM or player.
+- [ ] List all campaigns owned by the user.
+- [ ] Attach/detach an existing note to a campaign.
+- [ ] List all notes attached to the campaign, sorted by last modified date.
+- [ ] Notes remain in the user's personal library even when detached from a campaign, or when the campaign is deleted.
 
 ### Phase 1 — MVP (Offline)
 
 Character sheets come first, including their attached collections; the campaign MVP starts once they are complete.
 
 **Campaign CRUD**
-- [ ] Create a campaign with: name, description, game system (e.g. D&D 5e).
-- [ ] Edit and delete a campaign.
-- [ ] List all campaigns owned by the user.
+- [ ] Add a description and a game system (e.g. D&D 5e) to the Phase 0 campaign.
 
 **Attached Resources**
 - [ ] Attach/detach character sheets (PCs and NPCs) from the campaign roster.
@@ -52,14 +65,6 @@ Character sheets come first, including their attached collections; the campaign 
 **Dice Rolls**
 - [ ] A roll made within a campaign belongs to that campaign, even if its character later leaves it; the campaign shows only its own rolls.
 - [ ] The standalone dice roller ([PRD-006](prd-006-dice.md)) keeps the rolls made outside any campaign.
-
-### Phase 2 — Session Notes
-
-Notes are defined as standalone entities in [PRD-004: Notes](prd-004-notes.md). In this phase, a note can be attached to a campaign, turning it into a session note. It ships with the Notes module, after the campaign MVP.
-
-- [ ] Attach/detach an existing note to a campaign.
-- [ ] List all notes attached to the campaign, sorted by last modified date.
-- [ ] Notes remain in the user's personal library even when detached from a campaign.
 
 ### Online: sync and sharing
 
@@ -71,11 +76,11 @@ Every GM right below also applies to co-GMs unless stated otherwise. Two costs f
 
 Campaign roles and their permissions:
 
-| Role           | How assigned                                                            | Access                                                                        |
-|----------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| **GM** (owner) | Creates the campaign                                                    | Full access: edit campaign, notes, roster, secret folders, manage all members |
-| **Co-GM**      | Invited directly as co-GM, or promoted from Player by the GM or a co-GM | Same access as GM, except cannot delete the campaign or remove the owner      |
-| **Player**     | Invited by the GM or a co-GM                                            | Read-only access to visible content; can create and edit own PC sheet(s)      |
+| Role           | How assigned                                                            | Access                                                                                           |
+|----------------|-------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| **GM** (owner) | Creates the campaign                                                    | Full access: edit campaign, notes, roster, secret folders, manage all members                    |
+| **Co-GM**      | Invited directly as co-GM, or promoted from Player by the GM or a co-GM | Same access as GM, except cannot delete the campaign or remove the owner                         |
+| **Player**     | Invited by the GM or a co-GM                                            | Read-only access to visible content; can create and edit own PC sheet(s), and the players' notes |
 
 - Any user can create a campaign; the creator is automatically the **GM** (owner).
 - The GM and co-GMs can invite users as Players or co-GMs by sharing an invitation, as a link or its QR code. An invitation is single-use: it admits one person, with the role it carries, and stays valid for 7 days.
@@ -84,6 +89,12 @@ Campaign roles and their permissions:
 - The GM and co-GMs can promote any Player to co-GM, or demote a co-GM back to Player.
 - The GM and co-GMs can revoke any member's access at any time, except the owner's.
 - Sync all campaign data (notes, roles) across devices in real time.
+
+**Notes, until Secret Folders exist**
+- A note attached to the campaign by a Player is visible to, and editable by, every Player and the GM side (the GM and co-GMs).
+- A note attached to the campaign by the GM side is visible to the GM side only.
+- A note that is not attached to the campaign stays private to its author.
+- When a player joins an online campaign, the notes attached to the campaign they created on their own move to the joined campaign, and become visible to its members under the rules above.
 
 **Secret Folders (Future)**
 - Notes and resources can be organized into folders with a visibility setting: **Secret** (GM and co-GMs only) or **Visible** (all campaign members).
@@ -117,7 +128,6 @@ Campaign roles and their permissions:
 
 ## Open Questions
 
-- Should notes support rich text formatting (markdown, bold, lists) or plain text only?
 - Should the campaign detail show a combined activity feed (notes + roster changes)?
 - What happens to a shared campaign when the owning GM deletes their account?
 - Does the roll history cap (500 rolls, [PRD-006](prd-006-dice.md)) apply per campaign or across all rolls?
