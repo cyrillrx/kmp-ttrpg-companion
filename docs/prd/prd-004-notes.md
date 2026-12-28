@@ -69,7 +69,7 @@ The Notes module also serves as the foundation for the Generators module ([PRD-0
 
 Tags are the only way to type or group a note: there is no fixed note type next to them, and no named list of notes. A kind of note would become a type of its own only once it needs a behavior a tag cannot give (dedicated fields, a dedicated layout).
 
-Tags replace lists because a note is content the user writes: it can carry its own tags, so it knows what it belongs to. A list, where only the list knows its entries, fits the content the user does not control, such as the compendium entries gathered in user collections ([ADR-004](../adr/adr-004-user-collection.md)).
+Tags describe what a note is. A named list is an object of its own, with a purpose and a life of its own (attached to a character, exported, shared), like a user collection ([ADR-004](../adr/adr-004-user-collection.md)). Notes need the first; the campaign already covers grouping them for a purpose.
 
 ### Phase 3: Campaign integration
 
