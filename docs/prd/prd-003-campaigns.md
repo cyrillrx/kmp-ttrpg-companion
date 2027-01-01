@@ -63,7 +63,7 @@ A campaign is not only the GM's: a player can create one, as a Player, to keep t
 
 Notes are defined as standalone entities in [PRD-004: Notes](prd-004-notes.md). They do not wait for the campaign MVP: they attach to a minimal campaign, which ships with the Notes module (its Phase 3). Phase 1 extends this campaign; it does not replace it.
 
-- [ ] Create, rename, and delete a campaign holding only a name. Any user can create one and chooses their role in it: GM, or Player to keep their character and notes on a campaign someone else runs. The creator is the campaign's owner either way. Offline, the role only decides the default visibility of its creator's notes and which ones they can give (see Online); the rest of it takes effect once the campaign is shared online.
+- [ ] Create, rename, and delete a campaign holding a name and its creator's role. Any user can create one and chooses their role in it: GM, or Player to keep their character and notes on a campaign someone else runs. The creator is the campaign's owner either way. Offline, the role only decides the default visibility of its creator's notes and which ones they can give (see Online); the rest of it takes effect once the campaign is shared online.
 - [ ] List all campaigns owned by the user.
 - [ ] Attach/detach an existing note to a campaign. A GM-only note becomes private when attached to a campaign where its author is not GM, as on a merge (see Online).
 - [ ] Give a note its visibility in the note editor, the same offline and online (see Online); it takes effect once the note's campaign is shared.
@@ -102,7 +102,7 @@ Campaign roles and their permissions:
 | **Player** | Chose Player when creating the campaign, invited as Player, or demoted from GM by a GM or the owner | Read-only access to open content; can create and edit own PC sheet(s), open notes, and private notes           |
 
 - [ ] Any user can create a campaign, as its GM or as a Player, and is its **owner**, whatever their role. Only the owner can delete the campaign, and nobody can remove the owner. The owner's role changes like any member's, and the owner can promote or demote anyone, themselves included, so a campaign never stays without a GM.
-- [ ] GMs, and the owner whatever their role, can invite users as Players or GMs by sharing an invitation, as a link or its QR code. An invitation is single-use: it admits one person, with the role it carries, and stays valid for 7 days. A player who created the campaign invites the actual GM this way.
+- [ ] GMs, and the owner whatever their role, can invite users as Players or GMs by sharing an invitation, as a link or its QR code. An invitation is single-use: it admits one person, with the role it carries, and stays valid for 7 days. A player who created the campaign invites the actual GM this way; that GM never owns it, since ownership cannot be handed over yet. The GM who creates the campaign and lets the player merge theirs into it (see Notes) avoids that cost.
 - [ ] Whoever can invite can revoke an invitation before it is used.
 - [ ] These invitation rules are shared with family-planner, the author's other app ([PRD-001](https://github.com/cyrillrx/family-planner/blob/main/docs/prd/prd-001-group-and-synchronization.md)). Each app keeps its own roles. A change to these rules is decided for both apps, or the PRD of the app that departs from them says so.
 - [ ] GMs, and the owner whatever their role, can promote any Player to GM, or demote a GM back to Player.
@@ -113,12 +113,12 @@ Campaign roles and their permissions:
 
 **Notes**
 - [ ] A note has a visibility, a field of the note editor that its author sets, offline as well. A note created from a campaign defaults to its author's role there: **GM only** for a GM, so a prepared twist does not leak, and **Open** for a Player. A note created in the personal library is **Private**, and stays so once attached until its author opens it:
-  - **Open**: every member sees and edits it.
+  - **Open**: every member sees and edits its content; only its author detaches or deletes it.
   - **GM only**: GMs see and edit it. Only an author who is GM in the note's campaign can choose it: a Player would lose access to their own note.
   - **Private**: only its author sees and edits it.
-- [ ] Only its author changes the visibility of a note, and any GM can open a GM-only note to every member: no change of visibility hides a note from its author. Access still follows the role, not the authorship, so changing a member's role is enough to change what they see: a GM demoted to Player loses the GM-only notes, even those they wrote.
+- [ ] Only its author changes the visibility of a note; any GM can also switch a note written by a GM between GM only and Open, so an opening made by mistake can be undone. No change of visibility hides a note from its author. Access still follows the role, not the authorship, so changing a member's role is enough to change what they see: a GM demoted to Player loses the GM-only notes, even those they wrote.
 - [ ] A note that is not attached to the campaign stays private to its author, whatever its visibility.
-- [ ] When a member leaves or is revoked, the notes they attached stay in the campaign and keep their visibility.
+- [ ] When a member leaves or is revoked, each note they attached splits in two: the campaign keeps its copy, with its visibility, and the author keeps theirs in their personal library. A private note leaves with its author and does not stay in the campaign.
 - [ ] Members who can edit the same note do so without real-time collaborative editing (see Out of Scope): two edits made on different devices conflict, and their resolution must lose neither ([PRD-000](prd-000-vision.md), data safety).
 - [ ] When a user joins an online campaign, they choose which of the campaigns they created on their own to merge into it, or none. The notes of the merged campaign move to the joined campaign and keep their visibility, except that a GM-only note becomes private when its author joins as a Player; the campaign they created stays, with everything else it holds. The merge exposes the open notes to the table, which can also edit them: making one private later hides it again, but whoever could see it has already seen it. The merge is one-way: the notes do not go back to the campaign they came from, which keeps the rule simple.
 

@@ -23,11 +23,11 @@ Managing a TTRPG session involves juggling a large amount of information: spell 
 
 Roles are **not fixed account types**: they are **per-campaign roles** determined by how a user relates to a specific campaign. The same user can be a GM in one campaign and a Player in another.
 
-| Role        | Abbreviation | How it is assigned                                                                                                             |
-|-------------|--------------|--------------------------------------------------------------------------------------------------------------------------------|
-| Game Master | GM           | Assigned when a user **creates** the campaign as its GM, is **invited as a GM**, or is **promoted** by a GM or the owner.      |
+| Role        | Abbreviation | How it is assigned |
+|-------------|--------------|---|
+| Game Master | GM           | Assigned when a user **creates** the campaign as its GM, is **invited as a GM**, or is **promoted** by a GM or the owner. |
 | Player      | P            | Assigned when a user **creates** the campaign as a player, is **invited as a player**, or is **demoted** by a GM or the owner. |
-| User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone.                                 |
+| User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone. |
 
 The **owner** is the user who created the campaign, whatever their role: only the owner can delete it, and nobody can remove them. Whatever their role, the owner also edits its settings and roster, invites, promotes, demotes and revokes members.
 
@@ -50,7 +50,7 @@ The **owner** is the user who created the campaign, whatever their role: only th
 | Share own character into the campaign's roster       | n/a          | ✅         | ✅         |
 | Create and edit open notes                           | n/a          | ✅         | ✅         |
 | Keep a private note within a campaign                | n/a          | ✅         | ✅         |
-| See and edit GM-only notes, folders and items        | n/a          | ✅         | ✗          |
+| See and edit GM-only notes, folders and resources    | n/a          | ✅         | ✗          |
 | Read open campaign content (notes, roster)           | n/a          | ✅         | ✅         |
 | Invite players or GMs                                | n/a          | ✅         | Owner only |
 | Promote / demote members                             | n/a          | ✅         | Owner only |

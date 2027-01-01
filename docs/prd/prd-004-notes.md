@@ -10,7 +10,7 @@ The Notes module allows users to create, browse, search, and manage free-form pe
 
 Beyond session notes, it is meant to hold a campaign's knowledge base: the people, places and clues of an investigation, whether the user is the GM or a player writing down what the party has understood. Free tags sort the notes, and references between notes connect them.
 
-Notes do not wait for the full Campaign module, which waits for the character sheets: they attach to a minimal campaign, holding only a name, which [PRD-003: Campaigns](prd-003-campaigns.md) extends later.
+Notes do not wait for the full Campaign module, which waits for the character sheets: they attach to a minimal campaign, holding a name and its creator's role, which [PRD-003: Campaigns](prd-003-campaigns.md) extends later.
 
 The Notes module also serves as the foundation for the Generators module ([PRD-005](prd-005-generators.md)): generated content (NPCs, names, plants, etc.) is saved as notes and managed through the same pattern.
 
@@ -73,7 +73,7 @@ Tags describe what a note is. A named list is an object of its own, with a purpo
 
 ### Phase 3: Campaign integration
 
-The minimal campaign, and attaching notes to it, are specified in [PRD-003](prd-003-campaigns.md) (Phase 0) and ship with this phase. The note list adds:
+The minimal campaign, attaching notes to it, and the visibility field of the note editor are specified in [PRD-003](prd-003-campaigns.md) (Phase 0) and ship with this phase. The note list adds:
 
 - [ ] Filter the note list by campaign.
 
@@ -83,7 +83,7 @@ The minimal campaign, and attaching notes to it, are specified in [PRD-003](prd-
 - [ ] Renaming a note keeps every reference to it working, and shows the new title.
 - [ ] A note shows the notes that reference it (backlinks).
 - [ ] Reference the other entities (a monster, a character sheet, a spell, an item, etc.), each once its type is available locally; references to synced or shared entities follow the online features.
-- [ ] **Visibility consistency**, once secret entities exist (PRD-003, online): a reference to a secret or restricted entity must respect that entity's access rules; users who cannot access the entity should not be able to navigate to it or infer its content from the reference.
+- [ ] **Visibility consistency**, once GM-only and private content exists (PRD-003, online): a reference to a GM-only or private entity must respect that entity's access rules; users who cannot access the entity should not be able to navigate to it or infer its content from the reference.
 
 ## Non-Functional Requirements
 
