@@ -115,7 +115,6 @@ For detailed feature specifications, see the [PRDs](prd/).
 - [ ] Share character sheets with campaign members - [PRD-002](prd/prd-002-character-sheet.md)
 - [ ] GM assigns items to a player's inventory - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Visibility of notes (open, GM only, private), then of resources and Secret folders - [PRD-003](prd/prd-003-campaigns.md)
-- [ ] Share notes between the players of a campaign - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Share custom compendium entries within a group of players - PRD to write; reopens the served compendium question ([PRD-000](prd/prd-000-vision.md))
 
 ## Standalone Features
