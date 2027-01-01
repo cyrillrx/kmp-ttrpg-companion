@@ -95,7 +95,7 @@ The minimal campaign, and attaching notes to it, are specified in [PRD-003](prd-
 
 - A rich text editor (formatting toolbar, WYSIWYG): costly to build on every platform, while the app already renders Markdown; the body is typed as Markdown.
 - A fixed list of note types, and named lists of notes (see Phase 2).
-- A state per clue (revealed or not, resolved or not): tags cover it for now; a dedicated visibility comes with secret content ([PRD-003](prd-003-campaigns.md)).
+- A resolved state per clue: tags cover it for now. Whether a clue is revealed is the note's visibility ([PRD-003](prd-003-campaigns.md), Phase 0).
 - Showing a referenced note's content inline: a link keeps the note short to read, and the referenced note is one tap away.
 - A graph view of the references: backlinks come first.
 - Sharing notes directly between users outside of a campaign context; sharing notes between the players of a campaign is decided in [PRD-003](prd-003-campaigns.md).
