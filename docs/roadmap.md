@@ -72,7 +72,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 - [ ] Create, list and edit notes, with a Markdown body
 - [ ] Tag notes with free tags, some of them suggested, and filter by tag
-- [ ] Create minimal campaigns (a name) and attach notes to them
+- [ ] Create minimal campaigns (a name, the creator's role) and attach notes to them, each note with a visibility field
 - [ ] Reference a note from another, with backlinks
 - [ ] Reference the other entities (characters, creatures, spells, items) from a note
 
@@ -114,7 +114,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 - [ ] Share campaigns with other users - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Share character sheets with campaign members - [PRD-002](prd/prd-002-character-sheet.md)
 - [ ] GM assigns items to a player's inventory - [PRD-003](prd/prd-003-campaigns.md)
-- [ ] Visibility of notes (open, GM only, private), then of resources and Secret folders - [PRD-003](prd/prd-003-campaigns.md)
+- [ ] Apply the visibility of notes (open, GM only, private) once their campaign is shared, then of resources and Secret folders - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Share custom compendium entries within a group of players - PRD to write; reopens the served compendium question ([PRD-000](prd/prd-000-vision.md))
 
 ## Standalone Features
