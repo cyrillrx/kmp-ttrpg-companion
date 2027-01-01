@@ -1,8 +1,8 @@
 # PRD-002: Character Sheet
 
 **Status**: Draft  
-**Version**: 0.5  
-**Last updated**: 2026-11-14
+**Version**: 0.6  
+**Last updated**: 2027-01-01
 
 ## Overview
 
@@ -31,7 +31,7 @@ At this stage, character sheets live in the user's personal library and are inde
 
 | As a… | I want to…                                         | So that…                             |
 |-------|----------------------------------------------------|--------------------------------------|
-| GM    | Attach a character sheet to a campaign I own       | My campaign has a full roster        |
+| User  | Attach a character sheet to a campaign I own       | My campaign has a full roster        |
 | User  | View character sheets shared with me in a campaign | I can see relevant party or NPC info |
 
 ## Functional Requirements

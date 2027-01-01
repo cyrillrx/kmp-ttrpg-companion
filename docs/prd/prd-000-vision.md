@@ -29,7 +29,7 @@ Roles are **not fixed account types**: they are **per-campaign roles** determine
 | Player      | P            | Assigned when a user **creates** the campaign as a player, is **invited as a player**, or is **demoted** by a GM. |
 | User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone.                    |
 
-The **owner** is the user who created the campaign, whatever their role: only the owner can delete it, and nobody can remove them.
+The **owner** is the user who created the campaign, whatever their role: only the owner can delete it, and nobody can remove them. Whatever their role, the owner also edits its settings and roster, invites and revokes members.
 
 ### Campaign Role Assignment
 
@@ -46,14 +46,14 @@ The **owner** is the user who created the campaign, whatever their role: only th
 | Read public reference data (spells, items, monsters) | ✅           | ✅         | ✅         |
 | Create/edit own character sheets (personal library)  | ✅           | ✅         | ✅         |
 | Create a campaign                                    | ✅           | ✅         | ✅         |
-| Edit campaign settings and roster                    | n/a          | ✅         | ✗          |
+| Edit campaign settings and roster                    | n/a          | ✅         | Owner only |
 | Create and edit open notes                           | n/a          | ✅         | ✅         |
 | Keep a private note within a campaign                | n/a          | ✅         | ✅         |
 | See and edit GM-only notes, folders and items        | n/a          | ✅         | ✗          |
 | Read open campaign content (notes, roster)           | n/a          | ✅         | ✅         |
 | Invite players or GMs                                | n/a          | ✅         | Owner only |
-| Promote / demote members (except the owner)          | n/a          | ✅         | ✗          |
-| Revoke a member's access (except the owner)          | n/a          | ✅         | ✗          |
+| Promote / demote members                             | n/a          | ✅         | ✗          |
+| Revoke a member's access (except the owner)          | n/a          | ✅         | Owner only |
 | Edit own PC sheet within a campaign                  | n/a          | ✅         | ✅         |
 | Edit other characters' sheets within a campaign      | n/a          | ✅         | ✗          |
 | Delete the campaign                                  | n/a          | Owner only | Owner only |
