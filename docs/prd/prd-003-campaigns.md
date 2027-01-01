@@ -2,7 +2,7 @@
 
 **Status**: Draft  
 **Version**: 0.4  
-**Last updated**: 2026-12-26
+**Last updated**: 2027-01-01
 
 ## Overview
 
@@ -44,7 +44,7 @@ A campaign is not only the GM's: a player can create one to keep their own notes
 
 Notes are defined as standalone entities in [PRD-004: Notes](prd-004-notes.md). They do not wait for the campaign MVP: they attach to a minimal campaign, which ships with the Notes module (its Phase 3). Phase 1 extends this campaign; it does not replace it.
 
-- [ ] Create, rename, and delete a campaign holding only a name and a stable id. Any user can create one, GM or player.
+- [ ] Create, rename, and delete a campaign holding only a name. Any user can create one, GM or player, and is its GM (owner), as in every campaign.
 - [ ] List all campaigns owned by the user.
 - [ ] Attach/detach an existing note to a campaign.
 - [ ] List all notes attached to the campaign, sorted by last modified date.
@@ -78,12 +78,13 @@ Campaign roles and their permissions:
 
 | Role           | How assigned                                                            | Access                                                                                           |
 |----------------|-------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| **GM** (owner) | Creates the campaign                                                    | Full access: edit campaign, notes, roster, secret folders, manage all members                    |
+| **GM** (owner) | Creates the campaign, or accepts a GM invitation                        | Full access: edit campaign, notes, roster, secret folders, manage all members                    |
 | **Co-GM**      | Invited directly as co-GM, or promoted from Player by the GM or a co-GM | Same access as GM, except cannot delete the campaign or remove the owner                         |
 | **Player**     | Invited by the GM or a co-GM                                            | Read-only access to visible content; can create and edit own PC sheet(s), and the players' notes |
 
 - Any user can create a campaign; the creator is automatically the **GM** (owner).
 - The GM and co-GMs can invite users as Players or co-GMs by sharing an invitation, as a link or its QR code. An invitation is single-use: it admits one person, with the role it carries, and stays valid for 7 days.
+- The owner can also share a GM invitation, which hands the ownership over: whoever accepts it becomes the GM (owner), and the previous owner becomes a Player. A player who created the campaign to keep their notes invites the actual GM this way; the notes they attached become the players' notes.
 - Whoever can invite can revoke an invitation before it is used.
 - These invitation rules are shared with family-planner, the author's other app ([PRD-001](https://github.com/cyrillrx/family-planner/blob/main/docs/prd/prd-001-group-and-synchronization.md)). Each app keeps its own roles. A change to these rules is decided for both apps, or the PRD of the app that departs from them says so.
 - The GM and co-GMs can promote any Player to co-GM, or demote a co-GM back to Player.
@@ -94,13 +95,14 @@ Campaign roles and their permissions:
 - A note attached to the campaign by a Player is visible to, and editable by, every Player and the GM side (the GM and co-GMs).
 - A note attached to the campaign by the GM side is visible to the GM side only.
 - A note that is not attached to the campaign stays private to its author.
-- When a player joins an online campaign, the notes attached to the campaign they created on their own move to the joined campaign, and become visible to its members under the rules above.
+- Every Player and the GM side can edit the same note, without real-time collaborative editing (see Out of Scope): two edits made on different devices conflict, and their resolution must lose neither ([PRD-000](prd-000-vision.md), data safety).
+- When a user joins an online campaign, with whatever role their invitation carries, they choose which of the campaigns they created on their own to merge into it, or none. The notes of the merged campaign move to the joined campaign as notes attached by that member, under the rules above, and the emptied campaign is deleted. The merge exposes those notes to the table: detaching one later makes it private again, but whoever could see it has already seen it.
 
 **Secret Folders (Future)**
 - Notes and resources can be organized into folders with a visibility setting: **Secret** (GM and co-GMs only) or **Visible** (all campaign members).
 - The GM can toggle the visibility of any folder or item at any time.
 - Secret content is completely hidden from Players — they cannot see its existence.
-- By default, newly created notes and resources are **Secret**.
+- By default, notes and resources newly created by the GM side are **Secret**. A note attached by a Player stays visible to every member, as before Secret Folders.
 
 **Item Assignment (Future)**
 - The GM can assign an item from the Item catalog (or a custom item) directly to a Player's inventory, through the collections attached to the character ([PRD-002](prd-002-character-sheet.md), PRD to write). A custom item depends on sharing custom entries with other players; until then, only compendium items can be assigned. Mundane equipment follows the open question of PRD-002, and currency is out of scope for assignment.
@@ -131,3 +133,4 @@ Campaign roles and their permissions:
 - Should the campaign detail show a combined activity feed (notes + roster changes)?
 - What happens to a shared campaign when the owning GM deletes their account?
 - Does the roll history cap (500 rolls, [PRD-006](prd-006-dice.md)) apply per campaign or across all rolls?
+- Should notes support rich text formatting (markdown, bold, lists) or plain text only? **Settled** in [PRD-004](prd-004-notes.md) v0.3: a Markdown body, typed as plain text.

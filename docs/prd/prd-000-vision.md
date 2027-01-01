@@ -1,8 +1,8 @@
 # PRD-000: Vision & Foundation
 
 **Status**: Draft  
-**Version**: 0.3  
-**Last updated**: 2026-11-17
+**Version**: 0.4  
+**Last updated**: 2027-01-01
 
 ## Overview
 
@@ -26,7 +26,7 @@ Roles are **not fixed account types** — they are **per-campaign roles** determ
 
 | Role        | Abbreviation | How it is assigned                                                                             |
 |-------------|--------------|------------------------------------------------------------------------------------------------|
-| Game Master | GM           | Automatically assigned to the user who **creates** the campaign.                               |
+| Game Master | GM           | Assigned to the user who **creates** the campaign or **accepts a GM invitation**.              |
 | Co-GM       | Co-GM        | Assigned when a user is **invited as a co-GM** or **promoted** by the GM or a co-GM.           |
 | Player      | P            | Assigned when a user **joins a campaign by invitation**.                                       |
 | User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone. |
@@ -36,26 +36,29 @@ Roles are **not fixed account types** — they are **per-campaign roles** determ
 | Situation                                                  | Role in that campaign                                                     |
 |------------------------------------------------------------|---------------------------------------------------------------------------|
 | User creates a campaign                                    | GM / owner (full access)                                                  |
+| User accepts a GM invitation                               | GM / owner; the previous owner becomes a Player                           |
 | User is invited as co-GM, or promoted by the GM or a co-GM | Co-GM (same as GM, except cannot delete the campaign or remove the owner) |
-| User is invited as a player                                | Player (read-only, except own PC sheets)                                  |
+| User is invited as a player                                | Player (read-only, except own PC sheets and the players' notes)           |
 
 ### Access Matrix
 
-| Action                                               | Any User (U) | GM (owner) | Co-GM | Player |
-|------------------------------------------------------|--------------|------------|-------|--------|
-| Read public reference data (spells, items, monsters) | ✅           | ✅         | ✅    | ✅     |
-| Create/edit own character sheets (personal library)  | ✅           | ✅         | ✅    | ✅     |
-| Create a campaign                                    | ✅           | ✅         | ✅    | ✅     |
-| Edit campaign content (notes, roster, settings)      | n/a          | ✅         | ✅    | ✗      |
-| View secret folders and items                        | n/a          | ✅         | ✅    | ✗      |
-| Read visible campaign content (notes, roster)        | n/a          | ✅         | ✅    | ✅     |
-| Invite players or co-GMs                             | n/a          | ✅         | ✅    | ✗      |
-| Promote / demote members                             | n/a          | ✅         | ✅    | ✗      |
-| Revoke a member's access (except the owner)          | n/a          | ✅         | ✅    | ✗      |
-| Edit own PC sheet within a campaign                  | n/a          | ✅         | ✅    | ✅     |
-| Edit other characters' sheets within a campaign      | n/a          | ✅         | ✅    | ✗      |
-| Delete the campaign                                  | n/a          | ✅         | ✗     | ✗      |
-| Remove the GM (owner) from the campaign              | n/a          | ✗          | ✗     | ✗      |
+| Action                                                  | Any User (U) | GM (owner) | Co-GM | Player |
+|---------------------------------------------------------|--------------|------------|-------|--------|
+| Read public reference data (spells, items, monsters)    | ✅           | ✅         | ✅    | ✅     |
+| Create/edit own character sheets (personal library)     | ✅           | ✅         | ✅    | ✅     |
+| Create a campaign                                       | ✅           | ✅         | ✅    | ✅     |
+| Edit campaign content (roster, settings, GM-side notes) | n/a          | ✅         | ✅    | ✗      |
+| Create and edit the players' notes                      | n/a          | ✅         | ✅    | ✅     |
+| View secret folders and items                           | n/a          | ✅         | ✅    | ✗      |
+| Read visible campaign content (notes, roster)           | n/a          | ✅         | ✅    | ✅     |
+| Invite players or co-GMs                                | n/a          | ✅         | ✅    | ✗      |
+| Hand the ownership over with a GM invitation            | n/a          | ✅         | ✗     | ✗      |
+| Promote / demote members                                | n/a          | ✅         | ✅    | ✗      |
+| Revoke a member's access (except the owner)             | n/a          | ✅         | ✅    | ✗      |
+| Edit own PC sheet within a campaign                     | n/a          | ✅         | ✅    | ✅     |
+| Edit other characters' sheets within a campaign         | n/a          | ✅         | ✅    | ✗      |
+| Delete the campaign                                     | n/a          | ✅         | ✗     | ✗      |
+| Remove the GM (owner) from the campaign                 | n/a          | ✗          | ✗     | ✗      |
 
 ## Connectivity Phases
 
