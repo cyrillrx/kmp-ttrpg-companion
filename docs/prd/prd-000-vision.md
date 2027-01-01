@@ -6,8 +6,7 @@
 
 ## Overview
 
-TTRPG Companion is a cross-platform mobile and desktop application designed to support tabletop role-playing game sessions.
-It targets both Game Masters (GMs) and players, providing tools to manage campaigns, characters, rules references, and in-session utilities, all in one place.
+TTRPG Companion is a cross-platform mobile and desktop application designed to support tabletop role-playing game sessions. It targets both Game Masters (GMs) and players, providing tools to manage campaigns, characters, rules references, and in-session utilities, all in one place.
 
 ## Problem Statement
 
@@ -24,41 +23,41 @@ Managing a TTRPG session involves juggling a large amount of information: spell 
 
 Roles are **not fixed account types**: they are **per-campaign roles** determined by how a user relates to a specific campaign. The same user can be a GM in one campaign and a Player in another.
 
-| Role        | Abbreviation | How it is assigned                                                                                                  |
-|-------------|--------------|---------------------------------------------------------------------------------------------------------------------|
-| Game Master | GM           | Assigned to the user who **creates** the campaign or **accepts a GM invitation**.                                   |
-| Co-GM       | Co-GM        | Assigned when a user is **invited as a co-GM** or **promoted** by the GM or a co-GM.                                |
-| Player      | P            | Assigned when a user **joins a campaign by invitation**, or to the previous owner once a GM invitation is accepted. |
-| User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone.                      |
+| Role        | Abbreviation | How it is assigned                                                                                                |
+|-------------|--------------|-------------------------------------------------------------------------------------------------------------------|
+| Game Master | GM           | Assigned when a user **creates** the campaign as its GM, is **invited as a GM**, or is **promoted** by a GM.      |
+| Player      | P            | Assigned when a user **creates** the campaign as a player, is **invited as a player**, or is **demoted** by a GM. |
+| User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone.                    |
+
+The **owner** is the user who created the campaign, whatever their role: only the owner can delete it, and nobody can remove them.
 
 ### Campaign Role Assignment
 
-| Situation                                                  | Role in that campaign                                                     |
-|------------------------------------------------------------|---------------------------------------------------------------------------|
-| User creates a campaign                                    | GM / owner (full access)                                                  |
-| User accepts a GM invitation                               | GM / owner; the previous owner becomes a Player                           |
-| User is invited as co-GM, or promoted by the GM or a co-GM | Co-GM (same as GM, except cannot delete the campaign or remove the owner) |
-| User is invited as a player                                | Player (read-only, except own PC sheets and the players' notes)           |
+| Situation                                       | Role in that campaign                                                   |
+|-------------------------------------------------|-------------------------------------------------------------------------|
+| User creates a campaign                         | GM or Player, as they choose; owner either way                          |
+| User is invited as a GM, or promoted by a GM    | GM (full access)                                                        |
+| User is invited as a player, or demoted by a GM | Player (read-only, except own PC sheets, open notes, and private notes) |
 
 ### Access Matrix
 
-| Action                                                  | Any User (U) | GM (owner) | Co-GM | Player |
-|---------------------------------------------------------|--------------|------------|-------|--------|
-| Read public reference data (spells, items, monsters)    | ✅           | ✅         | ✅    | ✅     |
-| Create/edit own character sheets (personal library)     | ✅           | ✅         | ✅    | ✅     |
-| Create a campaign                                       | ✅           | ✅         | ✅    | ✅     |
-| Edit campaign content (roster, settings, GM-side notes) | n/a          | ✅         | ✅    | ✗      |
-| Create and edit the players' notes                      | n/a          | ✅         | ✅    | ✅     |
-| View secret folders and items                           | n/a          | ✅         | ✅    | ✗      |
-| Read visible campaign content (notes, roster)           | n/a          | ✅         | ✅    | ✅     |
-| Invite players or co-GMs                                | n/a          | ✅         | ✅    | ✗      |
-| Hand the ownership over with a GM invitation            | n/a          | ✅         | ✗     | ✗      |
-| Promote / demote members                                | n/a          | ✅         | ✅    | ✗      |
-| Revoke a member's access (except the owner)             | n/a          | ✅         | ✅    | ✗      |
-| Edit own PC sheet within a campaign                     | n/a          | ✅         | ✅    | ✅     |
-| Edit other characters' sheets within a campaign         | n/a          | ✅         | ✅    | ✗      |
-| Delete the campaign                                     | n/a          | ✅         | ✗     | ✗      |
-| Remove the GM (owner) from the campaign                 | n/a          | ✗          | ✗     | ✗      |
+| Action                                               | Any User (U) | GM         | Player     |
+|------------------------------------------------------|--------------|------------|------------|
+| Read public reference data (spells, items, monsters) | ✅           | ✅         | ✅         |
+| Create/edit own character sheets (personal library)  | ✅           | ✅         | ✅         |
+| Create a campaign                                    | ✅           | ✅         | ✅         |
+| Edit campaign settings and roster                    | n/a          | ✅         | ✗          |
+| Create and edit open notes                           | n/a          | ✅         | ✅         |
+| Keep a private note within a campaign                | n/a          | ✅         | ✅         |
+| See and edit GM-only notes, folders and items        | n/a          | ✅         | ✗          |
+| Read open campaign content (notes, roster)           | n/a          | ✅         | ✅         |
+| Invite players or GMs                                | n/a          | ✅         | Owner only |
+| Promote / demote members (except the owner)          | n/a          | ✅         | ✗          |
+| Revoke a member's access (except the owner)          | n/a          | ✅         | ✗          |
+| Edit own PC sheet within a campaign                  | n/a          | ✅         | ✅         |
+| Edit other characters' sheets within a campaign      | n/a          | ✅         | ✗          |
+| Delete the campaign                                  | n/a          | Owner only | Owner only |
+| Remove the owner from the campaign                   | n/a          | ✗          | ✗          |
 
 ## Connectivity Phases
 
@@ -74,7 +73,7 @@ The application is designed to be rolled out in two phases of increasing connect
 - Not tied to a point of the functional roadmap: an online feature lands, where it has one, once its local counterpart exists.
 - User authentication (registration and login).
 - Data synchronization across devices.
-- Campaign sharing and access management (GM, co-GM, player).
+- Campaign sharing and access management (GM, player, owner).
 - Role management within a shared campaign.
 
 ## Supported Game Systems
