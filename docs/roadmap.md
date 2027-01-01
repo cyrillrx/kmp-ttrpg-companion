@@ -68,7 +68,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 > Gather the characters (PCs and NPCs) and creatures of a campaign in one place. - [PRD-003](prd/prd-003-campaigns.md)
 
-*Requires: Character Sheets, collections attached to the character included, so this phase also waits for the collection export*
+*Requires: Character Sheets, collections attached to the character included, so this phase also waits for the collection export; and the minimal campaign of Phase 7, which this phase extends*
 
 - [ ] Give the campaign created with the notes (Phase 7) a description and a game system
 - [ ] Attach characters (PCs and NPCs) to a campaign
