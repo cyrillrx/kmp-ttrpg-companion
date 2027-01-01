@@ -7,7 +7,7 @@
 ## Overview
 
 TTRPG Companion is a cross-platform mobile and desktop application designed to support tabletop role-playing game sessions.
-It targets both Game Masters (GMs) and players, providing tools to manage campaigns, characters, rules references, and in-session utilities — all in one place.
+It targets both Game Masters (GMs) and players, providing tools to manage campaigns, characters, rules references, and in-session utilities, all in one place.
 
 ## Problem Statement
 
@@ -22,7 +22,7 @@ Managing a TTRPG session involves juggling a large amount of information: spell 
 
 ## User Roles
 
-Roles are **not fixed account types** — they are **per-campaign roles** determined by how a user relates to a specific campaign. The same user can be a GM in one campaign and a Player in another.
+Roles are **not fixed account types**: they are **per-campaign roles** determined by how a user relates to a specific campaign. The same user can be a GM in one campaign and a Player in another.
 
 | Role        | Abbreviation | How it is assigned                                                                                                  |
 |-------------|--------------|---------------------------------------------------------------------------------------------------------------------|
@@ -64,7 +64,7 @@ Roles are **not fixed account types** — they are **per-campaign roles** determ
 
 The application is designed to be rolled out in two phases of increasing connectivity:
 
-### Phase 1 — Offline / Local
+### Phase 1: Offline / Local
 - All data is stored locally on the device.
 - A pre-loaded seed database provides reference content (spells, items, monsters).
 - Users can create and manage their own content locally.
