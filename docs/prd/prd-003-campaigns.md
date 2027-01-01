@@ -6,7 +6,7 @@
 
 ## Overview
 
-The Campaign module allows a GM to create and manage a campaign, attach resources (characters, monsters, notes), and — when online — share the campaign with players with granular access control.
+The Campaign module allows a GM to create and manage a campaign, attach resources (characters, monsters, notes), and (when online) share the campaign with players with granular access control.
 
 A campaign is not only the GM's: a player can create one to keep their own notes on a campaign they play in, such as what the party has understood of an investigation.
 
@@ -50,7 +50,7 @@ Notes are defined as standalone entities in [PRD-004: Notes](prd-004-notes.md). 
 - [ ] List all notes attached to the campaign, sorted by last modified date.
 - [ ] Notes remain in the user's personal library even when detached from a campaign, or when the campaign is deleted.
 
-### Phase 1 — MVP (Offline)
+### Phase 1: MVP (Offline)
 
 Character sheets come first, including their attached collections; the campaign MVP starts once they are complete.
 
@@ -101,7 +101,7 @@ Campaign roles and their permissions:
 **Secret Folders (Future)**
 - Notes and resources can be organized into folders with a visibility setting: **Secret** (GM and co-GMs only) or **Visible** (all campaign members).
 - The GM can toggle the visibility of any folder or item at any time.
-- Secret content is completely hidden from Players — they cannot see its existence.
+- Secret content is completely hidden from Players: they cannot see its existence.
 - By default, notes and resources newly created by the GM side are **Secret**. A note attached by a Player stays visible to every member, as before Secret Folders.
 
 **Item Assignment (Future)**
