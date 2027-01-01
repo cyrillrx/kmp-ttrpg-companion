@@ -78,10 +78,10 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 > Create and manage system-agnostic notes, then connect them to campaigns and other entities. - [PRD-004](prd/prd-004-notes.md)
 
-*Independent of Phase 6: notes attach to a minimal campaign (a name and an id), which Phase 6 extends*
+*Independent of Phase 6: notes attach to a minimal campaign (a name), which Phase 6 extends*
 
 - [ ] Create, list and edit notes, with a Markdown body
-- [ ] Tag notes with free tags (suggested: Person, Place, Clue, Session) and filter by tag
+- [ ] Tag notes with free tags, some of them suggested, and filter by tag
 - [ ] Create minimal campaigns (a name) and attach notes to them
 - [ ] Reference a note from another, with backlinks
 - [ ] Reference the other entities (characters, creatures, spells, items) from a note
