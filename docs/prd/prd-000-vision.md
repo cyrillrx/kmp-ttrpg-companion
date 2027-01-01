@@ -24,12 +24,12 @@ Managing a TTRPG session involves juggling a large amount of information: spell 
 
 Roles are **not fixed account types** — they are **per-campaign roles** determined by how a user relates to a specific campaign. The same user can be a GM in one campaign and a Player in another.
 
-| Role        | Abbreviation | How it is assigned                                                                             |
-|-------------|--------------|------------------------------------------------------------------------------------------------|
-| Game Master | GM           | Assigned to the user who **creates** the campaign or **accepts a GM invitation**.              |
-| Co-GM       | Co-GM        | Assigned when a user is **invited as a co-GM** or **promoted** by the GM or a co-GM.           |
-| Player      | P            | Assigned when a user **joins a campaign by invitation**.                                       |
-| User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone. |
+| Role        | Abbreviation | How it is assigned                                                                                                  |
+|-------------|--------------|---------------------------------------------------------------------------------------------------------------------|
+| Game Master | GM           | Assigned to the user who **creates** the campaign or **accepts a GM invitation**.                                   |
+| Co-GM       | Co-GM        | Assigned when a user is **invited as a co-GM** or **promoted** by the GM or a co-GM.                                |
+| Player      | P            | Assigned when a user **joins a campaign by invitation**, or to the previous owner once a GM invitation is accepted. |
+| User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone.                      |
 
 ### Campaign Role Assignment
 

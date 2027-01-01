@@ -31,7 +31,7 @@ A campaign is not only the GM's: a player can create one to keep their own notes
 | GM     | Give an item to a player by adding it to their inventory _(Future)_    | I can reward loot without requiring manual entry on the player's side |
 | User   | Create a campaign by giving it a name _(Phase 0)_                      | I can attach my notes to it before the rest of the module exists      |
 | User   | Attach notes to a campaign _(Phase 0)_                                 | I can track what happened in previous sessions                        |
-| Player | Keep my own notes on a campaign I play in _(Phase 0)_                  | I can track what my character has understood                          |
+| User   | Keep my own notes on a campaign I play in _(Phase 0)_                  | I can track what my character has understood                          |
 | GM     | Mark a note or resource as Secret _(Future)_                           | Players cannot see it until I choose to reveal it                     |
 | GM     | Organize notes and resources into folders _(Future)_                   | I can separate secret GM content from player-facing content           |
 | GM     | Reveal a secret note or resource to players _(Future)_                 | I can progressively share information as the story unfolds            |
@@ -72,7 +72,7 @@ This phase is online: like every online feature, it lands once its local counter
 
 **Sharing & Access Control**
 
-Every GM right below also applies to co-GMs unless stated otherwise. Two costs follow from these rules: a forwarded invitation admits whoever uses it first, with its role, instead of the person it was meant for; that person notices when it no longer works, but nobody is told when someone joins yet, so the GM spots an intruder only by checking the member list; and a co-GM can demote or revoke another co-GM, including one the owner promoted. Together, a forwarded co-GM invitation hands a stranger the GM's rights, short of deleting the campaign or removing the owner; this risk is accepted for a table of people who know each other (see Out of Scope).
+Every GM right below also applies to co-GMs unless stated otherwise. Two costs follow from these rules: a forwarded invitation admits whoever uses it first, with its role, instead of the person it was meant for; that person notices when it no longer works, but nobody is told when someone joins yet, so the GM spots an intruder only by checking the member list; and a co-GM can demote or revoke another co-GM, including one the owner promoted. Together, a forwarded co-GM invitation hands a stranger the GM's rights, short of deleting the campaign or removing the owner; this risk is accepted for a table of people who know each other (see Out of Scope). A forwarded GM invitation goes further: it hands a stranger the campaign itself, and the previous owner, now a Player, cannot take it back. Only the owner can share one, and like any invitation it can be revoked until used and expires after 7 days; the same acceptance applies.
 
 Campaign roles and their permissions:
 
@@ -93,16 +93,16 @@ Campaign roles and their permissions:
 
 **Notes, until Secret Folders exist**
 - A note attached to the campaign by a Player is visible to, and editable by, every Player and the GM side (the GM and co-GMs).
-- A note attached to the campaign by the GM side is visible to the GM side only.
+- A note attached to the campaign by the GM side is visible to the GM side only. Until Secret Folders exist, the GM side therefore cannot show a note to the players: a clue is revealed at the table, which is accepted for now.
 - A note that is not attached to the campaign stays private to its author.
 - Every Player and the GM side can edit the same note, without real-time collaborative editing (see Out of Scope): two edits made on different devices conflict, and their resolution must lose neither ([PRD-000](prd-000-vision.md), data safety).
 - When a user joins an online campaign, with whatever role their invitation carries, they choose which of the campaigns they created on their own to merge into it, or none. The notes of the merged campaign move to the joined campaign as notes attached by that member, under the rules above, and the emptied campaign is deleted. The merge exposes those notes to the table: detaching one later makes it private again, but whoever could see it has already seen it.
 
 **Secret Folders (Future)**
 - Notes and resources can be organized into folders with a visibility setting: **Secret** (GM and co-GMs only) or **Visible** (all campaign members).
-- The GM can toggle the visibility of any folder or item at any time.
+- The GM can toggle the visibility of any folder or item at any time, except that a note attached by a Player always stays visible to its author.
 - Secret content is completely hidden from Players: they cannot see its existence.
-- By default, notes and resources newly created by the GM side are **Secret**. A note attached by a Player stays visible to every member, as before Secret Folders.
+- By default, notes and resources newly created by the GM side are **Secret**. A note attached by a Player is **Visible** by default.
 
 **Item Assignment (Future)**
 - The GM can assign an item from the Item catalog (or a custom item) directly to a Player's inventory, through the collections attached to the character ([PRD-002](prd-002-character-sheet.md), PRD to write). A custom item depends on sharing custom entries with other players; until then, only compendium items can be assigned. Mundane equipment follows the open question of PRD-002, and currency is out of scope for assignment.
