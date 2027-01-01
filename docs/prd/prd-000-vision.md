@@ -29,7 +29,7 @@ Roles are **not fixed account types**: they are **per-campaign roles** determine
 | Player      | P            | Assigned when a user **creates** the campaign as a player, is **invited as a player**, or is **demoted** by a GM. |
 | User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone.                    |
 
-The **owner** is the user who created the campaign, whatever their role: only the owner can delete it, and nobody can remove them. Whatever their role, the owner also edits its settings and roster, invites and revokes members.
+The **owner** is the user who created the campaign, whatever their role: only the owner can delete it, and nobody can remove them. Whatever their role, the owner also edits its settings and roster, invites, promotes, demotes and revokes members.
 
 ### Campaign Role Assignment
 
@@ -52,7 +52,7 @@ The **owner** is the user who created the campaign, whatever their role: only th
 | See and edit GM-only notes, folders and items        | n/a          | ✅         | ✗          |
 | Read open campaign content (notes, roster)           | n/a          | ✅         | ✅         |
 | Invite players or GMs                                | n/a          | ✅         | Owner only |
-| Promote / demote members                             | n/a          | ✅         | ✗          |
+| Promote / demote members                             | n/a          | ✅         | Owner only |
 | Revoke a member's access (except the owner)          | n/a          | ✅         | Owner only |
 | Edit own PC sheet within a campaign                  | n/a          | ✅         | ✅         |
 | Edit other characters' sheets within a campaign      | n/a          | ✅         | ✗          |
