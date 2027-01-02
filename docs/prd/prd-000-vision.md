@@ -29,7 +29,7 @@ Roles are **not fixed account types**: they are **per-campaign roles** determine
 | Player      | P            | Assigned when a user **creates** the campaign as a player, is **invited as a player**, or is **demoted** by a GM or the owner. |
 | User        | U            | Any user, regardless of their role in any campaign. Applies to features available to everyone. |
 
-The **owner** is the user who created the campaign, whatever their role: only the owner can delete it, and nobody can remove them. Whatever their role, the owner also edits its settings and roster, invites, promotes, demotes and revokes members.
+The **owner** is the user who created the campaign, whatever their role, until they leave it and the ownership passes on ([PRD-003](prd-003-campaigns.md), Online): only the owner can delete it, and nobody can remove them. Whatever their role, the owner also edits its settings and roster, invites, promotes, demotes and revokes members.
 
 ### Campaign Role Assignment
 
