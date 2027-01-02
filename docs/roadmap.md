@@ -84,6 +84,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 - [ ] Give the campaign created with the notes (Phase 6) a description and a game system
 - [ ] Attach characters (PCs and NPCs) to a campaign
+- [ ] Copy a character sheet into another campaign's roster; duplicating a campaign also copies its roster's sheets
 - [ ] Attach creatures from the compendium to a campaign, the same way collections attach to a character - same PRD to write as the collections attached to the character
 
 ## UI & Polish

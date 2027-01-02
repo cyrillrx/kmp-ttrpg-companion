@@ -166,6 +166,7 @@ Campaign roles and their permissions:
 
 - Should the campaign detail show a combined activity feed (notes + roster changes)?
 - What happens to a shared campaign when its owner deletes their account?
+- Are the tags of an open note the table's, shared with the note, or each member's own? Shared tags let one member's rename or deletion rewrite the notes of others; tags of one's own do not travel with the note. To settle before the tags of [PRD-004](prd-004-notes.md) (Phase 2) are synced.
 - Does the roll history cap (500 rolls, [PRD-006](prd-006-dice.md)) apply per campaign or across all rolls?
 - Does a GM-only folder (Secret Folders, Future) hide an open note placed in it, including from the note's owner, or does a note keep its own visibility inside a folder?
 - Should notes support rich text formatting (markdown, bold, lists) or plain text only? **Settled** in [PRD-004](prd-004-notes.md) v0.3: a Markdown body, typed as plain text.
