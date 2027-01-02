@@ -2,7 +2,7 @@
 
 **Status**: Draft  
 **Version**: 0.3  
-**Last updated**: 2027-01-01
+**Last updated**: 2027-01-02
 
 ## Overview
 
@@ -76,7 +76,7 @@ Creating a campaign and attaching notes to it are the stories of [PRD-003](prd-0
 
 Tags are the only way to type or group a note: there is no fixed note type next to them, and no named list of notes. A kind of note would become a type of its own only once it needs a behavior a tag cannot give (dedicated fields, a dedicated layout).
 
-Tags describe what a note is. A named list is an object of its own, with a purpose and a life of its own (attached to a character, exported, shared), like a user collection ([ADR-004](../adr/adr-004-user-collection.md)). Notes need the first; the campaign already covers grouping them for a purpose. The campaign is not a tag either: it is an entity that [PRD-003](prd-003-campaigns.md) extends (description, roster) and that sharing attaches to.
+Tags describe what a note is. A named list is an object of its own, with a purpose and a life of its own (attached to a character, exported), like a user collection ([ADR-004](../adr/adr-004-user-collection.md); its attachment and export are planned in the [roadmap](../roadmap.md)). Notes need the first; the campaign already covers grouping them for a purpose. The campaign is not a tag either: it is an entity that [PRD-003](prd-003-campaigns.md) extends (description, roster) and that sharing attaches to.
 
 ### Phase 3: Campaign integration
 

@@ -2,7 +2,7 @@
 
 **Status**: Draft  
 **Version**: 0.4  
-**Last updated**: 2027-01-01
+**Last updated**: 2027-01-02
 
 ## Overview
 
@@ -33,11 +33,11 @@ The **owner** is the user who created the campaign, whatever their role: only th
 
 ### Campaign Role Assignment
 
-| Situation                                                    | Role in that campaign                                                   |
-|--------------------------------------------------------------|-------------------------------------------------------------------------|
-| User creates a campaign                                      | GM or Player, as they choose; owner either way                          |
-| User is invited as a GM, or promoted by a GM or the owner    | GM (full access, except others' private notes)                          |
-| User is invited as a player, or demoted by a GM or the owner | Player (read-only, except own PC sheets, open notes, and private notes) |
+| Situation                                                    | Role in that campaign                                                           |
+|--------------------------------------------------------------|---------------------------------------------------------------------------------|
+| User creates a campaign                                      | GM or Player, as they choose; owner either way                                  |
+| User is invited as a GM, or promoted by a GM or the owner    | GM (full access, except others' private notes and the rights of a note's owner) |
+| User is invited as a player, or demoted by a GM or the owner | Player (read-only, except own PC sheets, open notes, and private notes)         |
 
 ### Access Matrix
 
