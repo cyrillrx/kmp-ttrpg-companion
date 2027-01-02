@@ -90,7 +90,7 @@ The minimal campaign, attaching notes to it, and the visibility field of the not
 - [ ] Renaming a note keeps every reference to it working, and shows the new title.
 - [ ] A note shows the notes that reference it (backlinks).
 - [ ] Reference the other entities (a monster, a character sheet, a spell, an item, etc.), each once its type is available locally; references to synced or shared entities follow the online features.
-- [ ] **Visibility consistency**, once GM-only and private content exists (PRD-003, online): a reference to a GM-only or private entity must respect that entity's access rules; users who cannot access the entity should not be able to navigate to it or infer its content from the reference.
+- [ ] **Visibility consistency**, once visibility takes effect (PRD-003, online): a reference to a GM-only or private entity must respect that entity's access rules; users who cannot access the entity should not be able to navigate to it or infer its content from the reference.
 
 ## Non-Functional Requirements
 
