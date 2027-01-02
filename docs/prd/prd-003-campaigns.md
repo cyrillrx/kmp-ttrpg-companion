@@ -113,12 +113,13 @@ Campaign roles and their permissions:
 
 **Notes**
 - [ ] A note has a visibility, a field of the note editor that its author sets, offline as well. A note created from a campaign defaults to its author's role there: **GM only** for a GM, so a prepared twist does not leak, and **Open** for a Player. A note created in the personal library is **Private**, and stays so once attached until its author opens it:
-  - **Open**: every member sees and edits its content; only its author detaches or deletes it.
+  - **Open**: every member sees and edits its content.
   - **GM only**: GMs see and edit it. Only an author who is GM in the note's campaign can choose it: a Player would lose access to their own note.
   - **Private**: only its author sees and edits it.
-- [ ] Only its author changes the visibility of a note; any GM can also switch a note written by a GM between GM only and Open, so an opening made by mistake can be undone. No change of visibility hides a note from its author. Access still follows the role, not the authorship, so changing a member's role is enough to change what they see: a GM demoted to Player loses the GM-only notes, even those they wrote.
+- [ ] Each attached note has an owner: its author, or the campaign's owner once the author has left. Only the note's owner detaches or deletes it, or changes its visibility, whatever that visibility is.
+- [ ] Any GM can also switch a note whose owner is a GM between GM only and Open, so an opening made by mistake can be undone; a Player's note is never hidden by anyone else. Access follows the role, not the authorship, so changing a member's role is enough to change what they see: a GM demoted to Player loses the GM-only notes, even those they own, like any right handed over with the role.
 - [ ] A note that is not attached to the campaign stays private to its author, whatever its visibility.
-- [ ] When a member leaves or is revoked, each note they attached splits in two: the campaign keeps its copy, with its visibility, and the author keeps theirs in their personal library. A private note leaves with its author and does not stay in the campaign.
+- [ ] When a member leaves or is revoked, each note they attached splits in two, so the table keeps what it knew and the author keeps their work: the campaign keeps its copy, with its visibility, and the author keeps theirs in their personal library. A private note leaves with its author and does not stay in the campaign.
 - [ ] Members who can edit the same note do so without real-time collaborative editing (see Out of Scope): two edits made on different devices conflict, and their resolution must lose neither ([PRD-000](prd-000-vision.md), data safety).
 - [ ] When a user joins an online campaign, they choose which of the campaigns they created on their own to merge into it, or none. The notes of the merged campaign move to the joined campaign and keep their visibility, except that a GM-only note becomes private when its author joins as a Player; the campaign they created stays, with everything else it holds. The merge exposes the open notes to the table, which can also edit them: making one private later hides it again, but whoever could see it has already seen it. The merge is one-way: the notes do not go back to the campaign they came from, which keeps the rule simple.
 
@@ -151,7 +152,7 @@ Campaign roles and their permissions:
 - GM approval of each join: an extra step for a table of people who know each other; expiry and revocation bound the risk instead.
 - A lead GM above the others: every GM has the same rights within a table that trusts each other; only deleting the campaign, and not being removable, belong to the owner.
 - Handing the ownership over to another member: later.
-- Finer rights on a note (read-only for the others, or hidden from all but some members): open, GM only and private keep the interface simple for now; finer rights come later.
+- Finer rights on a note (read-only for the others, or hidden from all but some members): open, GM only and private keep the interface simple for now; finer rights come later, extending the three stored visibilities rather than replacing them.
 
 ## Open Questions
 

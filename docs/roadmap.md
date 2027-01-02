@@ -68,7 +68,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 > Create and manage system-agnostic notes, then connect them to campaigns and other entities. - [PRD-004](prd/prd-004-notes.md)
 
-*Independent of Character Sheets: notes attach to a minimal campaign (a name), which Phase 7 extends*
+*Independent of Character Sheets: notes attach to a minimal campaign (a name and its creator's role), which Phase 7 extends*
 
 - [ ] Create, list and edit notes, with a Markdown body
 - [ ] Tag notes with free tags, some of them suggested, and filter by tag

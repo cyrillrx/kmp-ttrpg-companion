@@ -23,12 +23,19 @@ The Notes module also serves as the foundation for the Generators module ([PRD-0
 
 ## User Stories
 
+**Phase 1: MVP (Offline)**
+
 | As a… | I want to…                                                       | So that…                                                         |
 |-------|------------------------------------------------------------------|------------------------------------------------------------------|
 | User  | Create a note with a title and body                              | I can write down anything relevant to my session                 |
 | User  | Browse and search my notes                                       | I can quickly find a note I wrote previously                     |
 | User  | Edit a note                                                      | I can update or correct its content                              |
 | User  | Delete a note                                                    | I can remove notes I no longer need                              |
+
+**Phase 2: Tags**
+
+| As a… | I want to…                                                       | So that…                                                         |
+|-------|------------------------------------------------------------------|------------------------------------------------------------------|
 | User  | Tag a note with free tags (e.g. Person, Place, Clue, Suspect)    | I can sort my notes the way my campaign needs                    |
 | User  | Filter my notes by tag                                           | I can list every suspect, or every place, in one go              |
 
