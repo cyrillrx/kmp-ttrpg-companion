@@ -72,7 +72,7 @@ For detailed feature specifications, see the [PRDs](prd/).
 
 - [ ] Create, list and edit notes, with a Markdown body
 - [ ] Tag notes with free tags, some of them suggested, and filter by tag
-- [ ] Create minimal campaigns (a name, the creator's role) and attach notes to them, each note with a visibility field
+- [ ] Create minimal campaigns (a name, the creator's role) and attach notes to them, each note with a visibility field; copy notes between campaigns, and duplicate a campaign
 - [ ] Reference a note from another, with backlinks
 - [ ] Reference the other entities (characters, creatures, spells, items) from a note
 

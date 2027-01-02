@@ -80,7 +80,7 @@ Tags describe what a note is. A named list is an object of its own, with a purpo
 
 ### Phase 3: Campaign integration
 
-The minimal campaign, attaching notes to it, and the visibility field of the note editor are specified in [PRD-003](prd-003-campaigns.md) (Phase 0) and ship with this phase. The note list adds:
+The minimal campaign, attaching notes to it, copying them between campaigns, and the visibility field of the note editor are specified in [PRD-003](prd-003-campaigns.md) (Phase 0) and ship with this phase. The note list adds:
 
 - [ ] Filter the note list by campaign.
 

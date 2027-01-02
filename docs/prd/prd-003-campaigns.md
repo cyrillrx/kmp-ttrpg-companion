@@ -22,11 +22,13 @@ A campaign is not only the GM's: a player can create one, as a Player, to keep t
 
 **Phase 0: Minimal campaign**
 
-| As a… | I want to…                                                      | So that…                                                         |
-|-------|-----------------------------------------------------------------|------------------------------------------------------------------|
-| User  | Create a campaign by giving it a name, as its GM or as a Player | I can attach my notes to it before the rest of the module exists |
-| User  | Attach notes to a campaign                                      | I can track what happened in previous sessions                   |
-| User  | Keep my own notes on a campaign I play in                       | I can track what my character has understood                     |
+| As a… | I want to…                                                      | So that…                                                                          |
+|-------|-----------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| User  | Create a campaign by giving it a name, as its GM or as a Player | I can attach my notes to it before the rest of the module exists                  |
+| User  | Attach notes to a campaign                                      | I can track what happened in previous sessions                                    |
+| User  | Keep my own notes on a campaign I play in                       | I can track what my character has understood                                      |
+| User  | Copy a note into another campaign                               | I can reuse a place or an NPC from one campaign in another                        |
+| User  | Duplicate a campaign                                            | I can run the same campaign for another group, each group keeping its own version |
 
 **Phase 1: MVP (Offline)**
 
@@ -34,6 +36,7 @@ A campaign is not only the GM's: a player can create one, as a Player, to keep t
 |-------|---------------------------------------------------------------------------|--------------------------------------------------------|
 | User  | Add a description and a game system to my campaign                        | I have a central place to organize my session content  |
 | User  | Attach characters, NPCs, and monsters to a campaign whose roster I manage | I can access all relevant entities quickly during play |
+| User  | Copy a character sheet into another campaign                              | I can reuse an NPC in another campaign                 |
 
 **Online**
 
@@ -63,12 +66,14 @@ A campaign is not only the GM's: a player can create one, as a Player, to keep t
 
 Notes are defined as standalone entities in [PRD-004: Notes](prd-004-notes.md). They do not wait for the campaign MVP: they attach to a minimal campaign, which ships with the Notes module (its Phase 3). Phase 1 extends this campaign; it does not replace it.
 
-- [ ] Create, rename, and delete a campaign holding a name and its creator's role. Any user can create one and chooses their role in it: GM, or Player to keep their character and notes on a campaign someone else runs. The creator is the campaign's owner either way. Offline, the role only decides the default visibility of its creator's notes and which ones they can give (see Online); the rest of it takes effect once the campaign is shared online.
+- [ ] Create, rename, and delete a campaign holding a name and its creator's role. Any user can create one and chooses their role in it: GM, or Player to keep their character and notes on a campaign someone else runs. The creator is the campaign's owner either way. Offline, the role only decides the default visibility of its creator's notes and which ones they can give (see Online); the rest of it takes effect once the campaign is shared online. The creator can change their role offline, in the campaign's settings, so a wrong choice does not mean recreating the campaign; switching to Player makes their GM-only notes in it private, as on an attach.
 - [ ] List all campaigns owned by the user.
 - [ ] Attach/detach an existing note to a campaign. A GM-only note becomes private when attached to a campaign where its owner is not GM, as on a merge (see Online).
 - [ ] Give a note its visibility in the note editor, the same offline and online (see Online); it takes effect once the note's campaign is shared.
 - [ ] List all notes attached to the campaign, sorted by last modified date.
 - [ ] Notes remain in the user's personal library even when detached from a campaign, or when the campaign is deleted.
+- [ ] Copy a note into another campaign: the copy is a new note, owned by whoever copies it, keeping the original's visibility under the attach rule, and independent of the original from then on.
+- [ ] Duplicate a campaign with its notes, to run it for another group: each note is copied as above, so each group keeps its own version (an NPC can die for one group and not for the other).
 
 ### Phase 1: MVP (Offline)
 
@@ -80,6 +85,7 @@ Character sheets come first, including their attached collections; the campaign 
 **Attached Resources**
 - [ ] Attach/detach character sheets (PCs and NPCs) from the campaign roster.
 - [ ] View the list of attached characters directly from the campaign detail screen.
+- [ ] Copy a character sheet into another campaign's roster, as an independent sheet; duplicating a campaign also copies the sheets of its roster.
 - [ ] Attach creatures from the compendium, the same way collections attach to a character (the same PRD to write as the collections attached to the character). Like the whole MVP, it waits for those collections.
 
 **Dice Rolls**
@@ -153,6 +159,7 @@ Campaign roles and their permissions:
 - GM approval of each join: an extra step for a table of people who know each other; expiry and revocation bound the risk instead.
 - A lead GM above the others: every GM has the same rights within a table that trusts each other; besides the rights of a note's owner, only deleting the campaign, and not being removable, belong to the campaign's owner.
 - Handing the ownership over to another member while staying in the campaign: it needs its own rules (what the previous owner keeps, who accepts), and the merge already covers the player-created campaign; later.
+- Attaching one note to several campaigns: a shared place (an inn, a temple and its NPCs) can stay in the user's library and be referenced from each campaign ([PRD-004](prd-004-notes.md), Phase 4), or be copied, and copies keep apart the versions of groups playing the same campaign; later, if a single shared version turns out to be needed.
 - Finer rights on a note (read-only for the others, or hidden from all but some members): open, GM only and private keep the interface simple for now; finer rights come later, extending the three visibilities rather than replacing them.
 
 ## Open Questions
