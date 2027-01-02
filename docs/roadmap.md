@@ -54,7 +54,7 @@ For detailed feature specifications, see the [PRDs](prd/).
   - [x] Skills
   - [ ] Combat actions
   - [ ] Currency and carrying capacity
-  - [ ] Collections attached to the character - PRD to write, which also covers the creatures attached to a campaign (Phase 6), after the collection export (Standalone Features); ships with their export in the sheet ([PRD-007](prd/prd-007-character-import-export.md))
+  - [ ] Collections attached to the character - PRD to write, which also covers the creatures attached to a campaign (Phase 7), after the collection export (Standalone Features); ships with their export in the sheet ([PRD-007](prd/prd-007-character-import-export.md))
     - [ ] Inventory (items)
     - [ ] Spells
     - [ ] Wild shapes (creatures)
@@ -64,26 +64,28 @@ For detailed feature specifications, see the [PRDs](prd/).
 - [x] Let the user order the character sheet list by name or by last modified (#256), remembered between launches ([ADR-005](adr/adr-005-list-order-preferences.md))
 - [ ] Expand the PC and NPC preset gallery
 
-## Phase 6 - Campaigns
-
-> Gather the characters (PCs and NPCs) and creatures of a campaign in one place. - [PRD-003](prd/prd-003-campaigns.md)
-
-*Requires: Character Sheets, collections attached to the character included, so this phase also waits for the collection export*
-
-- [ ] Create, list and edit campaigns
-- [ ] Attach characters (PCs and NPCs) to a campaign
-- [ ] Attach creatures from the compendium to a campaign, the same way collections attach to a character - same PRD to write as the collections attached to the character
-
-## Phase 7 - Notes
+## Phase 6 - Notes
 
 > Create and manage system-agnostic notes, then connect them to campaigns and other entities. - [PRD-004](prd/prd-004-notes.md)
 
-*Requires: Campaigns, to attach notes to them*
+*Independent of Character Sheets: notes attach to a minimal campaign (a name and its creator's role), which Phase 7 extends*
 
-- [ ] Create, list and edit notes
-- [ ] Create lists of notes
-- [ ] Attach notes to campaigns
-- [ ] Link notes to other entities (characters, creatures, spells, items, other notes), by simple reference or inline
+- [ ] Create, list and edit notes, with a Markdown body
+- [ ] Tag notes with free tags, some of them suggested, and filter by tag
+- [ ] Create minimal campaigns (a name, the creator's role) and attach notes to them, each note with a visibility field; copy notes between campaigns, and duplicate a campaign
+- [ ] Reference a note from another, with backlinks
+- [ ] Reference the other entities (characters, creatures, spells, items) from a note
+
+## Phase 7 - Campaigns
+
+> Gather the characters (PCs and NPCs) and creatures of a campaign in one place. - [PRD-003](prd/prd-003-campaigns.md)
+
+*Requires: Character Sheets, collections attached to the character included, so this phase also waits for the collection export; and the minimal campaign of Phase 6, which this phase extends*
+
+- [ ] Give the campaign created with the notes (Phase 6) a description and a game system
+- [ ] Attach characters (PCs and NPCs) to a campaign
+- [ ] Copy a character sheet into another campaign's roster; duplicating a campaign also copies its roster's sheets
+- [ ] Attach creatures from the compendium to a campaign, the same way collections attach to a character - same PRD to write as the collections attached to the character
 
 ## UI & Polish
 
@@ -109,11 +111,11 @@ For detailed feature specifications, see the [PRDs](prd/).
 - [ ] Sync character sheets with backend
 - [ ] Sync campaigns with backend
 - [ ] Sync notes with backend
-- [ ] Campaign roles (GM, Co-GM, Player) - [PRD-003](prd/prd-003-campaigns.md)
+- [ ] Campaign roles (GM, Player) and the owner - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Share campaigns with other users - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Share character sheets with campaign members - [PRD-002](prd/prd-002-character-sheet.md)
 - [ ] GM assigns items to a player's inventory - [PRD-003](prd/prd-003-campaigns.md)
-- [ ] Visibility of notes and resources / Secret folders (GM vs. players) - [PRD-003](prd/prd-003-campaigns.md)
+- [ ] Apply the visibility of notes (open, GM only, private) once their campaign is shared, then of resources and Secret folders - [PRD-003](prd/prd-003-campaigns.md)
 - [ ] Share custom compendium entries within a group of players - PRD to write; reopens the served compendium question ([PRD-000](prd/prd-000-vision.md))
 
 ## Standalone Features
@@ -125,8 +127,8 @@ For detailed feature specifications, see the [PRDs](prd/).
 - [ ] Export and import compendium entries (spells, items, creatures) with their full data - PRD to write, likely starting from the bundled `Api*` format ([ADR-008](adr/adr-008-ktor-server.md))
 - [ ] Import and export a collection, carrying its entries in full - same PRD, after the entry export; extends the [PRD-007](prd/prd-007-character-import-export.md) envelope
 - [ ] Back up and restore the full app state (all user data and preferences) - PRD to write, after the collection export
-- [ ] Generator gallery (curated tables) - [PRD-005](prd/prd-005-generators.md), after the notes CRUD (Phase 7)
-- [ ] AI-based generators - feasibility study required - [PRD-005](prd/prd-005-generators.md), after campaigns (Phase 6) and the notes CRUD (Phase 7); online
+- [ ] Generator gallery (curated tables) - [PRD-005](prd/prd-005-generators.md), after the notes CRUD (Phase 6)
+- [ ] AI-based generators - feasibility study required - [PRD-005](prd/prd-005-generators.md), after campaigns (Phase 7) and the notes CRUD (Phase 6); online
 
 ## Exploration
 
